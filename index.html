@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nine Realms</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="interface.css">
+</head>
+<body>
+<canvas id="world" aria-label="Continuous medieval world"></canvas>
+<div id="streamStatus" hidden role="status">Reading the landscape…</div>
+<div id="loading" class="loading" role="status">
+  <img class="seal" src="assets/sprites/townseal.png" alt=""><h1>Nine Realms</h1><p id="loadStatus">Opening the atlas…</p><div class="loadtrack" role="progressbar" aria-label="World preparation" aria-valuemin="0" aria-valuemax="100"><i id="loadProgress"></i></div>
+</div>
+<section id="login" hidden>
+  <header class="brand"><img src="assets/sprites/townseal.png" alt="">Nine Realms</header>
+  <div id="vista"><span class="eyebrow">KINGDOM OF ALDERREACH</span><h2 id="vistaName">Alder Vale</h2><p id="vistaDetail">Candle Beck market green</p></div>
+  <form id="auth" class="paper">
+    <img class="seal" src="assets/sprites/townseal.png" alt=""><h1 id="authTitle">Welcome back</h1><p id="authDesc">Return to your character.</p>
+    <div class="tabs"><button type="button" id="signTab" class="selected">Sign in</button><button type="button" id="createTab">Create account</button></div>
+    <label for="username">Character name</label><input id="username" autocomplete="username" required minlength="3" maxlength="24" pattern="[A-Za-z0-9][A-Za-z0-9_\-]{2,23}">
+    <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required minlength="10" maxlength="128">
+    <div id="realmField" hidden><label for="realmChoice">Starting kingdom</label><select id="realmChoice"></select><p id="realmValue" class="muted"></p></div>
+    <p id="authError" role="alert"></p><button id="submit" class="primary" type="submit">Enter the world</button>
+  </form>
+</section>
+<div id="hud" hidden>
+  <header class="floating location"><img src="assets/sprites/townseal.png" alt=""><div><div class="eyebrow" id="realmName"></div><strong id="provinceName"></strong><small id="coordinates"></small></div></header>
+  <div id="mapDock" class="floating"><button id="miniOpen" aria-label="Open world atlas"><canvas id="mini" width="182" height="112"></canvas><span>World atlas <kbd>M</kbd></span></button></div>
+  <aside class="floating player"><div><strong id="citizenName"></strong><small id="online"></small></div><button id="dress" title="Change fixed travel outfit">Attire</button><button id="logout" title="Sign out">Sign out</button></aside>
+  <button id="clearTimber" class="floating" hidden>Clear fallen timber</button>
+  <button id="wayInfo" class="floating" hidden title="Clear waypoint"></button>
+  <div id="controls" class="floating"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Walk</span><button id="zoomOut" aria-label="Zoom out">-</button><button id="zoomIn" aria-label="Zoom in">+</button><button id="travelOpen" title="Inspect transport and nearby stops">Passage <kbd>T</kbd></button></div>
+  <div id="touch" hidden><button data-dir="w" aria-label="Up">Up</button><div><button data-dir="a" aria-label="Left">Left</button><button data-dir="s" aria-label="Down">Down</button><button data-dir="d" aria-label="Right">Right</button></div></div>
+</div>
+<div id="atlasPanel" hidden role="dialog" aria-modal="true" aria-labelledby="mapTitle"><section class="atlasShell paper">
+  <header class="atlasHead"><div><div class="eyebrow">CONTINENTAL ATLAS</div><h2 id="mapTitle">The Nine Realms</h2></div><div class="mapTools"><button id="atlasRoutes" aria-pressed="false">Passages</button><button id="atlasBorders" aria-pressed="true">Borders</button><button id="atlasMinus" aria-label="Zoom map out">-</button><button id="atlasPlus" aria-label="Zoom map in">+</button><button id="atlasReset">Fit</button><button id="atlasClose" aria-label="Close atlas">×</button></div></header>
+  <div class="atlasBody"><div id="atlasViewport"><canvas id="atlas" aria-label="Map of the continent, with roads, water, peaks and settlements"></canvas><div id="mapHint">Select land · drag to pan · scroll to zoom</div></div><aside class="atlasSide"><div class="eyebrow">KINGDOMS</div><div id="realmList"></div>
+    <label for="mapPlace">Settlements and landmarks</label><select id="mapPlace"><option value="">Find a place…</option></select>
+    <div class="destination"><div class="eyebrow">SELECTED LOCATION</div><strong id="destName">Select a place</strong><p id="destCoords" class="muted"></p><p id="culture" class="muted"></p><button id="waySet" disabled>Set waypoint</button><button id="teleport" class="primary" disabled>Inspect this location</button><p id="mapError" role="alert"></p></div></aside></div>
+  <footer class="atlasFoot"><span>Mountain wall · Royal roads · River crossings</span><span id="mapSize"></span></footer></section></div>
+<dialog id="passage" class="paper"><header><div><div class="eyebrow">ROAD &amp; RIVER</div><h2>Book passage</h2></div><button id="travelClose" aria-label="Close passage">×</button></header><p id="stopName"></p><div id="routes"></div><p id="travelError" role="alert"></p></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="art.js"></script><script src="render.js"></script><script src="game.js"></script></body></html>

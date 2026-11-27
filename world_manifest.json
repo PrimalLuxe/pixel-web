@@ -1,0 +1,17 @@
+{
+  "world_source": "generate_world.py",
+  "art_source": "asset_registry.json",
+  "renderer": "tools/cartography.py",
+  "inputs": {
+    "world.json": "5b775ef9169b49aa2290e2094712fd969f920c989be93fcd38650da9390c8ecd",
+    "terrain.bin": "a4fca167bef1d820d68f9da78f2d5afae53d3c15bb9ac47e1d04badebee7095f",
+    "provinces.bin": "8b80e1aaae8b02e74bc7b894a840cbfb2354debead99c675e410f2b550582d0c",
+    "asset_registry.json": "5231b7f8b68724f557d109f7f985089b375d9e4f17bf082da9811e38be6308b3"
+  },
+  "outputs": {
+    "atlas.png": "9ab3b87dcccc5de95f7c031853470ff2a0d192abfd7f9b40c8ecf147d4c57793",
+    "borders.png": "e63b34123b1e7c0998f196f8402b1de8a9064f551ba8533ebfc6834ffaf9d216"
+  },
+  "atlas_transform": "geographic masks filled with registered Vault textures; proportionate settlement, mountain and forest stamps; road and boundary navigation lines",
+  "border_transform": "functional geographic ownership overlay from province grid; no illustration"
+}
