@@ -1,0 +1,14 @@
+{
+  "scope": "supplemental bridge sheets; excluded from live renderer",
+  "sources": {
+    "medieval_bridge_sprite_atlas.png": "8481d99f8c5ec759f6d02f02b4ef043c70ce0c159e787f3ee7985ef0cd7505bf",
+    "medieval_river_crossing_spritesheet.png": "da346aebfbe2764b8ec38fab851c062836418f63491aedceada2d038667f6ea3"
+  },
+  "recovery_entries_checked": 49,
+  "checks": [
+    "original SHA-256",
+    "export SHA-256 and PNG decode",
+    "raw source cell equals the corresponding original RGBA pixels"
+  ],
+  "production_approved": false
+}

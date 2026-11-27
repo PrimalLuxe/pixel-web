@@ -1,0 +1,5854 @@
+{
+  "schema": 3,
+  "sequences": {
+    "coatWalk": {
+      "frames": [
+        "coat1",
+        "coat2",
+        "coat3",
+        "coat4"
+      ],
+      "fps": 6,
+      "anchor": "bottom center"
+    },
+    "walk": {
+      "frames": [
+        "walker1",
+        "walker2",
+        "walker3",
+        "walker4"
+      ],
+      "fps": 6,
+      "anchor": "bottom center"
+    },
+    "dog": {
+      "frames": [
+        "dog0",
+        "dog1",
+        "dog2",
+        "dog3"
+      ],
+      "fps": 6,
+      "anchor": "bottom center; stable body width"
+    },
+    "sheep": {
+      "frames": [
+        "sheep0",
+        "sheep0",
+        "sheep1",
+        "sheep2",
+        "sheep2",
+        "sheep2",
+        "sheep3",
+        "sheep3",
+        "sheep2",
+        "sheep1"
+      ],
+      "fps": 3,
+      "anchor": "bottom center; stable body width"
+    },
+    "peck": {
+      "frames": [
+        "peck0",
+        "peck0",
+        "peck1",
+        "peck2",
+        "peck2",
+        "peck2",
+        "peck3",
+        "peck3",
+        "peck2",
+        "peck1"
+      ],
+      "fps": 3,
+      "anchor": "bottom center; stable body width"
+    },
+    "ripple": {
+      "frames": [
+        "ripple0",
+        "ripple1",
+        "ripple2",
+        "ripple3",
+        "ripple4",
+        "ripple5",
+        "ripple6"
+      ],
+      "seconds_per_frame": 0.23,
+      "anchor": "water surface center"
+    },
+    "leafdrift": {
+      "frames": [
+        "leafdrift0",
+        "leafdrift1",
+        "leafdrift2",
+        "leafdrift3",
+        "leafdrift4",
+        "leafdrift5"
+      ],
+      "seconds_per_frame": 0.35,
+      "anchor": "canopy"
+    },
+    "rain": {
+      "frames": [
+        "rain0",
+        "rain1",
+        "rain2",
+        "rain3",
+        "rain4",
+        "rain5",
+        "rain6",
+        "rain7"
+      ],
+      "cycle_seconds": 0.25,
+      "anchor": "world coordinates"
+    }
+  },
+  "processing": "tools/extract.py; trim coordinates relative to source crop; proportional nearest-neighbor sprite scale; horizontal reflection for leftward travel",
+  "original_registry": "Nine_Realms_Visual_Vault/asset_registry.json",
+  "sources": [
+    {
+      "id": "STYLE",
+      "path": "assets/originals/medieval_pixel_art_asset_bible.png",
+      "description": "Master palette and visual direction",
+      "sha256": "20d92f2001142bd816ddb4b77e474123081dd96066678f9a616ba17e637b1f84",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "GROUND",
+      "path": "assets/originals/medieval_grounds_and_paths_tileset.png",
+      "description": "Terrain, roads, soil and transitions",
+      "sha256": "1725cccc0718457c6f9cdb6128df25686c1a23c90b90f23f2287fab55c5125bb",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "WATER",
+      "path": "assets/originals/medieval_water_and_weather_pixel_atlas.png",
+      "description": "Water, weather, rain, ripples and drips",
+      "sha256": "106c7ad13ab3881db9791fa20760f5914b7fa6604ad22ecbcff5a28261bbfbfd",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "NATURE",
+      "path": "assets/originals/medieval_forest_asset_atlas.png",
+      "description": "Trees, plants, rocks and natural props",
+      "sha256": "eb8b093cfed3f2bcce1aade71634bc9ddc45d5078b44cfb3a586d5a5a5aa9a8a",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "MOUNTAIN",
+      "path": "assets/originals/mountains_cliffs_and_world_borders_atlas.png",
+      "description": "Mountains, cliffs and boundaries",
+      "sha256": "b1854cb3c00b7ed10b34018e5719bae772ee2e5c0dd519f23cf47c0fac38fed7",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "SETTLEMENT",
+      "path": "assets/originals/medieval_settlement_asset_atlas.png",
+      "description": "Buildings, gates, bridges and fortifications",
+      "sha256": "7296861d648862db900df0bff94b1baf221bc31aec0e065bdc8126828f0edc37",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "HUMAN",
+      "path": "assets/originals/medieval_human_npc_sprite_atlas.png",
+      "description": "Human characters and depicted animation frames",
+      "sha256": "d314cb48b2b9991b986bfedacf6bb9ce2de2ed59a8fa5f32e7ae8a2429f27699",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "ANIMAL",
+      "path": "assets/originals/medieval_livestock_sprite_atlas.png",
+      "description": "Animals and depicted animation frames",
+      "sha256": "b7c3252841e1612ac5ff8dce3ebbcac06e710bd708912cf554c272ef1ec35e46",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "UI",
+      "path": "assets/originals/fantasy_pixel_art_ui_atlas.png",
+      "description": "Login, loading, HUD and interface references",
+      "sha256": "e40cf8caac20e985228139e07ec4a3765e9c8d1c714d72f1765fe9aff51af47f",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "VFX",
+      "path": "assets/originals/medieval_vfx_production_atlas_spritesheet.png",
+      "description": "Combat and ambient effect references",
+      "sha256": "93061d4da5c76de65b70550261919b451ee13a50f3ee15abf6cd334a25094c6f",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    }
+  ],
+  "supplemental_sources": [
+    {
+      "id": "medieval_bridge_sprite_atlas",
+      "path": "assets/supplemental/source/medieval_bridge_sprite_atlas.png",
+      "sha256": "8481d99f8c5ec759f6d02f02b4ef043c70ce0c159e787f3ee7985ef0cd7505bf",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    },
+    {
+      "id": "medieval_river_crossing_spritesheet",
+      "path": "assets/supplemental/source/medieval_river_crossing_spritesheet.png",
+      "sha256": "da346aebfbe2764b8ec38fab851c062836418f63491aedceada2d038667f6ea3",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  ],
+  "atlas": {
+    "path": "assets/vault.png",
+    "sha256": "d33353efc8d31fec926b9f0c7076d0c418d0d20af561d09a8c9f667da740b999"
+  },
+  "assets": {
+    "cottage": {
+      "source": "SETTLEMENT",
+      "crop": [
+        8,
+        8,
+        217,
+        212
+      ],
+      "trim": [
+        5,
+        13,
+        204,
+        201
+      ],
+      "transformation": "alpha",
+      "sha256": "521b238dc90e4848757f410feb9398ee2ad3383aa61c5ac4c671774a62bc4147",
+      "size": [
+        199,
+        188
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        0,
+        199,
+        188
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "thatch": {
+      "source": "SETTLEMENT",
+      "crop": [
+        222,
+        17,
+        454,
+        212
+      ],
+      "trim": [
+        0,
+        14,
+        225,
+        195
+      ],
+      "transformation": "alpha",
+      "sha256": "a1940b3d18a5b5fe9210f75e7dde49d48b0ee542377238887b2b7c4209ee171c",
+      "size": [
+        225,
+        181
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        201,
+        0,
+        225,
+        181
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "gable": {
+      "source": "SETTLEMENT",
+      "crop": [
+        455,
+        11,
+        697,
+        212
+      ],
+      "trim": [
+        4,
+        12,
+        238,
+        198
+      ],
+      "transformation": "alpha",
+      "sha256": "17e0a66b345cfa38571afcb714d2bda1ecb6b75baeea0d7e36519ac6c26dbdb0",
+      "size": [
+        234,
+        186
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        428,
+        0,
+        234,
+        186
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "manor": {
+      "source": "SETTLEMENT",
+      "crop": [
+        705,
+        2,
+        960,
+        212
+      ],
+      "trim": [
+        4,
+        5,
+        252,
+        208
+      ],
+      "transformation": "alpha",
+      "sha256": "12c158d7a8b41bc035b85cfeb863bd5ff4f7ca3ca71be25ff93da7b7bb1884a4",
+      "size": [
+        248,
+        203
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        664,
+        0,
+        248,
+        203
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "herbalist": {
+      "source": "SETTLEMENT",
+      "crop": [
+        963,
+        0,
+        1186,
+        212
+      ],
+      "trim": [
+        7,
+        6,
+        222,
+        209
+      ],
+      "transformation": "alpha",
+      "sha256": "c40e89904bfc2aaac3b1e87f091d9f1f92d238762d6f608520b980b33d014de8",
+      "size": [
+        215,
+        203
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        914,
+        0,
+        215,
+        203
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "longhouse": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1190,
+        1,
+        1443,
+        212
+      ],
+      "trim": [
+        4,
+        7,
+        248,
+        208
+      ],
+      "transformation": "alpha",
+      "sha256": "daa65b70f93804e553eaecd700d92fafea97ba0a6f5380816a3e7ee266929fe8",
+      "size": [
+        244,
+        201
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1131,
+        0,
+        244,
+        201
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "inn": {
+      "source": "SETTLEMENT",
+      "crop": [
+        7,
+        211,
+        299,
+        443
+      ],
+      "trim": [
+        4,
+        0,
+        289,
+        229
+      ],
+      "transformation": "alpha",
+      "sha256": "58c8b9ca096b47e3591ac91c3f314a7f166a429842c741ff72a3986b6e181b6d",
+      "size": [
+        285,
+        229
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1377,
+        0,
+        285,
+        229
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "smithy": {
+      "source": "SETTLEMENT",
+      "crop": [
+        301,
+        214,
+        565,
+        443
+      ],
+      "trim": [
+        2,
+        6,
+        262,
+        226
+      ],
+      "transformation": "alpha",
+      "sha256": "3426cc6e529fe1c841f57f223c970abe671373377c0aa0a2d9fb2404322479b8",
+      "size": [
+        260,
+        220
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1664,
+        0,
+        260,
+        220
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "barn": {
+      "source": "SETTLEMENT",
+      "crop": [
+        566,
+        220,
+        847,
+        443
+      ],
+      "trim": [
+        0,
+        8,
+        276,
+        217
+      ],
+      "transformation": "alpha",
+      "sha256": "aa2debc28a50fc748b5432bab4f129c48a28ebe2e93eed9ae135236e8374e8d5",
+      "size": [
+        276,
+        209
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        231,
+        276,
+        209
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "dairy": {
+      "source": "SETTLEMENT",
+      "crop": [
+        847,
+        213,
+        1148,
+        443
+      ],
+      "trim": [
+        1,
+        6,
+        300,
+        226
+      ],
+      "transformation": "alpha",
+      "sha256": "f319de3bac4f96c485e1fa0f2c6fb1ed1a310579c88dfee6ff21c92bfa4b9fe7",
+      "size": [
+        299,
+        220
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        278,
+        231,
+        299,
+        220
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "stable": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1150,
+        246,
+        1443,
+        443
+      ],
+      "trim": [
+        2,
+        10,
+        289,
+        191
+      ],
+      "transformation": "alpha",
+      "sha256": "5a3ef1cce73916d184a86808eeea6f0a66e659dc0e36f30360fa6b5426e81d0a",
+      "size": [
+        287,
+        181
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        579,
+        231,
+        287,
+        181
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "produce": {
+      "source": "SETTLEMENT",
+      "crop": [
+        4,
+        451,
+        209,
+        589
+      ],
+      "trim": [
+        3,
+        11,
+        201,
+        135
+      ],
+      "transformation": "alpha",
+      "sha256": "f6ce5a53cd6636e2b564d436dfc94ae1bc1adf8d7a3a3120c411c054b5a5d60e",
+      "size": [
+        198,
+        124
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        868,
+        231,
+        198,
+        124
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "cheese": {
+      "source": "SETTLEMENT",
+      "crop": [
+        211,
+        456,
+        349,
+        590
+      ],
+      "trim": [
+        3,
+        15,
+        134,
+        129
+      ],
+      "transformation": "alpha",
+      "sha256": "c40cf69b1efa7ca6343c48ef02400b148b0e3fc9f907554c9841071b6a0aad58",
+      "size": [
+        131,
+        114
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1068,
+        231,
+        131,
+        114
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "cloth": {
+      "source": "SETTLEMENT",
+      "crop": [
+        530,
+        454,
+        716,
+        589
+      ],
+      "trim": [
+        5,
+        10,
+        184,
+        132
+      ],
+      "transformation": "alpha",
+      "sha256": "3927ceaa0bb761280b1a945058b2359e1f88d7ceb9678b8171efb41c462276ff",
+      "size": [
+        179,
+        122
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1201,
+        231,
+        179,
+        122
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "fishcart": {
+      "source": "SETTLEMENT",
+      "crop": [
+        721,
+        456,
+        921,
+        591
+      ],
+      "trim": [
+        4,
+        13,
+        198,
+        131
+      ],
+      "transformation": "alpha",
+      "sha256": "d8e74dfbe8d87c50b5eca30ca72dbb046854979f705e0b9beecb774d4bc0c4e3",
+      "size": [
+        194,
+        118
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1382,
+        231,
+        194,
+        118
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "well": {
+      "source": "SETTLEMENT",
+      "crop": [
+        938,
+        456,
+        1063,
+        590
+      ],
+      "trim": [
+        4,
+        11,
+        119,
+        133
+      ],
+      "transformation": "alpha",
+      "sha256": "aac8e55bab6a576456a37f0180b488c4ce8b4e397a5680837626d64a16848d94",
+      "size": [
+        115,
+        122
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1578,
+        231,
+        115,
+        122
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "shed": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1073,
+        458,
+        1259,
+        588
+      ],
+      "trim": [
+        6,
+        14,
+        179,
+        128
+      ],
+      "transformation": "alpha",
+      "sha256": "6daea9cb22e9e4c57c8b2a9fbcd7d127a2540500845c87ce09721e0365f9f5aa",
+      "size": [
+        173,
+        114
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1695,
+        231,
+        173,
+        114
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "store": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1261,
+        457,
+        1445,
+        590
+      ],
+      "trim": [
+        5,
+        7,
+        180,
+        130
+      ],
+      "transformation": "alpha",
+      "sha256": "011374dfbb6abcfdc00a73f7ce068aea57209938b36bf0443945f96d6c7e2762",
+      "size": [
+        175,
+        123
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1870,
+        231,
+        175,
+        123
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "tower": {
+      "source": "SETTLEMENT",
+      "crop": [
+        23,
+        590,
+        173,
+        790
+      ],
+      "trim": [
+        6,
+        1,
+        146,
+        195
+      ],
+      "transformation": "alpha",
+      "sha256": "6786b2b40adda7f3559a7a0c814770cf7f5a22921bc4e367c8f98cbfce58e008",
+      "size": [
+        140,
+        194
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        453,
+        140,
+        194
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "watch": {
+      "source": "SETTLEMENT",
+      "crop": [
+        186,
+        600,
+        359,
+        788
+      ],
+      "trim": [
+        5,
+        11,
+        168,
+        185
+      ],
+      "transformation": "alpha",
+      "sha256": "3bb87a18938202c6ec0cdb0b846250b213509cd6b16d1436e4888198e0812b73",
+      "size": [
+        163,
+        174
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        142,
+        453,
+        163,
+        174
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "hall": {
+      "source": "SETTLEMENT",
+      "crop": [
+        373,
+        633,
+        579,
+        785
+      ],
+      "trim": [
+        3,
+        10,
+        202,
+        147
+      ],
+      "transformation": "alpha",
+      "sha256": "0829ea7284f85752562a9af9108012d93baeb5d71d2565e114fd040c6e830959",
+      "size": [
+        199,
+        137
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        307,
+        453,
+        199,
+        137
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "outpost": {
+      "source": "SETTLEMENT",
+      "crop": [
+        588,
+        609,
+        830,
+        784
+      ],
+      "trim": [
+        5,
+        7,
+        237,
+        172
+      ],
+      "transformation": "alpha",
+      "sha256": "eea823a17a1d95a0abbb0b0d28e90f2395bdbd500fe7eb93468e708ba91dbda7",
+      "size": [
+        232,
+        165
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        508,
+        453,
+        232,
+        165
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "beacon": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1058,
+        607,
+        1187,
+        781
+      ],
+      "trim": [
+        4,
+        10,
+        124,
+        169
+      ],
+      "transformation": "alpha",
+      "sha256": "d7f70ca770a06155d727f3601de9a72f31775d8431d3c61a85ba57c33eccc426",
+      "size": [
+        120,
+        159
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        742,
+        453,
+        120,
+        159
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "gatehouse": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1193,
+        613,
+        1438,
+        784
+      ],
+      "trim": [
+        6,
+        16,
+        243,
+        165
+      ],
+      "transformation": "alpha",
+      "sha256": "d6251d16e63d871c21d1227eed882384eea8dd1876280ab108c51d8cc21c6897",
+      "size": [
+        237,
+        149
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        864,
+        453,
+        237,
+        149
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "wall": {
+      "source": "SETTLEMENT",
+      "crop": [
+        150,
+        796,
+        267,
+        881
+      ],
+      "trim": [
+        0,
+        13,
+        111,
+        82
+      ],
+      "transformation": "alpha",
+      "sha256": "75919118d81e952e00f54df56c38ad19c9297ba3c9c8d344e134474939a6d208",
+      "size": [
+        111,
+        69
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1103,
+        453,
+        111,
+        69
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ivywall": {
+      "source": "SETTLEMENT",
+      "crop": [
+        390,
+        794,
+        534,
+        883
+      ],
+      "trim": [
+        1,
+        11,
+        140,
+        84
+      ],
+      "transformation": "alpha",
+      "sha256": "3690702be7d3f572eaa128a3258f62f7c2a58e0f7baacd3324241af10804cf09",
+      "size": [
+        139,
+        73
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1216,
+        453,
+        139,
+        73
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "fence": {
+      "source": "SETTLEMENT",
+      "crop": [
+        880,
+        808,
+        988,
+        883
+      ],
+      "trim": [
+        6,
+        19,
+        100,
+        73
+      ],
+      "transformation": "alpha",
+      "sha256": "2346963824afdbe8fbdcd50a0dcb76bc8989d6ab215c463c54fa256a04ee7b12",
+      "size": [
+        94,
+        54
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1357,
+        453,
+        94,
+        54
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "wattle": {
+      "source": "SETTLEMENT",
+      "crop": [
+        990,
+        805,
+        1111,
+        883
+      ],
+      "trim": [
+        1,
+        22,
+        117,
+        78
+      ],
+      "transformation": "alpha",
+      "sha256": "e15835c1d03d9fd3f6d5bc3b1cc8eaed0b2995644a9e42153eb072b345f7db90",
+      "size": [
+        116,
+        56
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1453,
+        453,
+        116,
+        56
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "banner": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1241,
+        792,
+        1296,
+        884
+      ],
+      "trim": [
+        4,
+        5,
+        55,
+        91
+      ],
+      "transformation": "alpha",
+      "sha256": "0aae1f83b0faebcebd38a496f2344b4fed80c03e4a53439027def5bbb8f65514",
+      "size": [
+        51,
+        86
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1571,
+        453,
+        51,
+        86
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "palisade": {
+      "source": "SETTLEMENT",
+      "crop": [
+        765,
+        801,
+        881,
+        882
+      ],
+      "trim": [
+        3,
+        10,
+        110,
+        80
+      ],
+      "transformation": "alpha",
+      "sha256": "97a68a23d3cf09e6f921be8eca0ca0517592f1589b7dc2a23b755782b7456639",
+      "size": [
+        107,
+        70
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1624,
+        453,
+        107,
+        70
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "fortgate": {
+      "source": "SETTLEMENT",
+      "crop": [
+        5,
+        886,
+        232,
+        1070
+      ],
+      "trim": [
+        4,
+        3,
+        227,
+        182
+      ],
+      "transformation": "alpha",
+      "sha256": "1a54fca10f28a66684944c474f48b402c60df76d639c876a0af5a0cbef07cd30",
+      "size": [
+        223,
+        179
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1733,
+        453,
+        223,
+        179
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "arch": {
+      "source": "SETTLEMENT",
+      "crop": [
+        688,
+        950,
+        880,
+        1064
+      ],
+      "trim": [
+        3,
+        14,
+        188,
+        106
+      ],
+      "transformation": "alpha",
+      "sha256": "0530ff296367e86b900bab88fe96c59d6c7c832b8c46c5045499e56622fbfd8b",
+      "size": [
+        185,
+        92
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        649,
+        185,
+        92
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "coveredbridge": {
+      "source": "SETTLEMENT",
+      "crop": [
+        882,
+        928,
+        1080,
+        1064
+      ],
+      "trim": [
+        0,
+        10,
+        194,
+        135
+      ],
+      "transformation": "alpha",
+      "sha256": "3b169ce0c46f00da404524e26bdd26973dbcacd34d3e138f6cd3ee4396b568e5",
+      "size": [
+        194,
+        125
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        187,
+        649,
+        194,
+        125
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "footbridge": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1082,
+        948,
+        1274,
+        1065
+      ],
+      "trim": [
+        0,
+        11,
+        189,
+        112
+      ],
+      "transformation": "alpha",
+      "sha256": "272923a9d12acbe48182be1d4df64f630eee0135fe7cef5c16a6c18021af134f",
+      "size": [
+        189,
+        101
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        383,
+        649,
+        189,
+        101
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "stonebridge": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1276,
+        943,
+        1444,
+        1058
+      ],
+      "trim": [
+        1,
+        13,
+        164,
+        106
+      ],
+      "transformation": "alpha",
+      "sha256": "b402f8974003c7b3b93c86c330331e32f6729c60ec4a4fb2d8d1f7e1599dd47a",
+      "size": [
+        163,
+        93
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        574,
+        649,
+        163,
+        93
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "haycart": {
+      "source": "STYLE",
+      "crop": [
+        872,
+        559,
+        1153,
+        718
+      ],
+      "trim": [
+        1,
+        9,
+        278,
+        153
+      ],
+      "transformation": "alpha",
+      "sha256": "762a0c6683896377aa9b4b3a13ceec9a85107140427f9290bf546a0cb0292926",
+      "size": [
+        277,
+        144
+      ],
+      "use": "world architecture, working-yard furnishings and woodland",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        739,
+        649,
+        277,
+        144
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "cask": {
+      "source": "STYLE",
+      "crop": [
+        1196,
+        591,
+        1301,
+        714
+      ],
+      "trim": [
+        1,
+        9,
+        102,
+        120
+      ],
+      "transformation": "alpha",
+      "sha256": "0e0a987bfe10a1dcc2d9feb92bed384a1104dfcfd24a328755c4c1c93d0707df",
+      "size": [
+        101,
+        111
+      ],
+      "use": "world architecture, working-yard furnishings and woodland",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1018,
+        649,
+        101,
+        111
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "crate": {
+      "source": "STYLE",
+      "crop": [
+        1302,
+        610,
+        1408,
+        717
+      ],
+      "trim": [
+        0,
+        8,
+        104,
+        105
+      ],
+      "transformation": "alpha",
+      "sha256": "b8784a3a7ac2976a6806a370e0f0e0febd8b4c518a87176f5fc766491c225478",
+      "size": [
+        104,
+        97
+      ],
+      "use": "world architecture, working-yard furnishings and woodland",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1121,
+        649,
+        104,
+        97
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "foresterhouse": {
+      "source": "STYLE",
+      "crop": [
+        622,
+        207,
+        1021,
+        546
+      ],
+      "trim": [
+        1,
+        7,
+        395,
+        331
+      ],
+      "transformation": "alpha",
+      "sha256": "5a92f1499edaf7fe202ae17c9ac6f97f13c99f54dc9cafe1e4b2d31c0c26a6cc",
+      "size": [
+        394,
+        324
+      ],
+      "use": "world architecture, working-yard furnishings and woodland",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1227,
+        649,
+        394,
+        324
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "barbican": {
+      "source": "STYLE",
+      "crop": [
+        1028,
+        212,
+        1425,
+        563
+      ],
+      "trim": [
+        4,
+        4,
+        396,
+        348
+      ],
+      "transformation": "alpha",
+      "sha256": "e24645cbd5f746cd2e410eefcfc9bc8e5eca65e0a19f57a8e8b90f2c0b16cbd6",
+      "size": [
+        392,
+        344
+      ],
+      "use": "world architecture, working-yard furnishings and woodland",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1623,
+        649,
+        392,
+        344
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "copse": {
+      "source": "STYLE",
+      "crop": [
+        283,
+        235,
+        619,
+        537
+      ],
+      "trim": [
+        4,
+        5,
+        333,
+        302
+      ],
+      "transformation": "alpha",
+      "sha256": "895cee71089477e6b89fe5a3c243cc0f9a351382ac9a31de39115627923353a9",
+      "size": [
+        329,
+        297
+      ],
+      "use": "world architecture, working-yard furnishings and woodland",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        995,
+        329,
+        297
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "marketflag": {
+      "source": "STYLE",
+      "crop": [
+        1095,
+        211,
+        1170,
+        254
+      ],
+      "trim": [
+        3,
+        5,
+        70,
+        43
+      ],
+      "transformation": "alpha",
+      "sha256": "be326bfa3f518a44089ea34c29fd556f828c4f378dd35bb86cbeafd7cab0725c",
+      "size": [
+        67,
+        38
+      ],
+      "use": "world architecture, working-yard furnishings and woodland",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        331,
+        995,
+        67,
+        38
+      ],
+      "renderer_use": "review only",
+      "restriction": "flag belongs to adjoining gatehouse"
+    },
+    "oak": {
+      "source": "NATURE",
+      "crop": [
+        43,
+        62,
+        236,
+        246
+      ],
+      "trim": [
+        5,
+        0,
+        189,
+        181
+      ],
+      "transformation": "foliage",
+      "sha256": "16f042dd848ad622d7f1228bed7a20c481d02c757b3ad62c2247a6bbbe1d2f86",
+      "size": [
+        184,
+        181
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        400,
+        995,
+        184,
+        181
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "linden": {
+      "source": "NATURE",
+      "crop": [
+        235,
+        65,
+        400,
+        246
+      ],
+      "trim": [
+        4,
+        5,
+        165,
+        178
+      ],
+      "transformation": "foliage",
+      "sha256": "f5e357ac865e314713d954b88d9b16b4564b5930042a6ca0a4b0d9c286d8f4e6",
+      "size": [
+        161,
+        173
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        586,
+        995,
+        161,
+        173
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "maple": {
+      "source": "NATURE",
+      "crop": [
+        399,
+        66,
+        566,
+        246
+      ],
+      "trim": [
+        0,
+        6,
+        165,
+        177
+      ],
+      "transformation": "foliage",
+      "sha256": "781eee2eb9c37d8c17517dd707718b20df223ed81d6527751bad2e52b60c9fae",
+      "size": [
+        165,
+        171
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        749,
+        995,
+        165,
+        171
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "blossom": {
+      "source": "NATURE",
+      "crop": [
+        567,
+        69,
+        729,
+        246
+      ],
+      "trim": [
+        5,
+        7,
+        161,
+        172
+      ],
+      "transformation": "foliage",
+      "sha256": "14de7ec518de7f80b132ab416b8406b51f5194d5b126f23bd5bc1351775c0e8b",
+      "size": [
+        156,
+        165
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        916,
+        995,
+        156,
+        165
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "copper": {
+      "source": "NATURE",
+      "crop": [
+        730,
+        66,
+        886,
+        246
+      ],
+      "trim": [
+        3,
+        9,
+        150,
+        176
+      ],
+      "transformation": "foliage",
+      "sha256": "6074b6ae44ea7ab04c573b9c48ccf0b84342fc431b9e90f087243c5516223a3a",
+      "size": [
+        147,
+        167
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1074,
+        995,
+        147,
+        167
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "willow": {
+      "source": "NATURE",
+      "crop": [
+        882,
+        66,
+        1027,
+        246
+      ],
+      "trim": [
+        2,
+        10,
+        142,
+        177
+      ],
+      "transformation": "foliage",
+      "sha256": "f2f3d49672de8882d068d1f5f4332a53c5f1f3a2a26a6feab5630137bb6078a3",
+      "size": [
+        140,
+        167
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1223,
+        995,
+        140,
+        167
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "birch": {
+      "source": "NATURE",
+      "crop": [
+        1028,
+        61,
+        1158,
+        246
+      ],
+      "trim": [
+        5,
+        4,
+        126,
+        182
+      ],
+      "transformation": "foliage",
+      "sha256": "65da570cb140013179877c3f2ccc60a16842b2f5a402065074dbcca829157cb9",
+      "size": [
+        121,
+        178
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1365,
+        995,
+        121,
+        178
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "orchard": {
+      "source": "NATURE",
+      "crop": [
+        1156,
+        75,
+        1285,
+        246
+      ],
+      "trim": [
+        5,
+        10,
+        126,
+        168
+      ],
+      "transformation": "foliage",
+      "sha256": "c8000e38358ca7f15f04f21b1aeceee0b086ad6f9386df0750d5c6dfcac7f41d",
+      "size": [
+        121,
+        158
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1488,
+        995,
+        121,
+        158
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "pine": {
+      "source": "NATURE",
+      "crop": [
+        32,
+        262,
+        145,
+        405
+      ],
+      "trim": [
+        1,
+        1,
+        112,
+        143
+      ],
+      "transformation": "foliage",
+      "sha256": "734d2a42548893e658d8ac17fe9e4ffba926b3ec0749a654ff3412c2b4f2c593",
+      "size": [
+        111,
+        142
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1611,
+        995,
+        111,
+        142
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "fir": {
+      "source": "NATURE",
+      "crop": [
+        342,
+        263,
+        445,
+        405
+      ],
+      "trim": [
+        0,
+        5,
+        100,
+        142
+      ],
+      "transformation": "foliage",
+      "sha256": "89c2712d110144cdeeabade905e09c08dedecb2a30f081d9e0e861f305340e8c",
+      "size": [
+        100,
+        137
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1724,
+        995,
+        100,
+        137
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "sapling": {
+      "source": "NATURE",
+      "crop": [
+        848,
+        306,
+        922,
+        395
+      ],
+      "trim": [
+        6,
+        5,
+        68,
+        84
+      ],
+      "transformation": "foliage",
+      "sha256": "99fe5e2dba313e66325f642ebf33f878d5760e70d0a95b59a6568a63efa3ad5d",
+      "size": [
+        62,
+        79
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1826,
+        995,
+        62,
+        79
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "hedge": {
+      "source": "NATURE",
+      "crop": [
+        32,
+        426,
+        146,
+        512
+      ],
+      "trim": [
+        7,
+        2,
+        112,
+        86
+      ],
+      "transformation": "foliage",
+      "sha256": "f9b18e6d8831ea093689dfb20d196747b5b3bf7a0bfdbaf0b4e3645e5827704b",
+      "size": [
+        105,
+        84
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1890,
+        995,
+        105,
+        84
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "berries": {
+      "source": "NATURE",
+      "crop": [
+        786,
+        426,
+        894,
+        512
+      ],
+      "trim": [
+        4,
+        4,
+        104,
+        85
+      ],
+      "transformation": "foliage",
+      "sha256": "d9b5887da6a8c8f81d052ff285f5eaf547d48560439d66c9e0dda82576f3732b",
+      "size": [
+        100,
+        81
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        1294,
+        100,
+        81
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "whiteflower": {
+      "source": "NATURE",
+      "crop": [
+        33,
+        546,
+        115,
+        619
+      ],
+      "trim": [
+        8,
+        4,
+        77,
+        70
+      ],
+      "transformation": "foliage",
+      "sha256": "6835b16971596d3aa2867319ef2825a1514dc9d3f23160984a8d9756f304f60b",
+      "size": [
+        69,
+        66
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        102,
+        1294,
+        69,
+        66
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "poppies": {
+      "source": "NATURE",
+      "crop": [
+        180,
+        546,
+        254,
+        620
+      ],
+      "trim": [
+        10,
+        3,
+        72,
+        70
+      ],
+      "transformation": "foliage",
+      "sha256": "cff44f37c13f3dab9f0cb03fa626264ea300bcead88b0a1df97bca2cb1ecf07c",
+      "size": [
+        62,
+        67
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        173,
+        1294,
+        62,
+        67
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "lavender": {
+      "source": "NATURE",
+      "crop": [
+        316,
+        542,
+        390,
+        619
+      ],
+      "trim": [
+        8,
+        4,
+        71,
+        75
+      ],
+      "transformation": "foliage",
+      "sha256": "d0e5ed12feb4dc747262c0875f27c06292fc30db8788409aca0f7573f15e27bc",
+      "size": [
+        63,
+        71
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        237,
+        1294,
+        63,
+        71
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "reeds": {
+      "source": "NATURE",
+      "crop": [
+        935,
+        534,
+        1010,
+        621
+      ],
+      "trim": [
+        6,
+        1,
+        72,
+        87
+      ],
+      "transformation": "foliage",
+      "sha256": "6330eec5ba6d21abe6c1b6e837ff9209d27eb1e8a553c8c80bd4fe607e744e05",
+      "size": [
+        66,
+        86
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        302,
+        1294,
+        66,
+        86
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "stump": {
+      "source": "NATURE",
+      "crop": [
+        713,
+        641,
+        823,
+        727
+      ],
+      "trim": [
+        8,
+        13,
+        105,
+        81
+      ],
+      "transformation": "foliage",
+      "sha256": "eb7f2d258e89fbe341ca3b0b476b2c049fe31f3b00365c0604ae81169092a4ae",
+      "size": [
+        97,
+        68
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        370,
+        1294,
+        97,
+        68
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "log": {
+      "source": "NATURE",
+      "crop": [
+        42,
+        745,
+        218,
+        830
+      ],
+      "trim": [
+        6,
+        2,
+        170,
+        79
+      ],
+      "transformation": "foliage",
+      "sha256": "c018f49679f5c1d88697f6f49a3f07dc4457887243894e936987942f94fb72b3",
+      "size": [
+        164,
+        77
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        469,
+        1294,
+        164,
+        77
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "boulder": {
+      "source": "NATURE",
+      "crop": [
+        193,
+        839,
+        339,
+        917
+      ],
+      "trim": [
+        2,
+        9,
+        134,
+        74
+      ],
+      "transformation": "foliage",
+      "sha256": "5c04ba9272000ee99e422637900fdca6afe01b9508fb6be4f9f99240c5fbc4ee",
+      "size": [
+        132,
+        65
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        635,
+        1294,
+        132,
+        65
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "outcrop": {
+      "source": "NATURE",
+      "crop": [
+        411,
+        937,
+        545,
+        1053
+      ],
+      "trim": [
+        8,
+        2,
+        129,
+        116
+      ],
+      "transformation": "foliage",
+      "sha256": "e09190f7beca0c7dfd374cf294f0e34570f7086aaa3168771e9fbb71fc1d1efd",
+      "size": [
+        121,
+        114
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        769,
+        1294,
+        121,
+        114
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rockwall": {
+      "source": "MOUNTAIN",
+      "crop": [
+        301,
+        105,
+        390,
+        205
+      ],
+      "trim": [
+        0,
+        0,
+        89,
+        100
+      ],
+      "transformation": "alpha",
+      "sha256": "748d1f3a4f8f302c2259708671187832a0d0cae485b5e32dae1e2997eeafa79e",
+      "size": [
+        89,
+        100
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        892,
+        1294,
+        89,
+        100
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rockface": {
+      "source": "MOUNTAIN",
+      "crop": [
+        391,
+        101,
+        482,
+        204
+      ],
+      "trim": [
+        0,
+        0,
+        91,
+        103
+      ],
+      "transformation": "alpha",
+      "sha256": "eaa9ffdeea5191eec41de2ed7b135eee38c18d7b340172cdfd3c8794cb8dd954",
+      "size": [
+        91,
+        103
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        983,
+        1294,
+        91,
+        103
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "snowface": {
+      "source": "MOUNTAIN",
+      "crop": [
+        667,
+        99,
+        756,
+        205
+      ],
+      "trim": [
+        0,
+        0,
+        89,
+        106
+      ],
+      "transformation": "alpha",
+      "sha256": "120797cdea2c083a09f421c5b9103e0ea7fe2d3c4a4f402ff389799878dcc71d",
+      "size": [
+        89,
+        106
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1076,
+        1294,
+        89,
+        106
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "range": {
+      "source": "MOUNTAIN",
+      "crop": [
+        370,
+        746,
+        553,
+        830
+      ],
+      "trim": [
+        0,
+        5,
+        183,
+        84
+      ],
+      "transformation": "alpha",
+      "sha256": "788804f81b93f94c27c0261f411ef8da78f51f6337bbb62283e7b2dfa09d7f29",
+      "size": [
+        183,
+        79
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1167,
+        1294,
+        183,
+        79
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "snowrange": {
+      "source": "MOUNTAIN",
+      "crop": [
+        1257,
+        722,
+        1434,
+        830
+      ],
+      "trim": [
+        0,
+        7,
+        177,
+        108
+      ],
+      "transformation": "alpha",
+      "sha256": "bfe60ab48212be2fd1483f0053ca3714db2ef530e9c032ed616c23ac53a44fcb",
+      "size": [
+        177,
+        101
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1352,
+        1294,
+        177,
+        101
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "crag": {
+      "source": "MOUNTAIN",
+      "crop": [
+        832,
+        629,
+        917,
+        709
+      ],
+      "trim": [
+        0,
+        4,
+        85,
+        80
+      ],
+      "transformation": "alpha",
+      "sha256": "99ce25265e18ee15aa3e0a2888158ec58fa406f53dd93fe0403d7694e66391b4",
+      "size": [
+        85,
+        76
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1531,
+        1294,
+        85,
+        76
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "clifftop": {
+      "source": "MOUNTAIN",
+      "crop": [
+        789,
+        111,
+        868,
+        204
+      ],
+      "trim": [
+        0,
+        0,
+        79,
+        93
+      ],
+      "transformation": "alpha",
+      "sha256": "0e8c269c6f037290cabeeeb30fecda01324e183fa7d1326955a33232b87cda3e",
+      "size": [
+        79,
+        93
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1618,
+        1294,
+        79,
+        93
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "westpeak": {
+      "source": "MOUNTAIN",
+      "crop": [
+        198,
+        751,
+        365,
+        829
+      ],
+      "trim": [
+        0,
+        5,
+        167,
+        76
+      ],
+      "transformation": "ridge-silhouette",
+      "sha256": "66e87e4b592b9379d8bf80e1a25e329a3476e43e6d544c6e197a832776cd7017",
+      "size": [
+        167,
+        71
+      ],
+      "use": "natural ridgeline",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1699,
+        1294,
+        167,
+        71
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "twinpeak": {
+      "source": "MOUNTAIN",
+      "crop": [
+        555,
+        749,
+        722,
+        828
+      ],
+      "trim": [
+        1,
+        0,
+        167,
+        77
+      ],
+      "transformation": "ridge-silhouette",
+      "sha256": "67954ee0ff010b45841cb064b1097f21b4dd58289d3f5ff8d99cf2ee641a1b0e",
+      "size": [
+        166,
+        77
+      ],
+      "use": "natural ridgeline",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1868,
+        1294,
+        166,
+        77
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "greycrest": {
+      "source": "MOUNTAIN",
+      "crop": [
+        728,
+        750,
+        899,
+        827
+      ],
+      "trim": [
+        0,
+        0,
+        171,
+        75
+      ],
+      "transformation": "ridge-silhouette",
+      "sha256": "5c98da49b6cf7f99006554459f45ddcfe5abc16a1d940f06a44b72728c54c897",
+      "size": [
+        171,
+        75
+      ],
+      "use": "natural ridgeline",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        1410,
+        171,
+        75
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "frostcrest": {
+      "source": "MOUNTAIN",
+      "crop": [
+        1080,
+        744,
+        1255,
+        828
+      ],
+      "trim": [
+        0,
+        0,
+        175,
+        82
+      ],
+      "transformation": "ridge-silhouette",
+      "sha256": "3c6245350643c562a3003a7425e0677bf59eb772c476dd730d1b80942edbb05d",
+      "size": [
+        175,
+        82
+      ],
+      "use": "natural ridgeline",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        173,
+        1410,
+        175,
+        82
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "icecrest": {
+      "source": "MOUNTAIN",
+      "crop": [
+        1258,
+        720,
+        1433,
+        828
+      ],
+      "trim": [
+        0,
+        9,
+        175,
+        105
+      ],
+      "transformation": "ridge-silhouette",
+      "sha256": "07812432b9d3414458f59c28f27bb47a4570c5de522ffff97480cb1b8659a9b3",
+      "size": [
+        175,
+        96
+      ],
+      "use": "natural ridgeline",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        350,
+        1410,
+        175,
+        96
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "quarryspur": {
+      "source": "MOUNTAIN",
+      "crop": [
+        275,
+        629,
+        365,
+        708
+      ],
+      "trim": [
+        0,
+        0,
+        90,
+        77
+      ],
+      "transformation": "ridge-silhouette",
+      "sha256": "594be817fb0196e10c8827aa8c728024fd608bc4c74bf3d339b8596bb325ff54",
+      "size": [
+        90,
+        77
+      ],
+      "use": "natural ridgeline",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        527,
+        1410,
+        90,
+        77
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "grass": {
+      "source": "GROUND",
+      "crop": [
+        43,
+        32,
+        106,
+        90
+      ],
+      "trim": [
+        0,
+        0,
+        63,
+        58
+      ],
+      "transformation": "opaque",
+      "sha256": "0d126e9026155bd57e978a62c7b59095f3460d81abf21f015387c663913c106e",
+      "size": [
+        63,
+        58
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        619,
+        1410,
+        63,
+        58
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "meadow": {
+      "source": "GROUND",
+      "crop": [
+        452,
+        34,
+        512,
+        86
+      ],
+      "trim": [
+        0,
+        0,
+        60,
+        52
+      ],
+      "transformation": "opaque",
+      "sha256": "7d6b9e41fef585d5b1e0ffd1b9fd588181a86efc80c2c92c0233652fef6dfd8b",
+      "size": [
+        60,
+        52
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        684,
+        1410,
+        60,
+        52
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "leaf": {
+      "source": "GROUND",
+      "crop": [
+        37,
+        106,
+        101,
+        170
+      ],
+      "trim": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "transformation": "opaque",
+      "sha256": "f7f8d90a8ec09a02d86f5cf08806da08fe1cf5d57abe7f37f0bc6a2243538f75",
+      "size": [
+        64,
+        64
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        746,
+        1410,
+        64,
+        64
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "drygrass": {
+      "source": "GROUND",
+      "crop": [
+        40,
+        184,
+        104,
+        244
+      ],
+      "trim": [
+        0,
+        0,
+        64,
+        60
+      ],
+      "transformation": "opaque",
+      "sha256": "dfcdf724138f9e0e760cf1c83cecd46871bb62d9cacbfb6404b811eac9896960",
+      "size": [
+        64,
+        60
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        812,
+        1410,
+        64,
+        60
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "soil": {
+      "source": "GROUND",
+      "crop": [
+        41,
+        258,
+        105,
+        312
+      ],
+      "trim": [
+        0,
+        0,
+        64,
+        54
+      ],
+      "transformation": "opaque",
+      "sha256": "eb60bf6d173109b6ea862d2df707e6e2e9ccb64e9019e2fe55bee23e1c971fca",
+      "size": [
+        64,
+        54
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        878,
+        1410,
+        64,
+        54
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "earth": {
+      "source": "GROUND",
+      "crop": [
+        123,
+        259,
+        187,
+        313
+      ],
+      "trim": [
+        0,
+        0,
+        64,
+        54
+      ],
+      "transformation": "opaque",
+      "sha256": "cd7e309245d3f69905542071da5daa45d9cf4e2f9be6b4973ce2d261bf269b73",
+      "size": [
+        64,
+        54
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        944,
+        1410,
+        64,
+        54
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "gravel": {
+      "source": "GROUND",
+      "crop": [
+        42,
+        392,
+        106,
+        445
+      ],
+      "trim": [
+        0,
+        0,
+        64,
+        53
+      ],
+      "transformation": "opaque",
+      "sha256": "274823cafbb6fdfcf0c41dadc13ed168a9e508caf34c0ab70bc7f06aabefcebe",
+      "size": [
+        64,
+        53
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1010,
+        1410,
+        64,
+        53
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "cobbles": {
+      "source": "GROUND",
+      "crop": [
+        40,
+        456,
+        105,
+        513
+      ],
+      "trim": [
+        0,
+        0,
+        65,
+        57
+      ],
+      "transformation": "opaque",
+      "sha256": "d5f1bc9add8918c9cff67bd0e31b2c91e8f9d5c51e8d925a3c9a204c5442cfc3",
+      "size": [
+        65,
+        57
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1076,
+        1410,
+        65,
+        57
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "furrows": {
+      "source": "GROUND",
+      "crop": [
+        42,
+        523,
+        106,
+        577
+      ],
+      "trim": [
+        0,
+        0,
+        64,
+        54
+      ],
+      "transformation": "opaque",
+      "sha256": "c2b7203c4c68fed005442173c9b5288182dfb9f87a46f2fda42c79d4ad3584c9",
+      "size": [
+        64,
+        54
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1143,
+        1410,
+        64,
+        54
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "seedlings": {
+      "source": "GROUND",
+      "crop": [
+        200,
+        524,
+        265,
+        577
+      ],
+      "trim": [
+        0,
+        0,
+        65,
+        53
+      ],
+      "transformation": "opaque",
+      "sha256": "30e11accdc0adcb84019f8f724f16d38a6ff011f4c4397b46b10d48623a799a4",
+      "size": [
+        65,
+        53
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1209,
+        1410,
+        65,
+        53
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "crop": {
+      "source": "GROUND",
+      "crop": [
+        447,
+        523,
+        510,
+        577
+      ],
+      "trim": [
+        0,
+        0,
+        63,
+        54
+      ],
+      "transformation": "opaque",
+      "sha256": "4bb9ee17064c6cce5d261f3d2821f602ade2d80cdfed92ed1e59c01289e64ca6",
+      "size": [
+        63,
+        54
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1276,
+        1410,
+        63,
+        54
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "loam": {
+      "source": "GROUND",
+      "crop": [
+        40,
+        325,
+        105,
+        381
+      ],
+      "trim": [
+        0,
+        0,
+        65,
+        56
+      ],
+      "transformation": "opaque",
+      "sha256": "cc43f712572792f6e7f408b76dc7b06fa86949c3659e1ef47d6d066b0f64034b",
+      "size": [
+        65,
+        56
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1341,
+        1410,
+        65,
+        56
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "sand": {
+      "source": "GROUND",
+      "crop": [
+        40,
+        591,
+        105,
+        653
+      ],
+      "trim": [
+        0,
+        0,
+        65,
+        62
+      ],
+      "transformation": "opaque",
+      "sha256": "c9f26984083ae6b7391c46a233b686f14b1e44eed131a77747ca3778da0dd779",
+      "size": [
+        65,
+        62
+      ],
+      "use": "terrain material",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1408,
+        1410,
+        65,
+        62
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "stream": {
+      "source": "WATER",
+      "crop": [
+        23,
+        24,
+        111,
+        58
+      ],
+      "trim": [
+        0,
+        0,
+        88,
+        34
+      ],
+      "transformation": "alpha",
+      "sha256": "a6ccf1d2157cb064a893940c37f68885c0f93193ace670e6616bff6fc3a84e15",
+      "size": [
+        88,
+        34
+      ],
+      "use": "water and ambient",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1475,
+        1410,
+        88,
+        34
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "deep": {
+      "source": "WATER",
+      "crop": [
+        24,
+        132,
+        111,
+        215
+      ],
+      "trim": [
+        0,
+        0,
+        87,
+        83
+      ],
+      "transformation": "alpha",
+      "sha256": "e67584ac4cfdce2fde9db92900558a8a4655ad3d3198798325a20dd8065fdc58",
+      "size": [
+        87,
+        83
+      ],
+      "use": "water and ambient",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1565,
+        1410,
+        87,
+        83
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "shallows": {
+      "source": "WATER",
+      "crop": [
+        120,
+        24,
+        211,
+        108
+      ],
+      "trim": [
+        0,
+        0,
+        91,
+        84
+      ],
+      "transformation": "alpha",
+      "sha256": "19859efb09dffb8283f91255725114248bf1dd1c13be0cf987107b470c8659ce",
+      "size": [
+        91,
+        84
+      ],
+      "use": "water and ambient",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1654,
+        1410,
+        91,
+        84
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "mist": {
+      "source": "WATER",
+      "crop": [
+        10,
+        747,
+        244,
+        835
+      ],
+      "trim": [
+        2,
+        5,
+        231,
+        80
+      ],
+      "transformation": "alpha",
+      "sha256": "1ca392174e541bbde2b193a00c5689bc48d9d02f14e4888c3225ede522114160",
+      "size": [
+        229,
+        75
+      ],
+      "use": "water and ambient",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1747,
+        1410,
+        229,
+        75
+      ],
+      "renderer_use": "review only",
+      "restriction": "contains stationary trees within the fog crop"
+    },
+    "ripple0": {
+      "source": "WATER",
+      "crop": [
+        758,
+        326,
+        818,
+        371
+      ],
+      "trim": [
+        3,
+        12,
+        56,
+        35
+      ],
+      "transformation": "alpha",
+      "sha256": "8b6b8e329f8f143e8e92a798544c92566063ce55c30d412eacbc0b68695e7099",
+      "size": [
+        53,
+        23
+      ],
+      "use": "expanding water ring frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1978,
+        1410,
+        53,
+        23
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ripple1": {
+      "source": "WATER",
+      "crop": [
+        823,
+        326,
+        898,
+        371
+      ],
+      "trim": [
+        3,
+        6,
+        71,
+        40
+      ],
+      "transformation": "alpha",
+      "sha256": "4c9ec9077506c44d2279083cf863a50475c2defda39449a995e06f6f5de69b1b",
+      "size": [
+        68,
+        34
+      ],
+      "use": "expanding water ring frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        1508,
+        68,
+        34
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ripple2": {
+      "source": "WATER",
+      "crop": [
+        902,
+        326,
+        990,
+        371
+      ],
+      "trim": [
+        3,
+        1,
+        83,
+        42
+      ],
+      "transformation": "alpha",
+      "sha256": "39eec853c53553d034253bde7e62c3343e9f30554b943f51e312983de9d9c8a0",
+      "size": [
+        80,
+        41
+      ],
+      "use": "expanding water ring frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        70,
+        1508,
+        80,
+        41
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ripple3": {
+      "source": "WATER",
+      "crop": [
+        992,
+        320,
+        1084,
+        371
+      ],
+      "trim": [
+        4,
+        7,
+        87,
+        48
+      ],
+      "transformation": "alpha",
+      "sha256": "18234d73724bf435a03d24fec137e5e4f976f058a655fc6ef988844e8dbd3a46",
+      "size": [
+        83,
+        41
+      ],
+      "use": "expanding water ring frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        152,
+        1508,
+        83,
+        41
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ripple4": {
+      "source": "WATER",
+      "crop": [
+        1087,
+        314,
+        1185,
+        371
+      ],
+      "trim": [
+        4,
+        5,
+        94,
+        54
+      ],
+      "transformation": "alpha",
+      "sha256": "cf295470e03428aed2c863ad830ea2feae4b5b2fb3cd39323606be9e11610f36",
+      "size": [
+        90,
+        49
+      ],
+      "use": "expanding water ring frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        237,
+        1508,
+        90,
+        49
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ripple5": {
+      "source": "WATER",
+      "crop": [
+        1190,
+        313,
+        1293,
+        372
+      ],
+      "trim": [
+        3,
+        5,
+        99,
+        55
+      ],
+      "transformation": "alpha",
+      "sha256": "41d208f35cfbb36c1bfa1f0897c74899db7908b297d7b08531de0ca3aca7bd81",
+      "size": [
+        96,
+        50
+      ],
+      "use": "expanding water ring frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        329,
+        1508,
+        96,
+        50
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ripple6": {
+      "source": "WATER",
+      "crop": [
+        1300,
+        311,
+        1430,
+        373
+      ],
+      "trim": [
+        2,
+        7,
+        122,
+        58
+      ],
+      "transformation": "alpha",
+      "sha256": "a516fca0a3d66c893198af608d282db6c2ebb5a43f0c45f82bee73af7836975c",
+      "size": [
+        120,
+        51
+      ],
+      "use": "expanding water ring frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        427,
+        1508,
+        120,
+        51
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "walker0": {
+      "source": "HUMAN",
+      "crop": [
+        37,
+        58,
+        94,
+        166
+      ],
+      "trim": [
+        1,
+        4,
+        55,
+        106
+      ],
+      "transformation": "parchment",
+      "sha256": "180f7245b700b11ff87ef95b478a492824342aadce0c13194df9c848ded9dfbb",
+      "size": [
+        54,
+        102
+      ],
+      "use": "citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        549,
+        1508,
+        54,
+        102
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "walker1": {
+      "source": "HUMAN",
+      "crop": [
+        193,
+        178,
+        227,
+        235
+      ],
+      "trim": [
+        0,
+        2,
+        32,
+        54
+      ],
+      "transformation": "parchment",
+      "sha256": "9744efe91e1c13cb898ef07b8c2f13b8ae366fc3662eac36a9d847f7ee9e571a",
+      "size": [
+        32,
+        52
+      ],
+      "use": "citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        605,
+        1508,
+        32,
+        52
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "walker2": {
+      "source": "HUMAN",
+      "crop": [
+        239,
+        178,
+        277,
+        235
+      ],
+      "trim": [
+        2,
+        3,
+        31,
+        54
+      ],
+      "transformation": "parchment",
+      "sha256": "7fa13627742e4f41ba84dec7ba470278d51cf37e64339d656b0557491eb609f8",
+      "size": [
+        29,
+        51
+      ],
+      "use": "citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        639,
+        1508,
+        29,
+        51
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "walker3": {
+      "source": "HUMAN",
+      "crop": [
+        284,
+        178,
+        321,
+        235
+      ],
+      "trim": [
+        1,
+        2,
+        31,
+        54
+      ],
+      "transformation": "parchment",
+      "sha256": "f24b5cb55f05e0bc2fb3a7e91e996f01ea315421855964038c2f8b5912b5e8ed",
+      "size": [
+        30,
+        52
+      ],
+      "use": "citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        670,
+        1508,
+        30,
+        52
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "walker4": {
+      "source": "HUMAN",
+      "crop": [
+        327,
+        178,
+        362,
+        235
+      ],
+      "trim": [
+        0,
+        3,
+        30,
+        54
+      ],
+      "transformation": "parchment",
+      "sha256": "c33d52ce77749c029cd4f6821fa29cd74263c494b93e581fdab07df622cbb74b",
+      "size": [
+        30,
+        51
+      ],
+      "use": "citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        702,
+        1508,
+        30,
+        51
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "coat0": {
+      "source": "HUMAN",
+      "crop": [
+        36,
+        376,
+        82,
+        438
+      ],
+      "trim": [
+        4,
+        5,
+        41,
+        62
+      ],
+      "transformation": "parchment",
+      "sha256": "cfc0ac8eaf727b011481d288c521b208b3fa1f888d66886ab1e0ebf84bf3ce21",
+      "size": [
+        37,
+        57
+      ],
+      "use": "red cloak citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        734,
+        1508,
+        37,
+        57
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "coat1": {
+      "source": "HUMAN",
+      "crop": [
+        194,
+        378,
+        236,
+        438
+      ],
+      "trim": [
+        2,
+        4,
+        37,
+        57
+      ],
+      "transformation": "parchment",
+      "sha256": "5f15c7cfc39f15d15ea46df562a5055df3ebc5e3d7d8af3a01f3a147f4254b9b",
+      "size": [
+        35,
+        53
+      ],
+      "use": "red cloak citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        773,
+        1508,
+        35,
+        53
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "coat2": {
+      "source": "HUMAN",
+      "crop": [
+        240,
+        378,
+        278,
+        438
+      ],
+      "trim": [
+        3,
+        4,
+        35,
+        57
+      ],
+      "transformation": "parchment",
+      "sha256": "e5716bad9a25a0e0b1ffc5f764f1cf36c564a31d8ed805b3f70c32f647001fc0",
+      "size": [
+        32,
+        53
+      ],
+      "use": "red cloak citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        810,
+        1508,
+        32,
+        53
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "coat3": {
+      "source": "HUMAN",
+      "crop": [
+        283,
+        378,
+        322,
+        438
+      ],
+      "trim": [
+        2,
+        4,
+        35,
+        57
+      ],
+      "transformation": "parchment",
+      "sha256": "0a3a86d7ca6f9440ea5068ec2cbd70fec00a2440d0e4117edfaac510c9a9798b",
+      "size": [
+        33,
+        53
+      ],
+      "use": "red cloak citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        844,
+        1508,
+        33,
+        53
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "coat4": {
+      "source": "HUMAN",
+      "crop": [
+        325,
+        378,
+        365,
+        438
+      ],
+      "trim": [
+        4,
+        4,
+        35,
+        57
+      ],
+      "transformation": "parchment",
+      "sha256": "5b195f04c0b40da9c7eea1cc5f8289ab2772807b6ab80755da19b3e118dcde1b",
+      "size": [
+        31,
+        53
+      ],
+      "use": "red cloak citizen idle or walk frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        879,
+        1508,
+        31,
+        53
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration",
+      "anchors": {
+        "feet": [
+          0.5,
+          1
+        ],
+        "head": [
+          0.5,
+          0.12
+        ],
+        "back": [
+          0.3,
+          0.43
+        ],
+        "hand": [
+          0.66,
+          0.6
+        ]
+      },
+      "attachmentStatus": "normalized sockets; garment-specific alignment awaits matching source poses"
+    },
+    "baker": {
+      "source": "HUMAN",
+      "crop": [
+        101,
+        58,
+        174,
+        165
+      ],
+      "trim": [
+        1,
+        4,
+        73,
+        106
+      ],
+      "transformation": "parchment",
+      "sha256": "fade4417103c4ee0c1b830b9ba9ae3a5eb5fba6c09f412b3e8b761da81b5a6ef",
+      "size": [
+        72,
+        102
+      ],
+      "use": "village resident",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        912,
+        1508,
+        72,
+        102
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "miller": {
+      "source": "HUMAN",
+      "crop": [
+        299,
+        58,
+        380,
+        165
+      ],
+      "trim": [
+        7,
+        4,
+        76,
+        106
+      ],
+      "transformation": "parchment",
+      "sha256": "fbd42a4357ae49a838be14991963a49da4fa129c6892ec42e7284b8418cceb47",
+      "size": [
+        69,
+        102
+      ],
+      "use": "village resident",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        986,
+        1508,
+        69,
+        102
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "merchant": {
+      "source": "HUMAN",
+      "crop": [
+        96,
+        266,
+        162,
+        365
+      ],
+      "trim": [
+        2,
+        3,
+        57,
+        98
+      ],
+      "transformation": "parchment",
+      "sha256": "53a9d244a7e5614a46c2d4e8a02355034784635a66594dfdb72c543e0c731865",
+      "size": [
+        55,
+        95
+      ],
+      "use": "village resident",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1057,
+        1508,
+        55,
+        95
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "guard": {
+      "source": "HUMAN",
+      "crop": [
+        30,
+        469,
+        106,
+        570
+      ],
+      "trim": [
+        3,
+        0,
+        66,
+        98
+      ],
+      "transformation": "parchment",
+      "sha256": "eecd9512480766292be3f59706b8ed7ddb9acea84a0d7e797ef72a18b679f8d9",
+      "size": [
+        63,
+        98
+      ],
+      "use": "village resident",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1114,
+        1508,
+        63,
+        98
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "gatherer": {
+      "source": "HUMAN",
+      "crop": [
+        962,
+        62,
+        1025,
+        165
+      ],
+      "trim": [
+        0,
+        3,
+        56,
+        102
+      ],
+      "transformation": "parchment",
+      "sha256": "1de743bee4964d15f5ae5d049881730ae3e33afd2cce708435f2c45704ec8b0d",
+      "size": [
+        56,
+        99
+      ],
+      "use": "village resident",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1179,
+        1508,
+        56,
+        99
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "traveler": {
+      "source": "HUMAN",
+      "crop": [
+        221,
+        260,
+        300,
+        365
+      ],
+      "trim": [
+        1,
+        3,
+        78,
+        104
+      ],
+      "transformation": "parchment",
+      "sha256": "e6f7bb24043dfb9f8b5bdc15eb7493dac7f6655a5ffcf1538802661279e668a3",
+      "size": [
+        77,
+        101
+      ],
+      "use": "village resident",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1237,
+        1508,
+        77,
+        101
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "herder": {
+      "source": "HUMAN",
+      "crop": [
+        754,
+        58,
+        827,
+        165
+      ],
+      "trim": [
+        0,
+        2,
+        73,
+        106
+      ],
+      "transformation": "parchment",
+      "sha256": "9231465f3d22d1d2fb1e2436e20f229fef3a23f8403bb8bb358398b0fe0fd7a3",
+      "size": [
+        73,
+        104
+      ],
+      "use": "village resident",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1316,
+        1508,
+        73,
+        104
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ewe": {
+      "source": "ANIMAL",
+      "crop": [
+        54,
+        145,
+        141,
+        213
+      ],
+      "trim": [
+        0,
+        2,
+        80,
+        67
+      ],
+      "transformation": "alpha",
+      "sha256": "83914d3cd659c23c6aba479194b7c84355f061cd3b59fd758a44e8d368a8929f",
+      "size": [
+        80,
+        65
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1391,
+        1508,
+        80,
+        65
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ram": {
+      "source": "ANIMAL",
+      "crop": [
+        139,
+        145,
+        225,
+        213
+      ],
+      "trim": [
+        0,
+        0,
+        84,
+        67
+      ],
+      "transformation": "alpha",
+      "sha256": "c5bf1317f369f50ff81e1d9688a8f769b2f300855aad8d8d67bab22c1f371e8e",
+      "size": [
+        84,
+        67
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1473,
+        1508,
+        84,
+        67
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "calf": {
+      "source": "ANIMAL",
+      "crop": [
+        874,
+        62,
+        983,
+        149
+      ],
+      "trim": [
+        1,
+        3,
+        107,
+        87
+      ],
+      "transformation": "alpha",
+      "sha256": "49f627582b0d8bddc98c3ec27d3a780151ec286f3b44bec3d2e04e2a4bd49726",
+      "size": [
+        106,
+        84
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1559,
+        1508,
+        106,
+        84
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "hen": {
+      "source": "ANIMAL",
+      "crop": [
+        1030,
+        143,
+        1098,
+        208
+      ],
+      "trim": [
+        0,
+        1,
+        64,
+        65
+      ],
+      "transformation": "alpha",
+      "sha256": "be910aaae0a234238d7bd32a9639bb30c4ffeb1dd5385b3b773a4fec34c8165e",
+      "size": [
+        64,
+        64
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1667,
+        1508,
+        64,
+        64
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "cat": {
+      "source": "ANIMAL",
+      "crop": [
+        962,
+        689,
+        1060,
+        808
+      ],
+      "trim": [
+        0,
+        8,
+        98,
+        119
+      ],
+      "transformation": "alpha",
+      "sha256": "f01cb9e158f375e03c9c6d6d0df44dfe592e4cff3e5d83c2d8f23f4e3b9e506a",
+      "size": [
+        98,
+        111
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1733,
+        1508,
+        98,
+        111
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "stag": {
+      "source": "ANIMAL",
+      "crop": [
+        6,
+        667,
+        150,
+        837
+      ],
+      "trim": [
+        0,
+        6,
+        144,
+        170
+      ],
+      "transformation": "alpha",
+      "sha256": "4261d88599ccb404a7fbc8ee3a15b21f8ecc9b70f5d501e132ac8d1746711eed",
+      "size": [
+        144,
+        164
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1833,
+        1508,
+        144,
+        164
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "grazedeer": {
+      "source": "ANIMAL",
+      "crop": [
+        6,
+        928,
+        99,
+        992
+      ],
+      "trim": [
+        0,
+        8,
+        93,
+        64
+      ],
+      "transformation": "alpha",
+      "sha256": "f769d9d945be87904f570a4f56bb609b1bee2addb35e8740e934add0d88e1815",
+      "size": [
+        93,
+        56
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        1674,
+        93,
+        56
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "sheep0": {
+      "source": "ANIMAL",
+      "crop": [
+        38,
+        279,
+        128,
+        335
+      ],
+      "trim": [
+        0,
+        4,
+        85,
+        55
+      ],
+      "transformation": "alpha",
+      "sha256": "8d9c922754709c48dfc701edb375a8da4ab824baaffa04691e208e600db43d6b",
+      "size": [
+        85,
+        51
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        95,
+        1674,
+        85,
+        51
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "sheep1": {
+      "source": "ANIMAL",
+      "crop": [
+        134,
+        279,
+        226,
+        335
+      ],
+      "trim": [
+        0,
+        5,
+        91,
+        55
+      ],
+      "transformation": "alpha",
+      "sha256": "9295cb8825e1b38fbcab4876f19a9c2018af8dea6dffe54bbc910a4818e72ec9",
+      "size": [
+        91,
+        50
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        182,
+        1674,
+        91,
+        50
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "sheep2": {
+      "source": "ANIMAL",
+      "crop": [
+        234,
+        283,
+        321,
+        336
+      ],
+      "trim": [
+        0,
+        6,
+        84,
+        51
+      ],
+      "transformation": "alpha",
+      "sha256": "e4e35a8be402c53db867ee453d63325c7b9819dba627b28c057310144eb4b178",
+      "size": [
+        84,
+        45
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        275,
+        1674,
+        84,
+        45
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "sheep3": {
+      "source": "ANIMAL",
+      "crop": [
+        327,
+        277,
+        424,
+        336
+      ],
+      "trim": [
+        0,
+        3,
+        94,
+        57
+      ],
+      "transformation": "alpha",
+      "sha256": "9c76d8b6ad57f8454c57750cc34ffd39b01706157a68b1da094e7fcbdf32e46f",
+      "size": [
+        94,
+        54
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        361,
+        1674,
+        94,
+        54
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "peck0": {
+      "source": "ANIMAL",
+      "crop": [
+        1021,
+        210,
+        1089,
+        274
+      ],
+      "trim": [
+        2,
+        5,
+        64,
+        64
+      ],
+      "transformation": "alpha",
+      "sha256": "a6d86cdf71ffbc010c829221f96a475184bb60bcc0f7099dc78a65bbd3737a8e",
+      "size": [
+        62,
+        59
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        457,
+        1674,
+        62,
+        59
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "peck1": {
+      "source": "ANIMAL",
+      "crop": [
+        1096,
+        210,
+        1174,
+        274
+      ],
+      "trim": [
+        5,
+        12,
+        71,
+        64
+      ],
+      "transformation": "alpha",
+      "sha256": "be988994f1e3c9a79e58ee467adf7b4d634989023db2af410474f91457c5ed3d",
+      "size": [
+        66,
+        52
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        521,
+        1674,
+        66,
+        52
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "peck2": {
+      "source": "ANIMAL",
+      "crop": [
+        1178,
+        210,
+        1257,
+        274
+      ],
+      "trim": [
+        4,
+        13,
+        70,
+        64
+      ],
+      "transformation": "alpha",
+      "sha256": "dff3e68248b452dd5a52387ea0166b65ba8815ddab6bfd836c4bfeee512c9366",
+      "size": [
+        66,
+        51
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        589,
+        1674,
+        66,
+        51
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "peck3": {
+      "source": "ANIMAL",
+      "crop": [
+        1261,
+        210,
+        1342,
+        274
+      ],
+      "trim": [
+        5,
+        15,
+        76,
+        64
+      ],
+      "transformation": "alpha",
+      "sha256": "c82c918004ce02475d6741fdf0cd36c65c18efbca5ec192f4d9e239932b9705b",
+      "size": [
+        71,
+        49
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        657,
+        1674,
+        71,
+        49
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "dog0": {
+      "source": "ANIMAL",
+      "crop": [
+        421,
+        827,
+        543,
+        904
+      ],
+      "trim": [
+        12,
+        0,
+        118,
+        73
+      ],
+      "transformation": "alpha",
+      "sha256": "4995a9e881127ca07d940773a6b5a10e69301f8ee16f4001c033b9981c025f3e",
+      "size": [
+        106,
+        73
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        730,
+        1674,
+        106,
+        73
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "dog1": {
+      "source": "ANIMAL",
+      "crop": [
+        546,
+        824,
+        668,
+        904
+      ],
+      "trim": [
+        2,
+        3,
+        117,
+        75
+      ],
+      "transformation": "alpha",
+      "sha256": "b7e84d49cd8d42c8480a985ce46e30831c36b52687c1afc325e362c380225e6f",
+      "size": [
+        115,
+        72
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        838,
+        1674,
+        115,
+        72
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "dog2": {
+      "source": "ANIMAL",
+      "crop": [
+        670,
+        825,
+        793,
+        904
+      ],
+      "trim": [
+        5,
+        1,
+        118,
+        74
+      ],
+      "transformation": "alpha",
+      "sha256": "3b7f7a782bc89329f3f1801bb81e2a8934a1978720f0d9091acbed7ce38544b7",
+      "size": [
+        113,
+        73
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        955,
+        1674,
+        113,
+        73
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "dog3": {
+      "source": "ANIMAL",
+      "crop": [
+        797,
+        823,
+        915,
+        904
+      ],
+      "trim": [
+        4,
+        3,
+        114,
+        75
+      ],
+      "transformation": "alpha",
+      "sha256": "365c49f02264e2201d1bb0bacf818b73b10c1fbfeca1e459a47bbd0befb37566",
+      "size": [
+        110,
+        72
+      ],
+      "use": "animal activity frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1070,
+        1674,
+        110,
+        72
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "crest": {
+      "source": "UI",
+      "crop": [
+        115,
+        6,
+        214,
+        74
+      ],
+      "trim": [
+        0,
+        3,
+        99,
+        68
+      ],
+      "transformation": "alpha",
+      "sha256": "b8a2325397efea25b0e078e2069d279eb631dd359b288ddddd78f114ca943c9f",
+      "size": [
+        99,
+        65
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1182,
+        1674,
+        99,
+        65
+      ],
+      "renderer_use": "review only",
+      "restriction": "attached parchment along lower edge"
+    },
+    "paper": {
+      "source": "UI",
+      "crop": [
+        811,
+        798,
+        907,
+        833
+      ],
+      "trim": [
+        0,
+        0,
+        96,
+        35
+      ],
+      "transformation": "alpha",
+      "sha256": "84455f01882140f8f23bfd499f6edb6ec8e68d57150bccf8c4c1d37a467c1c36",
+      "size": [
+        96,
+        35
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1283,
+        1674,
+        96,
+        35
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "corner": {
+      "source": "UI",
+      "crop": [
+        1292,
+        928,
+        1358,
+        998
+      ],
+      "trim": [
+        3,
+        6,
+        61,
+        64
+      ],
+      "transformation": "alpha",
+      "sha256": "5d47d88c634633082f026e6db24b91b6ddf462a6142bfcfea562f41ba2b620e6",
+      "size": [
+        58,
+        58
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1381,
+        1674,
+        58,
+        58
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "divider": {
+      "source": "UI",
+      "crop": [
+        1063,
+        937,
+        1269,
+        967
+      ],
+      "trim": [
+        0,
+        2,
+        206,
+        28
+      ],
+      "transformation": "alpha",
+      "sha256": "32426bcc05358be27367209347055063868a341ffca9d7e40d77d13c1b5f6054",
+      "size": [
+        206,
+        26
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1441,
+        1674,
+        206,
+        26
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "ribbon": {
+      "source": "UI",
+      "crop": [
+        1064,
+        728,
+        1188,
+        922
+      ],
+      "trim": [
+        4,
+        7,
+        119,
+        191
+      ],
+      "transformation": "alpha",
+      "sha256": "5a6a7f42f8ebb23a4b1e3de01320293af528a56406731b3d22fadd7bc994a5d4",
+      "size": [
+        115,
+        184
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1649,
+        1674,
+        115,
+        184
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "loadvista": {
+      "source": "UI",
+      "crop": [
+        571,
+        87,
+        847,
+        181
+      ],
+      "trim": [
+        0,
+        0,
+        276,
+        94
+      ],
+      "transformation": "alpha",
+      "sha256": "174a0e6fd8b499e344340028908e16e6b60c3d126c1ad064deeaa844e22c052d",
+      "size": [
+        276,
+        94
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        1766,
+        1674,
+        276,
+        94
+      ],
+      "renderer_use": "review only",
+      "restriction": "illustrative loading reference only"
+    },
+    "townseal": {
+      "source": "UI",
+      "crop": [
+        299,
+        932,
+        433,
+        1067
+      ],
+      "trim": [
+        4,
+        5,
+        126,
+        133
+      ],
+      "transformation": "alpha",
+      "sha256": "919ef86f22a06f9f2665965f49b58b1a2d21a623868dc1269ca25891ad83bf28",
+      "size": [
+        122,
+        128
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        0,
+        1860,
+        122,
+        128
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "panel": {
+      "source": "UI",
+      "crop": [
+        1161,
+        637,
+        1433,
+        731
+      ],
+      "trim": [
+        5,
+        1,
+        268,
+        91
+      ],
+      "transformation": "alpha",
+      "sha256": "64d6821a4b4dc992d6387cea40063c67f4016019086ab3653b2ab2f2be45e97a",
+      "size": [
+        263,
+        90
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        124,
+        1860,
+        263,
+        90
+      ],
+      "renderer_use": "review only",
+      "restriction": "contains baked tip text"
+    },
+    "leafcorner": {
+      "source": "UI",
+      "crop": [
+        1363,
+        934,
+        1431,
+        997
+      ],
+      "trim": [
+        3,
+        0,
+        63,
+        58
+      ],
+      "transformation": "alpha",
+      "sha256": "f7ddadd5db170090cf9ada735ffbff072b0ae2a0bfe51370668e6cfd6ab2c240",
+      "size": [
+        60,
+        58
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        389,
+        1860,
+        60,
+        58
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "edge": {
+      "source": "UI",
+      "crop": [
+        525,
+        733,
+        540,
+        919
+      ],
+      "trim": [
+        0,
+        0,
+        15,
+        186
+      ],
+      "transformation": "alpha",
+      "sha256": "544f64eaf4c761c0f8d27786a6f3db8609907459e0055e503a9bde5de164f88f",
+      "size": [
+        15,
+        186
+      ],
+      "use": "interface trim or paper",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        451,
+        1860,
+        15,
+        186
+      ],
+      "renderer_use": "review only",
+      "restriction": "partial scroll edge"
+    },
+    "maprim": {
+      "source": "UI",
+      "crop": [
+        1279,
+        287,
+        1432,
+        438
+      ],
+      "trim": [
+        2,
+        2,
+        151,
+        149
+      ],
+      "transformation": "frame",
+      "sha256": "bc99a3b6967fa1b7a228d1d4637dda535bba38b9c50b478416b7900074840aca",
+      "size": [
+        149,
+        147
+      ],
+      "use": "live minimap border; baked map and controls removed",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        468,
+        1860,
+        149,
+        147
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "tuft": {
+      "source": "NATURE",
+      "crop": [
+        1014,
+        938,
+        1086,
+        994
+      ],
+      "trim": [
+        16,
+        14,
+        65,
+        50
+      ],
+      "transformation": "foliage",
+      "sha256": "e846877e56d8b0819c3b4f4117fc1d5cb968c110f47da728ec2ab3dd0720a227",
+      "size": [
+        49,
+        36
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        619,
+        1860,
+        49,
+        36
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "grassflowers": {
+      "source": "NATURE",
+      "crop": [
+        1174,
+        940,
+        1241,
+        996
+      ],
+      "trim": [
+        11,
+        14,
+        66,
+        50
+      ],
+      "transformation": "foliage",
+      "sha256": "558b1152be7ac8b42127820b9a8e1a95a5421b6a9ca2049905d54f55947a83b2",
+      "size": [
+        55,
+        36
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        670,
+        1860,
+        55,
+        36
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rush": {
+      "source": "NATURE",
+      "crop": [
+        790,
+        548,
+        853,
+        619
+      ],
+      "trim": [
+        1,
+        15,
+        61,
+        69
+      ],
+      "transformation": "foliage",
+      "sha256": "6cb4452b4fedb2fb8d5198bbf6eb069fa5c0a3e41547ae4342444a921a6f2dd7",
+      "size": [
+        60,
+        54
+      ],
+      "use": "scenery",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        727,
+        1860,
+        60,
+        54
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "leafdrift0": {
+      "source": "VFX",
+      "crop": [
+        1094,
+        976,
+        1118,
+        990
+      ],
+      "trim": [
+        3,
+        1,
+        21,
+        14
+      ],
+      "transformation": "parchment",
+      "sha256": "b421fdca538e33e02503d259ff63d87d6624b3551a7512a98cf947ed0fc42153",
+      "size": [
+        18,
+        13
+      ],
+      "use": "ambient leaf animation frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        789,
+        1860,
+        18,
+        13
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "leafdrift1": {
+      "source": "VFX",
+      "crop": [
+        1151,
+        974,
+        1176,
+        990
+      ],
+      "trim": [
+        1,
+        2,
+        22,
+        15
+      ],
+      "transformation": "parchment",
+      "sha256": "02e0f40eaf8ef9ab2e12a03dbcbe36b3fef086b9bd81fcccb8cefa2394ea4663",
+      "size": [
+        21,
+        13
+      ],
+      "use": "ambient leaf animation frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        809,
+        1860,
+        21,
+        13
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "leafdrift2": {
+      "source": "VFX",
+      "crop": [
+        1204,
+        973,
+        1230,
+        987
+      ],
+      "trim": [
+        3,
+        2,
+        22,
+        14
+      ],
+      "transformation": "parchment",
+      "sha256": "e8513da92d69f7eb8a22aa8bd2eca4a058662d123ff12f200d486e67baa6e9ba",
+      "size": [
+        19,
+        12
+      ],
+      "use": "ambient leaf animation frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        832,
+        1860,
+        19,
+        12
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "leafdrift3": {
+      "source": "VFX",
+      "crop": [
+        1257,
+        971,
+        1283,
+        986
+      ],
+      "trim": [
+        5,
+        3,
+        22,
+        14
+      ],
+      "transformation": "parchment",
+      "sha256": "3e57f568f0689eb8df14aaf2170e6326408ab2b6249533ff20740dc122aebed4",
+      "size": [
+        17,
+        11
+      ],
+      "use": "ambient leaf animation frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        853,
+        1860,
+        17,
+        11
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "leafdrift4": {
+      "source": "VFX",
+      "crop": [
+        1314,
+        973,
+        1332,
+        986
+      ],
+      "trim": [
+        2,
+        2,
+        15,
+        10
+      ],
+      "transformation": "parchment",
+      "sha256": "c60fa14d402d03a5e2288945cb4c6a165459450d4173da8f56f4dca8532fdd2d",
+      "size": [
+        13,
+        8
+      ],
+      "use": "ambient leaf animation frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        872,
+        1860,
+        13,
+        8
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "leafdrift5": {
+      "source": "VFX",
+      "crop": [
+        1359,
+        974,
+        1379,
+        986
+      ],
+      "trim": [
+        3,
+        1,
+        15,
+        9
+      ],
+      "transformation": "parchment",
+      "sha256": "dc8cc7d5dc9cb4c57bb2a4a58911c59dad898e7e991adaf895519b1de7699943",
+      "size": [
+        12,
+        8
+      ],
+      "use": "ambient leaf animation frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        887,
+        1860,
+        12,
+        8
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rain0": {
+      "source": "VFX",
+      "crop": [
+        133,
+        806,
+        146,
+        821
+      ],
+      "trim": [
+        4,
+        6,
+        10,
+        14
+      ],
+      "transformation": "parchment",
+      "sha256": "352cd731bad6196e9f28d1485c88bd0ba8747e401f39d64ae5f4af111010fd92",
+      "size": [
+        6,
+        8
+      ],
+      "use": "light rain frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        901,
+        1860,
+        6,
+        8
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rain1": {
+      "source": "VFX",
+      "crop": [
+        163,
+        806,
+        176,
+        821
+      ],
+      "trim": [
+        3,
+        4,
+        10,
+        14
+      ],
+      "transformation": "parchment",
+      "sha256": "4966562eefac22515305c9e47f155158ac8313de7c2a5c8b16f05d96bf16e808",
+      "size": [
+        7,
+        10
+      ],
+      "use": "light rain frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        909,
+        1860,
+        7,
+        10
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rain2": {
+      "source": "VFX",
+      "crop": [
+        192,
+        806,
+        205,
+        821
+      ],
+      "trim": [
+        3,
+        3,
+        10,
+        13
+      ],
+      "transformation": "parchment",
+      "sha256": "6485e1ac26bc3747826a3833b93ab180a9db0d407f345a049107a3667a4f989d",
+      "size": [
+        7,
+        10
+      ],
+      "use": "light rain frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        918,
+        1860,
+        7,
+        10
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rain3": {
+      "source": "VFX",
+      "crop": [
+        221,
+        806,
+        234,
+        821
+      ],
+      "trim": [
+        3,
+        3,
+        10,
+        13
+      ],
+      "transformation": "parchment",
+      "sha256": "9dce8e4d7eec6a0fbe2d80686b0a323a9c1abb940806849b6b60aa5f24d3f8d6",
+      "size": [
+        7,
+        10
+      ],
+      "use": "light rain frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        927,
+        1860,
+        7,
+        10
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rain4": {
+      "source": "VFX",
+      "crop": [
+        250,
+        806,
+        263,
+        821
+      ],
+      "trim": [
+        3,
+        3,
+        11,
+        13
+      ],
+      "transformation": "parchment",
+      "sha256": "b8464866dd99df9875a2ecc0bd42f1c4e60508db6ebbf5baf5084219d0ecbe2e",
+      "size": [
+        8,
+        10
+      ],
+      "use": "light rain frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        936,
+        1860,
+        8,
+        10
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rain5": {
+      "source": "VFX",
+      "crop": [
+        280,
+        806,
+        293,
+        821
+      ],
+      "trim": [
+        2,
+        3,
+        9,
+        14
+      ],
+      "transformation": "parchment",
+      "sha256": "e9088202745661a76fd07ee95e2667655fedfb4cbc1e331f9109d7148303e103",
+      "size": [
+        7,
+        11
+      ],
+      "use": "light rain frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        946,
+        1860,
+        7,
+        11
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rain6": {
+      "source": "VFX",
+      "crop": [
+        308,
+        806,
+        321,
+        821
+      ],
+      "trim": [
+        3,
+        3,
+        10,
+        13
+      ],
+      "transformation": "parchment",
+      "sha256": "a889013c6e271d107454f575f42b80d784e842400954ef7c7769a6891c4519f5",
+      "size": [
+        7,
+        10
+      ],
+      "use": "light rain frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        955,
+        1860,
+        7,
+        10
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "rain7": {
+      "source": "VFX",
+      "crop": [
+        334,
+        806,
+        347,
+        821
+      ],
+      "trim": [
+        4,
+        4,
+        11,
+        13
+      ],
+      "transformation": "parchment",
+      "sha256": "7f35665b53c395df43668f597bd91f3193d06c9d7c00cdcf4a71bf32105dbe6d",
+      "size": [
+        7,
+        9
+      ],
+      "use": "light rain frame",
+      "approval": "original approved; derivative pending owner review",
+      "rect": [
+        964,
+        1860,
+        7,
+        9
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "footbridge-front": {
+      "source": "SETTLEMENT",
+      "crop": [
+        1082,
+        959,
+        1271,
+        1060
+      ],
+      "trim": [
+        0,
+        0,
+        189,
+        101
+      ],
+      "transformation": "near-rail",
+      "sha256": "e909b6456b3a334e6b785c57d3c4be5666b8e508239aea812589992ce1b329ad",
+      "size": [
+        189,
+        101
+      ],
+      "use": "depth layer of the existing Alder Vale footbridge",
+      "approval": "original approved; derivative pending owner review",
+      "retained_source_polygons": [
+        [
+          [
+            45,
+            51
+          ],
+          [
+            60,
+            45
+          ],
+          [
+            100,
+            28
+          ],
+          [
+            139,
+            19
+          ],
+          [
+            139,
+            24
+          ],
+          [
+            104,
+            32
+          ],
+          [
+            62,
+            51
+          ],
+          [
+            46,
+            57
+          ]
+        ],
+        [
+          [
+            45,
+            42
+          ],
+          [
+            60,
+            36
+          ],
+          [
+            102,
+            18
+          ],
+          [
+            139,
+            10
+          ],
+          [
+            139,
+            15
+          ],
+          [
+            105,
+            23
+          ],
+          [
+            63,
+            42
+          ],
+          [
+            45,
+            48
+          ]
+        ],
+        [
+          [
+            59,
+            29
+          ],
+          [
+            61,
+            27
+          ],
+          [
+            66,
+            27
+          ],
+          [
+            68,
+            31
+          ],
+          [
+            67,
+            56
+          ],
+          [
+            64,
+            60
+          ],
+          [
+            59,
+            58
+          ]
+        ],
+        [
+          [
+            99,
+            19
+          ],
+          [
+            102,
+            16
+          ],
+          [
+            106,
+            17
+          ],
+          [
+            108,
+            20
+          ],
+          [
+            107,
+            43
+          ],
+          [
+            103,
+            46
+          ],
+          [
+            99,
+            44
+          ]
+        ],
+        [
+          [
+            134,
+            9
+          ],
+          [
+            137,
+            6
+          ],
+          [
+            142,
+            7
+          ],
+          [
+            143,
+            10
+          ],
+          [
+            143,
+            35
+          ],
+          [
+            137,
+            38
+          ],
+          [
+            134,
+            35
+          ]
+        ],
+        [
+          [
+            3,
+            49
+          ],
+          [
+            15,
+            48
+          ],
+          [
+            32,
+            53
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            62,
+            59
+          ],
+          [
+            100,
+            43
+          ],
+          [
+            139,
+            36
+          ],
+          [
+            157,
+            37
+          ],
+          [
+            176,
+            37
+          ],
+          [
+            183,
+            40
+          ],
+          [
+            187,
+            84
+          ],
+          [
+            157,
+            88
+          ],
+          [
+            143,
+            80
+          ],
+          [
+            119,
+            76
+          ],
+          [
+            112,
+            68
+          ],
+          [
+            110,
+            60
+          ],
+          [
+            103,
+            57
+          ],
+          [
+            90,
+            59
+          ],
+          [
+            78,
+            66
+          ],
+          [
+            67,
+            82
+          ],
+          [
+            68,
+            94
+          ],
+          [
+            52,
+            101
+          ],
+          [
+            7,
+            92
+          ]
+        ]
+      ],
+      "rect": [
+        973,
+        1860,
+        189,
+        101
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "timber-span": {
+      "source": "medieval_bridge_sprite_atlas",
+      "crop": [
+        382,
+        29,
+        719,
+        175
+      ],
+      "trim": [
+        0,
+        0,
+        337,
+        146
+      ],
+      "transformation": "source-alpha extraction with recovered exterior removed",
+      "sha256": "036526a22af4751013e1468118315c38542c2f4d99771213fc1e22a7226816ac",
+      "size": [
+        337,
+        146
+      ],
+      "use": "walkable bridge",
+      "approval": "individual visual and technical inspection",
+      "recovery_id": "world/bridge/02",
+      "recovery_path": "exports/review_required/world/bridge/02.png",
+      "recovery_sha256": "147e5a98492571a1ff6cf215d6d618a59107c7ac09ccad6f6169e8d66553e15f",
+      "rect": [
+        1164,
+        1860,
+        337,
+        146
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "log-span": {
+      "source": "medieval_bridge_sprite_atlas",
+      "crop": [
+        1098,
+        32,
+        1421,
+        155
+      ],
+      "trim": [
+        0,
+        0,
+        323,
+        123
+      ],
+      "transformation": "source-alpha extraction with recovered exterior removed",
+      "sha256": "415fa2a16b391b281b54ae2995cd1aa2c64aa848958811417fceb269ee125eec",
+      "size": [
+        323,
+        123
+      ],
+      "use": "walkable bridge",
+      "approval": "individual visual and technical inspection",
+      "recovery_id": "world/bridge/04",
+      "recovery_path": "exports/review_required/world/bridge/04.png",
+      "recovery_sha256": "e143212d70826ccaa06dfa4b8f408fcf91a61e8e00c1378691b2762d7a19a204",
+      "rect": [
+        1503,
+        1860,
+        323,
+        123
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "mason-span": {
+      "source": "medieval_bridge_sprite_atlas",
+      "crop": [
+        376,
+        212,
+        694,
+        332
+      ],
+      "trim": [
+        0,
+        0,
+        318,
+        120
+      ],
+      "transformation": "source-alpha extraction with recovered exterior removed",
+      "sha256": "e197836f9157d2a03a5ac3db9bb3b46c1b6c77e9b56fc0d1e680d6ab524e2221",
+      "size": [
+        318,
+        120
+      ],
+      "use": "walkable bridge",
+      "approval": "individual visual and technical inspection",
+      "recovery_id": "world/bridge/06",
+      "recovery_path": "exports/review_required/world/bridge/06.png",
+      "recovery_sha256": "8bc111c1093f4a31c661e33acd23a49254042223aa204017cb5c65a7c2690479",
+      "rect": [
+        0,
+        2048,
+        318,
+        120
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "garden-span": {
+      "source": "medieval_bridge_sprite_atlas",
+      "crop": [
+        16,
+        373,
+        347,
+        513
+      ],
+      "trim": [
+        0,
+        0,
+        331,
+        140
+      ],
+      "transformation": "source-alpha extraction with recovered exterior removed",
+      "sha256": "ed76d2226c2cfe94b20696d6c6d75dbb99d88cdad456f7ff23f5808902f54529",
+      "size": [
+        331,
+        140
+      ],
+      "use": "walkable bridge",
+      "approval": "individual visual and technical inspection",
+      "recovery_id": "world/bridge/09",
+      "recovery_path": "exports/review_required/world/bridge/09.png",
+      "recovery_sha256": "720be85eb923595c6f7aea5ee8ea5fdfe9b91a6d1fc2f36450806880b1a754e7",
+      "rect": [
+        320,
+        2048,
+        331,
+        140
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "shield-span": {
+      "source": "medieval_bridge_sprite_atlas",
+      "crop": [
+        1069,
+        365,
+        1437,
+        510
+      ],
+      "trim": [
+        0,
+        0,
+        368,
+        145
+      ],
+      "transformation": "source-alpha extraction with recovered exterior removed",
+      "sha256": "d7f7aeb586bf47f6e1857bc224ca6c9056b62055323f2e25fa50a4334e9b15e7",
+      "size": [
+        368,
+        145
+      ],
+      "use": "walkable bridge",
+      "approval": "individual visual and technical inspection",
+      "recovery_id": "world/bridge/12",
+      "recovery_path": "exports/review_required/world/bridge/12.png",
+      "recovery_sha256": "6c3769ee3d94ce849bb7ef10aadf62145efe5463b30e626f0546762a3de12a2c",
+      "rect": [
+        653,
+        2048,
+        368,
+        145
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    },
+    "lake-pier": {
+      "source": "medieval_river_crossing_spritesheet",
+      "crop": [
+        7,
+        702,
+        278,
+        864
+      ],
+      "trim": [
+        0,
+        0,
+        271,
+        162
+      ],
+      "transformation": "source-alpha extraction with recovered exterior removed",
+      "sha256": "c9f56fbb9ee0616e4e579d6dea4139fef8e1d7b91fc26e8ab701c04064da652a",
+      "size": [
+        271,
+        162
+      ],
+      "use": "shore infrastructure",
+      "approval": "individual visual and technical inspection",
+      "recovery_id": "world/river_structure/16",
+      "recovery_path": "exports/review_required/world/river_structure/16.png",
+      "recovery_sha256": "948c1003643e86b0ea795b54c952f7cd30ea0b820f7f04c8070bf07b0b830b32",
+      "rect": [
+        1023,
+        2048,
+        271,
+        162
+      ],
+      "renderer_use": "source-verified candidate; see records/asset_usage.json for integration"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "timber-span": {
+    "id": "world/bridge/02",
+    "type": "world_structure",
+    "source_sheet": "medieval_bridge_sprite_atlas.png",
+    "source_cell": [
+      362,
+      0,
+      724,
+      180
+    ],
+    "foreground_source_box": [
+      382,
+      29,
+      719,
+      175
+    ],
+    "path": "exports/review_required/world/bridge/02.png",
+    "raw_path": "source_crops/world/bridge/02.png",
+    "width": 343,
+    "height": 152,
+    "status": "review_required",
+    "sha256": "147e5a98492571a1ff6cf215d6d618a59107c7ac09ccad6f6169e8d66553e15f",
+    "method": "alpha",
+    "production_approved": false,
+    "source_sha256": "8481d99f8c5ec759f6d02f02b4ef043c70ce0c159e787f3ee7985ef0cd7505bf"
+  },
+  "log-span": {
+    "id": "world/bridge/04",
+    "type": "world_structure",
+    "source_sheet": "medieval_bridge_sprite_atlas.png",
+    "source_cell": [
+      1091,
+      0,
+      1448,
+      180
+    ],
+    "foreground_source_box": [
+      1098,
+      32,
+      1421,
+      155
+    ],
+    "path": "exports/review_required/world/bridge/04.png",
+    "raw_path": "source_crops/world/bridge/04.png",
+    "width": 329,
+    "height": 129,
+    "status": "review_required",
+    "sha256": "e143212d70826ccaa06dfa4b8f408fcf91a61e8e00c1378691b2762d7a19a204",
+    "method": "alpha",
+    "production_approved": false,
+    "source_sha256": "8481d99f8c5ec759f6d02f02b4ef043c70ce0c159e787f3ee7985ef0cd7505bf"
+  },
+  "mason-span": {
+    "id": "world/bridge/06",
+    "type": "world_structure",
+    "source_sheet": "medieval_bridge_sprite_atlas.png",
+    "source_cell": [
+      367,
+      180,
+      703,
+      345
+    ],
+    "foreground_source_box": [
+      376,
+      212,
+      694,
+      332
+    ],
+    "path": "exports/review_required/world/bridge/06.png",
+    "raw_path": "source_crops/world/bridge/06.png",
+    "width": 324,
+    "height": 126,
+    "status": "review_required",
+    "sha256": "8bc111c1093f4a31c661e33acd23a49254042223aa204017cb5c65a7c2690479",
+    "method": "alpha",
+    "production_approved": false,
+    "source_sha256": "8481d99f8c5ec759f6d02f02b4ef043c70ce0c159e787f3ee7985ef0cd7505bf"
+  },
+  "garden-span": {
+    "id": "world/bridge/09",
+    "type": "world_structure",
+    "source_sheet": "medieval_bridge_sprite_atlas.png",
+    "source_cell": [
+      0,
+      345,
+      360,
+      524
+    ],
+    "foreground_source_box": [
+      16,
+      373,
+      347,
+      513
+    ],
+    "path": "exports/review_required/world/bridge/09.png",
+    "raw_path": "source_crops/world/bridge/09.png",
+    "width": 337,
+    "height": 146,
+    "status": "review_required",
+    "sha256": "720be85eb923595c6f7aea5ee8ea5fdfe9b91a6d1fc2f36450806880b1a754e7",
+    "method": "alpha",
+    "production_approved": false,
+    "source_sha256": "8481d99f8c5ec759f6d02f02b4ef043c70ce0c159e787f3ee7985ef0cd7505bf"
+  },
+  "shield-span": {
+    "id": "world/bridge/12",
+    "type": "world_structure",
+    "source_sheet": "medieval_bridge_sprite_atlas.png",
+    "source_cell": [
+      1062,
+      345,
+      1448,
+      524
+    ],
+    "foreground_source_box": [
+      1069,
+      365,
+      1437,
+      510
+    ],
+    "path": "exports/review_required/world/bridge/12.png",
+    "raw_path": "source_crops/world/bridge/12.png",
+    "width": 374,
+    "height": 151,
+    "status": "review_required",
+    "sha256": "6c3769ee3d94ce849bb7ef10aadf62145efe5463b30e626f0546762a3de12a2c",
+    "method": "alpha",
+    "production_approved": false,
+    "source_sha256": "8481d99f8c5ec759f6d02f02b4ef043c70ce0c159e787f3ee7985ef0cd7505bf"
+  },
+  "lake-pier": {
+    "id": "world/river_structure/16",
+    "type": "world_structure",
+    "source_sheet": "medieval_river_crossing_spritesheet.png",
+    "source_cell": [
+      0,
+      652,
+      280,
+      891
+    ],
+    "foreground_source_box": [
+      7,
+      702,
+      278,
+      864
+    ],
+    "path": "exports/review_required/world/river_structure/16.png",
+    "raw_path": "source_crops/world/river_structure/16.png",
+    "width": 277,
+    "height": 168,
+    "status": "review_required",
+    "sha256": "948c1003643e86b0ea795b54c952f7cd30ea0b820f7f04c8070bf07b0b830b32",
+    "method": "alpha",
+    "production_approved": false,
+    "source_sha256": "da346aebfbe2764b8ec38fab851c062836418f63491aedceada2d038667f6ea3"
+  }
+}

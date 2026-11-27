@@ -1,0 +1,719 @@
+{
+  "realms": [
+    {
+      "id": 0,
+      "name": "Alderreach",
+      "value": "Ambition",
+      "color": "#b89354",
+      "x": 470,
+      "y": 430,
+      "tradition": "Orchard commons",
+      "description": "The alder villages share cider presses, sheep runs and weekly market greens.",
+      "biome": "orchard"
+    },
+    {
+      "id": 1,
+      "name": "Vellmere",
+      "value": "Knowledge",
+      "color": "#6596ab",
+      "x": 1510,
+      "y": 340,
+      "tradition": "Lake ferrymen",
+      "description": "Fishing households maintain reed channels and ferry approaches.",
+      "biome": "fen"
+    },
+    {
+      "id": 2,
+      "name": "Greyhaven",
+      "value": "Loyalty",
+      "color": "#9b9d8a",
+      "x": 2560,
+      "y": 485,
+      "tradition": "Highland drovers",
+      "description": "Ridge clans meet at stone drove roads above the pine woods.",
+      "biome": "highland"
+    },
+    {
+      "id": 3,
+      "name": "Westridge",
+      "value": "Freedom",
+      "color": "#75935c",
+      "x": 385,
+      "y": 1150,
+      "tradition": "Woodland foresters",
+      "description": "Managed oak coppices divide the timber settlements.",
+      "biome": "woodland"
+    },
+    {
+      "id": 4,
+      "name": "Hearthwick",
+      "value": "Ingenuity",
+      "color": "#bc8255",
+      "x": 1500,
+      "y": 1170,
+      "tradition": "Grain cooperatives",
+      "description": "Threshing yards and shared granaries surround the coach roads.",
+      "biome": "grain"
+    },
+    {
+      "id": 5,
+      "name": "Stoneward",
+      "value": "Justice",
+      "color": "#8c95b7",
+      "x": 2600,
+      "y": 1160,
+      "tradition": "Stonecutters",
+      "description": "Quarry hamlets maintain the eastern escarpment roads.",
+      "biome": "quarry"
+    },
+    {
+      "id": 6,
+      "name": "Ironmarch",
+      "value": "Resolve",
+      "color": "#ae6657",
+      "x": 560,
+      "y": 1870,
+      "tradition": "March wardens",
+      "description": "Watch villages maintain signal posts above the southern passes.",
+      "biome": "march"
+    },
+    {
+      "id": 7,
+      "name": "Crownwell",
+      "value": "Creation",
+      "color": "#a884a1",
+      "x": 1520,
+      "y": 1910,
+      "tradition": "Garden guilds",
+      "description": "Orchards and market gardens cluster around the sheltered lake.",
+      "biome": "garden"
+    },
+    {
+      "id": 8,
+      "name": "Farbrook",
+      "value": "Discovery",
+      "color": "#5c9b8e",
+      "x": 2472,
+      "y": 1850,
+      "tradition": "River pilots",
+      "description": "Boat landings and pasture hamlets follow the broken wetland shores.",
+      "biome": "wetland"
+    }
+  ],
+  "provinces": [
+    {
+      "id": 0,
+      "realm": 0,
+      "name": "Alder Vale",
+      "x": 290,
+      "y": 270
+    },
+    {
+      "id": 1,
+      "realm": 0,
+      "name": "West Barrows",
+      "x": 660,
+      "y": 280
+    },
+    {
+      "id": 2,
+      "realm": 0,
+      "name": "Kingswood",
+      "x": 300,
+      "y": 610
+    },
+    {
+      "id": 3,
+      "realm": 0,
+      "name": "Golden Downs",
+      "x": 650,
+      "y": 600
+    },
+    {
+      "id": 4,
+      "realm": 1,
+      "name": "Glasswater",
+      "x": 1330,
+      "y": 180
+    },
+    {
+      "id": 5,
+      "realm": 1,
+      "name": "Northmere",
+      "x": 1700,
+      "y": 190
+    },
+    {
+      "id": 6,
+      "realm": 1,
+      "name": "Scribesfield",
+      "x": 1340,
+      "y": 520
+    },
+    {
+      "id": 7,
+      "realm": 1,
+      "name": "Silverfen",
+      "x": 1690,
+      "y": 510
+    },
+    {
+      "id": 8,
+      "realm": 2,
+      "name": "Grey Coast",
+      "x": 2380,
+      "y": 325
+    },
+    {
+      "id": 9,
+      "realm": 2,
+      "name": "Highwatch",
+      "x": 2750,
+      "y": 335
+    },
+    {
+      "id": 10,
+      "realm": 2,
+      "name": "Gull Vale",
+      "x": 2384,
+      "y": 659
+    },
+    {
+      "id": 11,
+      "realm": 2,
+      "name": "Eastfold",
+      "x": 2740,
+      "y": 655
+    },
+    {
+      "id": 12,
+      "realm": 3,
+      "name": "Oak March",
+      "x": 205,
+      "y": 990
+    },
+    {
+      "id": 13,
+      "realm": 3,
+      "name": "Wildbank",
+      "x": 575,
+      "y": 1000
+    },
+    {
+      "id": 14,
+      "realm": 3,
+      "name": "Greenford",
+      "x": 215,
+      "y": 1330
+    },
+    {
+      "id": 15,
+      "realm": 3,
+      "name": "Briarwood",
+      "x": 565,
+      "y": 1320
+    },
+    {
+      "id": 16,
+      "realm": 4,
+      "name": "Hearth Plain",
+      "x": 1320,
+      "y": 1010
+    },
+    {
+      "id": 17,
+      "realm": 4,
+      "name": "Millhaven",
+      "x": 1690,
+      "y": 1020
+    },
+    {
+      "id": 18,
+      "realm": 4,
+      "name": "Crossroads",
+      "x": 1330,
+      "y": 1350
+    },
+    {
+      "id": 19,
+      "realm": 4,
+      "name": "Amber Fields",
+      "x": 1680,
+      "y": 1340
+    },
+    {
+      "id": 20,
+      "realm": 5,
+      "name": "Stone Basin",
+      "x": 2420,
+      "y": 1000
+    },
+    {
+      "id": 21,
+      "realm": 5,
+      "name": "Eastwall",
+      "x": 2790,
+      "y": 1010
+    },
+    {
+      "id": 22,
+      "realm": 5,
+      "name": "Raven Ridge",
+      "x": 2430,
+      "y": 1340
+    },
+    {
+      "id": 23,
+      "realm": 5,
+      "name": "Cedar Gate",
+      "x": 2780,
+      "y": 1330
+    },
+    {
+      "id": 24,
+      "realm": 6,
+      "name": "Iron Vale",
+      "x": 380,
+      "y": 1710
+    },
+    {
+      "id": 25,
+      "realm": 6,
+      "name": "Redmoor",
+      "x": 750,
+      "y": 1720
+    },
+    {
+      "id": 26,
+      "realm": 6,
+      "name": "Southwatch",
+      "x": 390,
+      "y": 2050
+    },
+    {
+      "id": 27,
+      "realm": 6,
+      "name": "Hammer Hills",
+      "x": 740,
+      "y": 2040
+    },
+    {
+      "id": 28,
+      "realm": 7,
+      "name": "Crown Fields",
+      "x": 1351,
+      "y": 1761
+    },
+    {
+      "id": 29,
+      "realm": 7,
+      "name": "Linden Hollow",
+      "x": 1710,
+      "y": 1760
+    },
+    {
+      "id": 30,
+      "realm": 7,
+      "name": "Rosebank",
+      "x": 1350,
+      "y": 2090
+    },
+    {
+      "id": 31,
+      "realm": 7,
+      "name": "Southmere",
+      "x": 1700,
+      "y": 2080
+    },
+    {
+      "id": 32,
+      "realm": 8,
+      "name": "Far Vale",
+      "x": 2340,
+      "y": 1690
+    },
+    {
+      "id": 33,
+      "realm": 8,
+      "name": "Mistwood",
+      "x": 2710,
+      "y": 1700
+    },
+    {
+      "id": 34,
+      "realm": 8,
+      "name": "Brooklands",
+      "x": 2350,
+      "y": 2030
+    },
+    {
+      "id": 35,
+      "realm": 8,
+      "name": "Outer March",
+      "x": 2700,
+      "y": 2020
+    }
+  ],
+  "places": [
+    {
+      "id": 0,
+      "name": "Alderreach",
+      "realm": 0,
+      "x": 470,
+      "y": 430,
+      "kind": "capital"
+    },
+    {
+      "id": 1,
+      "name": "Alder Vale",
+      "realm": 0,
+      "x": 290,
+      "y": 270,
+      "kind": "village"
+    },
+    {
+      "id": 2,
+      "name": "West Barrows",
+      "realm": 0,
+      "x": 660,
+      "y": 280,
+      "kind": "city"
+    },
+    {
+      "id": 3,
+      "name": "Kingswood",
+      "realm": 0,
+      "x": 300,
+      "y": 610,
+      "kind": "village"
+    },
+    {
+      "id": 4,
+      "name": "Golden Downs",
+      "realm": 0,
+      "x": 650,
+      "y": 600,
+      "kind": "village"
+    },
+    {
+      "id": 5,
+      "name": "Vellmere",
+      "realm": 1,
+      "x": 1510,
+      "y": 340,
+      "kind": "capital"
+    },
+    {
+      "id": 6,
+      "name": "Glasswater",
+      "realm": 1,
+      "x": 1330,
+      "y": 180,
+      "kind": "village"
+    },
+    {
+      "id": 7,
+      "name": "Northmere",
+      "realm": 1,
+      "x": 1700,
+      "y": 190,
+      "kind": "city"
+    },
+    {
+      "id": 8,
+      "name": "Scribesfield",
+      "realm": 1,
+      "x": 1340,
+      "y": 520,
+      "kind": "village"
+    },
+    {
+      "id": 9,
+      "name": "Silverfen",
+      "realm": 1,
+      "x": 1690,
+      "y": 510,
+      "kind": "village"
+    },
+    {
+      "id": 10,
+      "name": "Greyhaven",
+      "realm": 2,
+      "x": 2560,
+      "y": 485,
+      "kind": "capital"
+    },
+    {
+      "id": 11,
+      "name": "Grey Coast",
+      "realm": 2,
+      "x": 2380,
+      "y": 325,
+      "kind": "village"
+    },
+    {
+      "id": 12,
+      "name": "Highwatch",
+      "realm": 2,
+      "x": 2750,
+      "y": 335,
+      "kind": "city"
+    },
+    {
+      "id": 13,
+      "name": "Gull Vale",
+      "realm": 2,
+      "x": 2384,
+      "y": 659,
+      "kind": "village"
+    },
+    {
+      "id": 14,
+      "name": "Eastfold",
+      "realm": 2,
+      "x": 2740,
+      "y": 655,
+      "kind": "village"
+    },
+    {
+      "id": 15,
+      "name": "Westridge",
+      "realm": 3,
+      "x": 385,
+      "y": 1150,
+      "kind": "capital"
+    },
+    {
+      "id": 16,
+      "name": "Oak March",
+      "realm": 3,
+      "x": 205,
+      "y": 990,
+      "kind": "village"
+    },
+    {
+      "id": 17,
+      "name": "Wildbank",
+      "realm": 3,
+      "x": 575,
+      "y": 1000,
+      "kind": "city"
+    },
+    {
+      "id": 18,
+      "name": "Greenford",
+      "realm": 3,
+      "x": 215,
+      "y": 1330,
+      "kind": "village"
+    },
+    {
+      "id": 19,
+      "name": "Briarwood",
+      "realm": 3,
+      "x": 565,
+      "y": 1320,
+      "kind": "village"
+    },
+    {
+      "id": 20,
+      "name": "Hearthwick",
+      "realm": 4,
+      "x": 1500,
+      "y": 1170,
+      "kind": "capital"
+    },
+    {
+      "id": 21,
+      "name": "Hearth Plain",
+      "realm": 4,
+      "x": 1320,
+      "y": 1010,
+      "kind": "village"
+    },
+    {
+      "id": 22,
+      "name": "Millhaven",
+      "realm": 4,
+      "x": 1690,
+      "y": 1020,
+      "kind": "city"
+    },
+    {
+      "id": 23,
+      "name": "Crossroads",
+      "realm": 4,
+      "x": 1330,
+      "y": 1350,
+      "kind": "village"
+    },
+    {
+      "id": 24,
+      "name": "Amber Fields",
+      "realm": 4,
+      "x": 1680,
+      "y": 1340,
+      "kind": "village"
+    },
+    {
+      "id": 25,
+      "name": "Stoneward",
+      "realm": 5,
+      "x": 2600,
+      "y": 1160,
+      "kind": "capital"
+    },
+    {
+      "id": 26,
+      "name": "Stone Basin",
+      "realm": 5,
+      "x": 2420,
+      "y": 1000,
+      "kind": "village"
+    },
+    {
+      "id": 27,
+      "name": "Eastwall",
+      "realm": 5,
+      "x": 2790,
+      "y": 1010,
+      "kind": "city"
+    },
+    {
+      "id": 28,
+      "name": "Raven Ridge",
+      "realm": 5,
+      "x": 2430,
+      "y": 1340,
+      "kind": "village"
+    },
+    {
+      "id": 29,
+      "name": "Cedar Gate",
+      "realm": 5,
+      "x": 2780,
+      "y": 1330,
+      "kind": "village"
+    },
+    {
+      "id": 30,
+      "name": "Ironmarch",
+      "realm": 6,
+      "x": 560,
+      "y": 1870,
+      "kind": "capital"
+    },
+    {
+      "id": 31,
+      "name": "Iron Vale",
+      "realm": 6,
+      "x": 380,
+      "y": 1710,
+      "kind": "village"
+    },
+    {
+      "id": 32,
+      "name": "Redmoor",
+      "realm": 6,
+      "x": 750,
+      "y": 1720,
+      "kind": "city"
+    },
+    {
+      "id": 33,
+      "name": "Southwatch",
+      "realm": 6,
+      "x": 390,
+      "y": 2050,
+      "kind": "village"
+    },
+    {
+      "id": 34,
+      "name": "Hammer Hills",
+      "realm": 6,
+      "x": 740,
+      "y": 2040,
+      "kind": "village"
+    },
+    {
+      "id": 35,
+      "name": "Crownwell",
+      "realm": 7,
+      "x": 1520,
+      "y": 1910,
+      "kind": "capital"
+    },
+    {
+      "id": 36,
+      "name": "Crown Fields",
+      "realm": 7,
+      "x": 1351,
+      "y": 1761,
+      "kind": "village"
+    },
+    {
+      "id": 37,
+      "name": "Linden Hollow",
+      "realm": 7,
+      "x": 1710,
+      "y": 1760,
+      "kind": "city"
+    },
+    {
+      "id": 38,
+      "name": "Rosebank",
+      "realm": 7,
+      "x": 1350,
+      "y": 2090,
+      "kind": "village"
+    },
+    {
+      "id": 39,
+      "name": "Southmere",
+      "realm": 7,
+      "x": 1700,
+      "y": 2080,
+      "kind": "village"
+    },
+    {
+      "id": 40,
+      "name": "Farbrook",
+      "realm": 8,
+      "x": 2472,
+      "y": 1850,
+      "kind": "capital"
+    },
+    {
+      "id": 41,
+      "name": "Far Vale",
+      "realm": 8,
+      "x": 2340,
+      "y": 1690,
+      "kind": "village"
+    },
+    {
+      "id": 42,
+      "name": "Mistwood",
+      "realm": 8,
+      "x": 2710,
+      "y": 1700,
+      "kind": "city"
+    },
+    {
+      "id": 43,
+      "name": "Brooklands",
+      "realm": 8,
+      "x": 2350,
+      "y": 2030,
+      "kind": "village"
+    },
+    {
+      "id": 44,
+      "name": "Outer March",
+      "realm": 8,
+      "x": 2700,
+      "y": 2020,
+      "kind": "village"
+    }
+  ]
+}

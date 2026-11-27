@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "project": "Nine Realms",
+  "status": "approved source references; individual sprite extraction and animation validation pending",
+  "sources": [
+    {
+      "id": "STYLE",
+      "path": "assets/originals/medieval_pixel_art_asset_bible.png",
+      "description": "Master palette and visual direction",
+      "sha256": "20d92f2001142bd816ddb4b77e474123081dd96066678f9a616ba17e637b1f84",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "GROUND",
+      "path": "assets/originals/medieval_grounds_and_paths_tileset.png",
+      "description": "Terrain, roads, soil and transitions",
+      "sha256": "1725cccc0718457c6f9cdb6128df25686c1a23c90b90f23f2287fab55c5125bb",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "WATER",
+      "path": "assets/originals/medieval_water_and_weather_pixel_atlas.png",
+      "description": "Water, weather, rain, ripples and drips",
+      "sha256": "106c7ad13ab3881db9791fa20760f5914b7fa6604ad22ecbcff5a28261bbfbfd",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "NATURE",
+      "path": "assets/originals/medieval_forest_asset_atlas.png",
+      "description": "Trees, plants, rocks and natural props",
+      "sha256": "eb8b093cfed3f2bcce1aade71634bc9ddc45d5078b44cfb3a586d5a5a5aa9a8a",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "MOUNTAIN",
+      "path": "assets/originals/mountains_cliffs_and_world_borders_atlas.png",
+      "description": "Mountains, cliffs and boundaries",
+      "sha256": "b1854cb3c00b7ed10b34018e5719bae772ee2e5c0dd519f23cf47c0fac38fed7",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "SETTLEMENT",
+      "path": "assets/originals/medieval_settlement_asset_atlas.png",
+      "description": "Buildings, gates, bridges and fortifications",
+      "sha256": "7296861d648862db900df0bff94b1baf221bc31aec0e065bdc8126828f0edc37",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "HUMAN",
+      "path": "assets/originals/medieval_human_npc_sprite_atlas.png",
+      "description": "Human characters and depicted animation frames",
+      "sha256": "d314cb48b2b9991b986bfedacf6bb9ce2de2ed59a8fa5f32e7ae8a2429f27699",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "ANIMAL",
+      "path": "assets/originals/medieval_livestock_sprite_atlas.png",
+      "description": "Animals and depicted animation frames",
+      "sha256": "b7c3252841e1612ac5ff8dce3ebbcac06e710bd708912cf554c272ef1ec35e46",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "UI",
+      "path": "assets/originals/fantasy_pixel_art_ui_atlas.png",
+      "description": "Login, loading, HUD and interface references",
+      "sha256": "e40cf8caac20e985228139e07ec4a3765e9c8d1c714d72f1765fe9aff51af47f",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    },
+    {
+      "id": "VFX",
+      "path": "assets/originals/medieval_vfx_production_atlas_spritesheet.png",
+      "description": "Combat and ambient effect references",
+      "sha256": "93061d4da5c76de65b70550261919b451ee13a50f3ee15abf6cd334a25094c6f",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "origin": "AI-generated in the Nine Realms project conversation; no third-party asset provenance asserted"
+    }
+  ]
+}
