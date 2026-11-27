@@ -57,8 +57,6 @@ def compile_world():
             if not unavailable[y:y+50,x:x+50].any() and np.all(province[y:y+50,x:x+50]//4==province[y,x]//4):
                 plots.append([x,y,int(province[y,x]//4)])
     meta['reservePlots']=plots;meta['walkable']=int(np.sum(~np.isin(t,[4,8,9,16])))
-    for name,a in [('terrain',t),('provinces',province)]:(ROOT/(name+'.bin')).write_bytes(zlib.compress(a.tobytes(),9))
-    (ROOT/'world.json').write_text(json.dumps(meta,separators=(',',':')))
-    build_atlas(t,province,meta,ROOT)
-    print(meta['walkable'],'traversable terrain tiles;',len(plots),'50 × 50 wilderness reservations',flush=True)
+    from tools.proving_world import extend,save
+    extend(t,province,meta);(ROOT/'provinces.bin').write_bytes(zlib.compress(province.tobytes(),9));save(ROOT,t,province,meta)
 if __name__=='__main__':compile_world()

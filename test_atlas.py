@@ -34,5 +34,5 @@ req(b,'/api/teleport',{'x':r['x'],'y':r['y']});time.sleep(.22);j=req(b,'/api/tic
 assert req(b,'/api/logout',{})[0]==200;assert req(b,'/api/session',{})[0]==401
 assert req(b,'/api/login',{'username':'Tester','password':'long-test-password'})[1]['me']['x']==j['me']['x']
 assert s.DB.execute('SELECT count(*) FROM accounts').fetchone()[0]==2
-print('PASS HTTP: registration, minimum password, case-insensitive uniqueness, wrong password, two players visible, session replacement, all nine capital teleports, all 58 place centers, border and bounds, chunks, movement, logout, saved position')
+print('PASS HTTP: registration, minimum password, case-insensitive uniqueness, wrong password, two players visible, session replacement, all nine capital teleports, all place centers, border and bounds, chunks, movement, logout, saved position')
 server.shutdown()

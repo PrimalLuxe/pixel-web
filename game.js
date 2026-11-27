@@ -24,7 +24,7 @@ function scene(now){
  Scene.render(now);drawWaypoint();
 }
 requestAnimationFrame(scene);
-function accept(s,instant=false){if(state&&s.revision<state.revision)return;if(state&&s.revision!==state.revision){chunks.clear();preload(s.me.x,s.me.y).catch(e=>toast(e.message));}state=s;loadWaypoint(s.me.name);$('clearTimber').hidden=!s.timber;$('dress').title=s.me.appearance==='cloak'?'Wear wayfarer outfit':'Wear shield bearer outfit';clockOffset=s.serverTime*1000-performance.now();let p=s.me,r=world.realms[Math.floor(s.province/4)],pr=world.provinces[s.province];$('realmName').textContent=r.name.toUpperCase();$('provinceName').textContent=(s.stop!=null?world.places[s.stop].name:pr.name);$('coordinates').textContent=Math.floor(p.x)+' / '+Math.floor(p.y);$('citizenName').textContent=p.name;$('online').textContent=s.online+' explorer'+(s.online!==1?'s':'')+' online';if(instant||!visual){camera={x:p.x,y:p.y};visual={...camera}}$('teleport').hidden=!s.inspector;drawMini();if(mapOpen)drawMap();updatePassage()}
+function accept(s,instant=false){if(state&&s.revision<state.revision)return;if(state&&s.revision!==state.revision){chunks.clear();preload(s.me.x,s.me.y).catch(e=>toast(e.message));}state=s;loadWaypoint(s.me.name);$('gallery').hidden=!s.gallery;$('gallery').textContent=s.gallery||'';$('clearTimber').hidden=!s.timber;$('dress').title=s.me.appearance==='cloak'?'Wear wayfarer outfit':'Wear shield bearer outfit';clockOffset=s.serverTime*1000-performance.now();let p=s.me,r=world.realms[Math.floor(s.province/4)],pr=world.provinces[s.province];$('realmName').textContent=r.name.toUpperCase();$('provinceName').textContent=Scene.interior(p.x,p.y)?.name||(s.stop!=null?world.places[s.stop].name:pr.name);$('coordinates').textContent=Math.floor(p.x)+' / '+Math.floor(p.y);$('citizenName').textContent=p.name;$('online').textContent=s.online+' explorer'+(s.online!==1?'s':'')+' online';if(instant||!visual){camera={x:p.x,y:p.y};visual={...camera}}$('teleport').hidden=!s.inspector;drawMini();if(mapOpen)drawMap();updatePassage()}
 function progress(done,total,text){
  const pct=Math.round(100*done/total);$('loadStatus').textContent=text;
  $('loadProgress').style.width=pct+'%';$('loadProgress').parentNode.setAttribute('aria-valuenow',String(pct));
@@ -112,3 +112,5 @@ cv.addEventListener('pointerup',async e=>{
  const r=cv.getBoundingClientRect(),x=camera.x+((e.clientX-r.left)/r.width-.5)*cv.width/24,y=camera.y+((e.clientY-r.top)/r.height-.5)*cv.height/24;
  try{await post('navigate',{x,y})}catch(err){toast(err.message)}
 });
+
+$('gallery').onclick=async()=>{if(operation)return;operation=true;try{let s=await post('gallery');await preload(s.me.x,s.me.y);accept(s,true)}catch(e){toast(e.message)}finally{operation=false}};

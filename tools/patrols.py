@@ -7,7 +7,7 @@ def bake(world,terrain,province):
     from scenery import Catalog
     cat=Catalog(world,terrain,province);width=world['width'];routes={}
     def safe(x,y):
-        return all(terrain[int(y+b)*width+int(x+a)] not in (4,8,9,16,22,23) and not cat.blocked(x+a,y+b) for a,b in ((-.22,-.22),(.22,.22),(-.22,.22),(.22,-.22)))
+        return all(terrain[int(y+b)*width+int(x+a)] not in (4,8,9,16,22,23,27) and not cat.blocked(x+a,y+b) for a,b in ((-.22,-.22),(.22,.22),(-.22,.22),(.22,-.22)))
     for site in chain(world['places'],world.get('wildSites',[])):
         for o in site.get('actors',site.get('objects',[])):
             if o['asset'] not in HUMANS:continue

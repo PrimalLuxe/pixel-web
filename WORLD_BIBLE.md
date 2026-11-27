@@ -6,11 +6,11 @@ Nine crowns occupy a continuous 3,072 × 2,304 tile continent. Each contains fou
 |---|---|---|
 | Alderreach | Press Green | Dairies, cider yards, flowering orchards, sheep and hedged lanes. Candle Beck reaches the Aster. |
 | Vellmere | Reedwater Quay | Willow banks, a town basin, fish sellers, timber stores and a pair of lake landings. |
-| Greyhaven | Drovers’ Gate | Pine ridges, stables, watch posts and grazing grounds above the Blue Narrows. |
+| Greyhaven | Admiralty Quay | A tidal basin, island lighthouses, market boats and shipyards lie beneath the northern pine ridges. |
 | Westridge | Coppice Lane | Oak and linden stands, timber yards, foresters’ houses and the secluded Rowan Fold. |
 | Hearthwick | The Corn Exchange | Granaries, produce stalls, wagon yards and cultivated strips beside the coach roads. |
 | Stoneward | Quarry Steps | Exposed stone, working yards, smithies and the road to the Stonecutters’ Turn. |
-| Ironmarch | Banner Court | A walk-through stone barbican, flanking towers, wardens’ yards and upland sheep runs. |
+| Ironmarch | March Citadel | A walk-through gate, ore tramways, furnace villages and the lower gallery of March Deep. |
 | Crownwell | Linden Walk | Market gardens, blossom trees, herbalists and the sheltered Seven Lindens clearing. |
 | Farbrook | The Boat Yard | River pilots, birch stands, the receiving waters of Heron Mere and remote marsh settlements. |
 

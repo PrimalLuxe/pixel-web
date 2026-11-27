@@ -30,3 +30,9 @@ body{background:#373a25}button,input,select{font:inherit;border-radius:2px}butto
 #loading .loadtrack{border:2px solid #ccb781;width:min(360px,72vw);background:#302b20}
 #loading #loadProgress{background:repeating-linear-gradient(90deg,#e5c887 0 9px,#987b47 9px 11px);transition:none}
 #wayInfo{position:absolute;top:106px;left:14px;max-width:48vw;padding:6px 10px;font:14px Georgia,serif}
+
+#gallery{position:absolute;left:50%;bottom:66px;transform:translateX(-50%);padding:.65em 1em}
+
+#loading::before{top:0;right:0;bottom:0;left:0}
+#loading #loadStatus{margin:.3em 0 0;padding:.45em 1.1em;max-width:84vw;text-align:center;background:#eee1c8 var(--sheet);border:1px solid #ae9266;color:#38291b;text-shadow:none;font:600 clamp(14px,2vw,18px) Georgia,serif}
+#loading .loadtrack{height:12px;padding:1px;box-sizing:border-box;margin:4px 0 0}

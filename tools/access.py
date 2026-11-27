@@ -11,7 +11,7 @@ def stitch(t,world):
     expected={labels[int(b['y']),int(b['x'])] for b in centers}
     assert 0 not in expected and len(expected)==len(centers)
     t[(labels>0)&~np.isin(labels,list(expected))]=4
-    solid=np.isin(t,[4,8,9,16])
+    solid=np.isin(t,[4,8,9,16,22,23,27])
     for place in world['places']:
         for o in place['buildings']+place['props']:
             for l,u,r,v in rectangles(o):

@@ -1,8 +1,8 @@
 """Stable identifiers and affordances for the simulation. Phase 1 implements exploration and timber clearance."""
 TREES=set('oak linden birch pine fir maple blossom willow orchard copper sapling copse'.split())
-ROCK=set('outcrop quarryspur boulder crag rockwall rockface westpeak twinpeak greycrest icecrest frostcrest'.split())
-BUILDINGS=set('inn cottage gable manor herbalist stable shed store smithy barn dairy thatch longhouse hall foresterhouse gatehouse barbican fortgate watch outpost tower'.split())
-BRIDGES=set('footbridge log-span timber-span mason-span garden-span shield-span lake-pier'.split())
+ROCK=set('outcrop quarryspur boulder crag rockwall rockface westpeak twinpeak greycrest icecrest frostcrest pg-ore pg-boulder'.split())
+BUILDINGS=set('inn cottage gable manor herbalist stable shed store smithy barn dairy thatch longhouse hall foresterhouse gatehouse barbican fortgate watch outpost tower pg-quaygate pg-cottage pg-lighthouse pg-fishmarket pg-inn pg-mine pg-forge pg-smelter pg-foundry'.split())
+BRIDGES=set('footbridge log-span timber-span mason-span garden-span shield-span lake-pier pg-pier pg-rail'.split())
 def kind(key):
     if key in TREES:return 'woodland'
     if key in ROCK:return 'stone'

@@ -7,7 +7,7 @@ with tempfile.TemporaryDirectory() as folder:
     for d in ['assets','Nine_Realms_Visual_Vault','tools']:shutil.copytree(root/d,dest/d)
     for f in ['generate_world.py','footprints.py','scenery.py','ecology.py','feature_types.py']:shutil.copy(root/f,dest/f)
     for job in ['tools/extract.py','generate_world.py']:subprocess.run([sys.executable,job],cwd=dest,check=True)
-    for name in ['asset_registry.json','assets/vault.png','terrain.bin','provinces.bin','world.json','atlas.png','borders.png','world_manifest.json']:
+    for name in ['asset_registry.json','assets/vault.png','terrain.bin','provinces.bin','world.json','atlas.png','borders.png','world_manifest.json','patrols.json']:
         digest=lambda p:hashlib.sha256((p/name).read_bytes()).hexdigest()
         assert digest(dest)==digest(root),name
         print('PASS isolated rebuild',name,digest(dest))

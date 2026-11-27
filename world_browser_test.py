@@ -19,7 +19,12 @@ async def capture(target,base):
         for r in range(9):
             for j in [0,4,1,2]:
                 p=places[r*5+j]; shots.append((p['name'],p['x'],p['y'],p['kind']))
-        for p in places[45:58]:shots.append((p['name'],p['x'],p['y'],p['kind']))
+        for seat in world['royalSeats']:
+            shots.append((seat['name'],seat['x'],seat['y'],'royal seat'))
+        for p in places[45:]:shots.append((p['name'],p['x'],p['y'],p['kind']))
+        for lm in world['landmarks']:
+            if lm['name'] in ('The Slipways','Kittiwake Strand','March Deep','Copper Adit','Hammer Quarry','Redmoor Smelting Yard'):shots.append((lm['name'],lm['x'],lm['y'],'working district'))
+        q=world['galleries'][0];shots.append((q['name'],*q['exit'],'underground'))
         for i,bridge in enumerate(world['bridges']):
             shots.append((f'Crossing {i+1:02} '+bridge['asset'],bridge['x'],bridge['y'],'bridge'))
         def nearest(x,y,codes,far=140):
@@ -37,7 +42,7 @@ async def capture(target,base):
         for i,(name,x,y,kind) in enumerate(shots):
             x,y=server.landing(math.floor(x)+.5,math.floor(y)+.5)
             await b.js(f"(async()=>{{operation=true;try{{const p=await post('teleport',{{x:{x},y:{y}}});await preload(p.me.x,p.me.y);accept(p,true);}}finally{{operation=false}}}})()")
-            await b.until(f"Math.abs(camera.x-{x})<1&&Scene.stats().characters.some(c=>Math.abs(c.x-{x})<1)&&document.getElementById('streamStatus').hidden")
+            await b.until(f"Math.abs(camera.x-{x})<1&&Scene.stats().characters.some(c=>c.local&&Math.abs(c.x-{x})<1)&&document.getElementById('streamStatus').hidden")
             await asyncio.sleep(.075)
             st=await b.js('Scene.stats()');assert st['objects']>0 and len(st['characters'])>0
             slug=f'{i+1:02}-'+''.join(c if c.isalnum() else '-' for c in name).lower()

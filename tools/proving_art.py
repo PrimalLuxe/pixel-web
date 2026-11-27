@@ -39,17 +39,36 @@ def build(sources,benchmark):
         p=lookup[Path(a['source']).name];ident=source(p,a['archive'],a['source'])
         scene('pg-'+key,Image.open(f).convert('RGBA'),{**a,'source':ident})
     crops=[
+      ('windtree','coastal_vegetation_pixel_art_sheet.png',(4,0,422,385)),
+      ('seagrass','coastal_vegetation_pixel_art_sheet.png',(0,559,251,747)),
+      ('net','coastal_dockside_pixel_art_asset_sheet.png',(0,491,213,656)),
+      ('rope','coastal_dockside_pixel_art_asset_sheet.png',(1070,343,1226,500)),
+      ('fishcrate','coastal_dockside_pixel_art_asset_sheet.png',(4,211,160,350)),
+      ('anchor','coastal_dockside_pixel_art_asset_sheet.png',(3,654,145,794)),
+      ('beam','detailed_cave_mining_props_sprite_sheet.png',(8,407,310,624)),
+      ('caverock','detailed_cave_mining_props_sprite_sheet.png',(785,853,982,1042)),
+      ('stalagmites','detailed_cave_mining_props_sprite_sheet.png',(949,628,1170,829)),
+      ('cavebench','detailed_cave_mining_props_sprite_sheet.png',(518,857,779,1077)),
+      ('pit-boards','detailed_cave_mining_props_sprite_sheet.png',(510,415,793,619)),
+      ('slate','detailed_cave_mining_props_sprite_sheet.png',(872,949,891,963)),
       ('rail','mining_railway_pixel_art_sprites.png',(220,366,550,550)),('lamp','mining_railway_pixel_art_sprites.png',(735,0,970,345)),
       ('torch','mining_railway_pixel_art_sprites.png',(296,0,455,346)),('cart','medieval_mine_transport_sprite_sheet.png',(369,0,699,282)),
-      ('smelter','medieval_mining_industry_sprite_sheet.png',(0,324,295,660)),('foundry','medieval_mining_industry_sprite_sheet.png',(850,663,1448,1086)),
-      ('pier','pixel_art_dock_tile_set.png',(339,0,972,637)),('quaygate','coastal_kingdom_harbor_gatehouse.png',None),
+      ('smelter','medieval_mining_industry_sprite_sheet.png',(0,325,294,634)),('foundry','medieval_mining_industry_sprite_sheet.png',(850,663,1448,1086)),
+      ('pier','pixel_art_dock_tile_set.png',(388,45,944,621)),('quaygate','coastal_kingdom_harbor_gatehouse.png',None),
       ('harborview','a_highly_detailed_pixel_art_top_down_isometric_li.png',None)]
     for key,fn,box in crops:
-        p=lookup[fn];num='06' if key in ('rail','lamp','torch','cart','smelter','foundry') else '05';base=next((sources/num).iterdir());ident=source(p,base.name+'.zip',str(p.relative_to(base)))
+        p=lookup[fn];num='06' if key in ('beam','pit-boards','cavebench','slate','caverock','stalagmites','rail','lamp','torch','cart','smelter','foundry') else '05';base=next((sources/num).iterdir());ident=source(p,base.name+'.zip',str(p.relative_to(base)))
         im=Image.open(p).convert('RGBA');box=box or (0,0,*im.size);img=im.crop(box)
         if key=='harborview':
             save(img,key,False);out['loadingIllustration']=dict(source=ident,page=key);continue
-        b=img.getbbox();crop=[box[0]+b[0],box[1]+b[1],box[0]+b[2],box[1]+b[3]]
+        b=img.getbbox()
+        if key in ('windtree','seagrass','net','rope','fishcrate','anchor'):
+            import numpy as np
+            from scipy.ndimage import label,find_objects
+            labels,n=label(np.asarray(img.getchannel('A'))>0)
+            group=int(np.argmax(np.bincount(labels.ravel())[1:]))+1
+            ys,xs=find_objects(labels)[group-1];b=(xs.start,ys.start,xs.stop,ys.stop)
+        crop=[box[0]+b[0],box[1]+b[1],box[0]+b[2],box[1]+b[3]]
         scene('pg-'+key,img.crop(b),dict(source=ident,crop=crop,file=fn))
     sheet=Image.new('RGBA',(2048,4096));x=y=h=0
     for k,im,r in pack:

@@ -112,10 +112,10 @@ async def run(target,base):
         await b.js("Vault.draw=window.originalDraw")
         check(await b.js("(()=>{try{Vault.record('unregistered-symbol');return false}catch(e){return true}})()"),'renderer rejects an unknown sprite key')
         check(await b.js("(()=>{try{Vault.record('panel');return false}catch(e){return true}})()"),'renderer rejects reference-only art with baked control text')
-        for seq in ['walker','peck','sheep','dog','ripple','leafdrift']:
+        for seq in ['unarmed_walk-','peck','sheep','dog','ripple','leafdrift']:
             values=await b.js('Array.from(window.observedFrames).filter(k=>k.startsWith('+json.dumps(seq)+')).sort()')
             print('PLAYBACK',seq,values,flush=True)
-            if seq in ['walker','peck','sheep','dog','ripple']:check(len(values)>=2,seq+' advances through multiple actual atlas frames while displayed')
+            if seq in ['unarmed_walk-','peck','sheep','dog','ripple']:check(len(values)>=2,seq+' advances through multiple actual atlas frames while displayed')
         frames[0].save(OUT/'village-playback.webp',save_all=True,append_images=frames[1:],duration=280,loop=0,quality=78)
         await inspect(290,270)
         # Measure the running renderer with the visible market, network polling and actual cache enabled.
@@ -137,9 +137,9 @@ async def run(target,base):
         await b.viewport(1440,900);await b.click('travelOpen');await b.until("document.getElementById('routes').children.length>0");await b.screen('passage')
         await b.js("document.getElementById('routes').querySelector('button').click()");await b.until('!!state.journey')
         await b.until('state.stop===0 && !state.journey',20);check(True,'live passage control completes a timed coach journey to Alderreach')
-        await b.click('travelClose');await b.until("Scene.stats().characters.some(p=>p.key==='walker0' && Math.abs(p.x-world.realms[0].x)<3)")
-        await inspect(290,270);await b.call('Page.reload',{'ignoreCache':True})
-        await b.until('typeof joined!=="undefined" && joined && state.stop===1')
+        await b.click('travelClose');await b.until("Scene.stats().characters.some(p=>p.local && p.key.startsWith('unarmed_idle-') && Math.abs(p.x-world.realms[0].x)<3)")
+        await inspect(290,270);previous=await b.js('performance.timeOrigin');await b.call('Page.reload',{'ignoreCache':True})
+        await b.until(f'performance.timeOrigin!=={previous} && typeof joined!=="undefined" && joined && state.stop===1 && !$("hud").hidden')
         check(True,'session cookie and saved position restore after a true page reload')
         await b.click('logout');await b.until("!document.getElementById('login').hidden && !joined")
         await b.js("document.getElementById('username').value='Maren';document.getElementById('password').value='incorrect-local-password'");await b.click('submit')

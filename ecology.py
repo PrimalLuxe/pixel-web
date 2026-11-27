@@ -27,9 +27,13 @@ def generate(catalog,cx,cy):
         for gx in range(x0,x0+64,2):
             u=mix(gx,gy);v=mix(gx,gy,7);x=gx+.18+u*1.61;y=gy+.18+v*1.61
             idx=int(y)*w+int(x);code=t[idx];realm=prov[idx]//4
-            if code in (1,4,5,7,14,17,18,19,20,21) or settled(x,y):continue
+            if code in (1,4,5,7,14,17,18,19,20,21,22,23,25,26,27) or settled(x,y):continue
+            if code==24:
+                if v<.09:items.append(obj('pg-boulder' if u>.43 else 'pg-reeds',x,y,1.05+v))
+                continue
             if code in (8,9):
-                if (gx//2+(gy//6)%3)%4==0 and gy%6<2:
+                ridge_x,ridge_y=gx//8,gy//6
+                if gx%8==2*int(mix(ridge_x,ridge_y,127)*4) and gy%6==2*int(mix(ridge_x,ridge_y,221)*3):
                     key=(('frostcrest','icecrest','greycrest') if code==9 else ('westpeak','twinpeak','greycrest'))[int(v*3)]
                     items.append(obj(key,x,y,8.5+u*6.1))
                 elif v<.17 and u<.30:items.append(obj('fir',x,y,2.5+u*2))

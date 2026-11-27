@@ -8,7 +8,7 @@ def build_atlas(terrain,provinces,world,root):
     yy,xx=np.indices(grid.shape);result=np.zeros((*grid.shape,3),np.uint8)
     path=root/'assets'/'sprites'
     def pic(k):return Image.open(path/(k+'.png'))
-    names=['grass','soil','leaf','meadow','deep','earth','grass','furrows','rockface','snowface','sand','drygrass','leaf','gravel','cobbles','deep','rockwall','earth','soil','loam','furrows','seedlings']
+    names=['grass','soil','leaf','meadow','deep','earth','grass','furrows','rockface','snowface','sand','drygrass','leaf','gravel','cobbles','deep','rockwall','earth','soil','loam','furrows','seedlings','deep','stream','sand','gravel','stream','rockwall']
     for i,key in enumerate(names):
         mask=grid==i;im=np.asarray(pic(key).convert('RGB').resize((24,24),Image.Resampling.BOX))
         # Sample inside mountain faces to keep the map's base opaque.
@@ -41,15 +41,15 @@ def build_atlas(terrain,provinces,world,root):
     # hiding it reveals the exact same physical terrain and road geometry.
     political=np.zeros((*realm.shape,4),np.uint8)
     for r in world['realms']:
-        color=r['color'];mask=(realm==r['id']) & ~np.isin(grid,[4,5,8,9])
+        color=r['color'];mask=(realm==r['id']) & ~np.isin(grid,[4,5,8,9,22,23])
         political[mask]=(*[int(color[j:j+2],16) for j in [1,3,5]],82)
-    outline=(maximum_filter(border.astype(np.uint8),size=3)>0) & ~np.isin(grid,[4,5,8,9])
+    outline=(maximum_filter(border.astype(np.uint8),size=3)>0) & ~np.isin(grid,[4,5,8,9,22,23])
     political[outline]=[89,43,26,190]
     Image.fromarray(political).save(root/'borders.png',optimize=True)
     import hashlib,json
     def hash_file(name):return hashlib.sha256((root/name).read_bytes()).hexdigest()
     manifest={'world_source':'generate_world.py','art_source':'asset_registry.json','renderer':'tools/cartography.py',
-      'inputs':{name:hash_file(name) for name in ['world.json','terrain.bin','provinces.bin','asset_registry.json']},
+      'inputs':{name:hash_file(name) for name in ['world.json','terrain.bin','provinces.bin','asset_registry.json','patrols.json','assets/proving/registry.json']},
       'outputs':{name:hash_file(name) for name in ['atlas.png','borders.png']},
       'atlas_transform':'geographic masks filled with registered Vault textures; proportionate settlement, mountain and forest stamps; road and boundary navigation lines',
       'border_transform':'functional geographic ownership overlay from province grid; no illustration'}

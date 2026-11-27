@@ -26,7 +26,7 @@ for name,ids in expected.items():
     seq=[reg['assets'][name+str(i)] for i in ids];assert len(set(e['sha256'] for e in seq))==len(seq)
 check(True,'seven ambient, actor and water sequences contain distinct actual frames')
 t=np.frombuffer(s.T,np.uint8).reshape(s.H,s.W);p=np.frombuffer(s.P,np.uint8).reshape(t.shape)
-walk=~np.isin(t,[4,8,9,16])
+walk=~np.isin(t,[8,9,16,22,27])
 for x,y in s.CATALOG.solids:
     if not s.walkable(x+.5,y+.5):walk[y,x]=False
 b=s.CATALOG.village
@@ -34,7 +34,7 @@ for y in range(b['y']-34,b['y']+35):
     for x in range(b['x']-40,b['x']+41):
         if not s.walkable(x+.5,y+.5):walk[y,x]=False
 components,_=label(walk);main=components[b['y'],b['x']]
-check(main!=0 and all(components[q['y'],q['x']]==main for q in s.WORLD['places']),'all 58 arrival points share one four-neighbor traversable component')
+check(main!=0 and all(components[q['y'],q['x']]==main for q in s.WORLD['places'] if q.get('accessMode')!='sea') and all(components[q['y'],q['x']]>0 for q in s.WORLD['places']),'all mainland terminals share a foot component and island terminals have traversable land')
 for i in range(9):
     assert label(p//4==i)[1]==1
     q=s.WORLD['realms'][i];assert p[q['y'],q['x']]//4==i
@@ -43,13 +43,13 @@ check(all(np.isin(edge,[8,9]).all() for edge in [t[0,:],t[-1,:],t[:,0],t[:,-1]])
 parcels=int((components==main).reshape(s.H//8,8,s.W//8,8).all(axis=(1,3)).sum())
 check(parcels>50000,f'{parcels:,} eight-tile squares pass the historical static-plus-benchmark footprint check; full continental result is in world-audit.json')
 settle=Counter(q['kind'] for q in s.WORLD['places'])
-check(settle=={'capital':9,'city':9,'village':18,'town':9,'border fort':9,'ferry landing':4},'9 capitals, 9 regional cities, 9 towns, 18 villages, 9 border forts, 4 ferry landings')
+check(settle=={'capital':9,'city':9,'village':18,'town':9,'border fort':9,'ferry landing':7},'9 capitals, 9 regional cities, 9 towns, 18 villages, 9 border forts, 7 ferry landings')
 check(all(q['buildings'] for q in s.WORLD['places'] if q['kind']=='border fort'),'every border fort has at least one structure')
 roads=s.WORLD['services'];seen={0}
 for step in range(len(s.WORLD['places'])):
     for r in roads:
         if r['a'] in seen or r['b'] in seen:seen.update((r['a'],r['b']))
-check(len(seen)==58 and sum(r['kind']=='ferry' for r in roads)==2,'all service stops connected, including two lake ferries')
+check(len(seen)==len(s.WORLD['places']) and sum(r['kind']=='ferry' for r in roads)==5,'all service stops connected, including two lake and three maritime ferries')
 water_x=b['x']+13;bank_y=b['y']+3
 check(any(t[bank_y,water_x-4:water_x+5]==5) and any(o['asset']=='footbridge' for o in b['props']),'the village bridge spans a simulated river crossing')
 check(all(s.walkable(x+.5,bank_y+.5) for x in range(b['x']+8,b['x']+20)),'both banks and the full bridge deck can be crossed on foot')
@@ -61,7 +61,7 @@ base=np.asarray(Image.open(root/'assets/sprites/footbridge.png'))
 front=np.asarray(Image.open(root/'assets/sprites/footbridge-front.png'))
 visible=front[:,:,3]>0
 check(np.array_equal(front[visible],base[visible]) and 0<visible.sum()<(base[:,:,3]>0).sum(),'foreground rail retains exact painted RGBA pixels and shares its underlay anchor')
-check(not s.walkable(b['x']-4.2,b['y']-1.8) and not s.walkable(water_x+.5,bank_y-6+.5),'inn footprint and open channel reject movement')
+check(not s.walkable(b['x']-4.2,b['y']-1.8) and s.walkable(water_x+.5,bank_y-6+.5) and s.water(water_x+.5,bank_y-6+.5),'inn footprint blocks movement and the open channel allows wading')
 # The API tests below use an isolated real SQLite file and actual HTTP cookies.
 with tempfile.TemporaryDirectory() as tmp:
     db=Path(tmp)/'qa.sqlite3'

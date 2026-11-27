@@ -62,7 +62,7 @@ def player(token):
  return p
 def walkable(x,y):
  if not (0.3<=x<W-.3 and .3<=y<H-.3):return False
- return all(T[int(yy)*W+int(xx)] not in (8,9,16,22) and not CATALOG.blocked(xx,yy) for xx,yy in [(x-.22,y-.22),(x+.22,y-.22),(x-.22,y+.22),(x+.22,y+.22)])
+ return all(T[int(yy)*W+int(xx)] not in (8,9,16,22,27) and not CATALOG.blocked(xx,yy) for xx,yy in [(x-.22,y-.22),(x+.22,y-.22),(x-.22,y+.22),(x+.22,y+.22)])
 def landing(x,y):
  if walkable(x,y):return x,y
  for radius in range(1,30):
@@ -85,6 +85,16 @@ def navigate(p,d):
  path=navigation.bridge_route(start,deck,walkable,cost) if deck else navigation.route(start,(x,y),walkable,cost)
  if not path:raise APIError('No clear walking route to that point.',409)
  p['path']=path
+def slide(x,y,dx,dy):
+ if not (dx or dy):return x,y
+ if walkable(x+dx,y+dy):return x+dx,y+dy
+ # Resolve the last fraction of this collision substep at a stable ground contact.
+ low,high=0.,1.
+ for _ in range(10):
+  fraction=(low+high)/2
+  if walkable(x+fraction*dx,y+fraction*dy):low=fraction
+  else:high=fraction
+ return x+low*dx,y+low*dy
 def move(p,dx,dy,run=False,paused=False):
  if not all(type(v) in (int,float) and math.isfinite(v) for v in (dx,dy)):raise APIError('Invalid movement.')
  now=time.monotonic();dt=min(.25,max(0,now-p['last']));p['last']=now
@@ -105,8 +115,7 @@ def move(p,dx,dy,run=False,paused=False):
   bx,by=p['x'],p['y']
   if walkable(bx+ux*length,by+uy*length):p['x']+=ux*length;p['y']+=uy*length
   elif manual:
-   if walkable(bx+ux*length,by):p['x']+=ux*length
-   if walkable(p['x'],by+uy*length):p['y']+=uy*length
+   x,y=slide(bx,by,ux*length,0);p['x'],p['y']=slide(x,y,0,uy*length)
   else:p.pop('path',None);break
  p['moving']=math.dist(old,(p['x'],p['y']))>.00001
  if now-p['saved']>4:save(p)
@@ -118,9 +127,14 @@ def teleport(p,x,y):
  x=int(x)+.5;y=int(y)+.5
  if not walkable(x,y):raise APIError('Choose land, not water or mountain peaks.')
  p.pop('path',None);p.update(x=x,y=y,moving=False,last=time.monotonic());save(p)
+def gallery(p):
+ for q in WORLD.get('galleries',[]):
+  for near,far in [('entrance','exit'),('exit','entrance')]:
+   if math.dist((p['x'],p['y']),q[near])<2.2:return q[far],('Enter March Deep' if near=='entrance' else 'Leave the gallery')
+ return None
 def snapshot(p):
  trip=transit.arrive(DB,p,WORLD,landing);transit.visit(DB,p,WORLD)
- now=time.monotonic();pub=lambda q:{k:q[k] for k in ('name','realm','x','y','dir','moving','running','appearance')};i=int(p['y'])*W+int(p['x']); peers=[pub(q) for q in ACTIVE.values() if q is not p and now-q['last']<15 and abs(q['x']-p['x'])<85 and abs(q['y']-p['y'])<85];return dict(revision=len(CATALOG.removed),timber=landscape_state.nearby(CATALOG,p) if not trip else None,serverTime=time.time(),inspector=p['name'].casefold() in INSPECTORS,stop=p.get('at_stop'),routes=transit.choices(DB,p,WORLD),journey=trip,me=pub(p),players=peers,online=sum(now-q['last']<15 for q in ACTIVE.values()),province=P[i],terrain=T[i])
+ now=time.monotonic();pub=lambda q:{k:q[k] for k in ('name','realm','x','y','dir','moving','running','appearance')};i=int(p['y'])*W+int(p['x']); peers=[pub(q) for q in ACTIVE.values() if q is not p and now-q['last']<15 and abs(q['x']-p['x'])<85 and abs(q['y']-p['y'])<85];portal=gallery(p);return dict(gallery=portal[1] if portal else None,revision=len(CATALOG.removed),timber=landscape_state.nearby(CATALOG,p) if not trip else None,serverTime=time.time(),inspector=p['name'].casefold() in INSPECTORS,stop=p.get('at_stop'),routes=transit.choices(DB,p,WORLD),journey=trip,me=pub(p),players=peers,online=sum(now-q['last']<15 for q in ACTIVE.values()),province=P[i],terrain=T[i])
 @lru_cache(maxsize=128)
 def chunk(cx,cy):
  if not (0<=cx<W//CH and 0<=cy<H//CH):raise APIError('Chunk outside world.',404)
@@ -175,6 +189,10 @@ class Handler(BaseHTTPRequestHandler):
     if self.path=='/api/logout':save(p);DB.execute('UPDATE accounts SET session_hash=NULL,expires=0 WHERE id=?',(p['id'],));DB.commit();ACTIVE.pop(p['id'],None);return self.reply({'ok':True},cookie='')
     if self.path=='/api/tick':
      if not transit.arrive(DB,p,WORLD,landing):move(p,d.get('dx',0),d.get('dy',0),d.get('run',False),d.get('paused',False))
+    elif self.path=='/api/gallery':
+     portal=gallery(p)
+     if not portal or transit.journey(DB,p):raise APIError('Stand at the mine threshold.',403)
+     x,y=landing(*portal[0]);p.update(x=x,y=y,moving=False,last=time.monotonic());p.pop('path',None);save(p)
     elif self.path=='/api/navigate':navigate(p,d)
     elif self.path=='/api/dress':landscape_state.dress(DB,p,d.get('appearance'),APIError)
     elif self.path=='/api/clear-timber':

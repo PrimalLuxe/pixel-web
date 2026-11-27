@@ -1,6 +1,6 @@
 'use strict';
 const Scene = (() => {
-  const TILE=24, PATCH=8, DENSITY=16, SIDE=PATCH*DENSITY;
+  const TILE=24, PATCH=8, DENSITY=24, SIDE=PATCH*DENSITY;
   const groundCache=new Map();
   const names=['grass','earth','leaf','meadow','stream','stream','meadow','crop','gravel','gravel','sand','drygrass','leaf','gravel','cobbles'];
   let materials, metrics={};
@@ -20,7 +20,7 @@ const Scene = (() => {
         const of=offsets[((iy+j)&7)*8+((ix+i)&7)],m=variants[of[2]];
         const u=x-(ix+i)*block+of[0]+m.w*2,v=y-(iy+j)*block+of[1]+m.h*2;
         // Mirror at the edges instead of bringing opposite edges of the source together.
-        const ax=u%(m.w*2),ay=v%(m.h*2);
+        const ax=(u%(m.w*2)+m.w*2)%(m.w*2),ay=(v%(m.h*2)+m.h*2)%(m.h*2);
         const at=((ay<m.h?ay:2*m.h-ay-1)*m.w+(ax<m.w?ax:2*m.w-ax-1))*4;
         const weight=(i?dx:1-dx)*(j?dy:1-dy);
         for(let ch=0;ch<3;ch++)colors[ch]+=m.pixels[at+ch]*weight;
@@ -48,6 +48,16 @@ const Scene = (() => {
     for(let i=0;i<bank.pixels.length;i+=4)for(let c=0;c<3;c++)bank.pixels[i+c]=bank.pixels[i+c]*.38+sward.pixels[i+c]*.62;
     materials[10]=bank;
     materials.push(seamless('soil'),seamless('earth'),seamless('loam'),Vault.texture('furrows'),Vault.texture('seedlings'));
+    function tile(key,inset=0){
+      const surface=document.createElement('canvas');surface.width=surface.height=32;
+      const c=surface.getContext('2d');c.imageSmoothingEnabled=false;Vault.draw(c,key,-inset,-inset,32+2*inset,32+2*inset);
+      return {w:32,h:32,pixels:c.getImageData(0,0,32,32).data};
+    }
+    materials[0]=tile('pg-grass');materials[14]=tile('pg-cobbles');
+    const slate=seamless('pg-slate'),gallery=seamless('gravel'),wall=seamless('loam');
+    for(let i=0;i<gallery.pixels.length;i+=4)for(let c=0;c<3;c++)
+      gallery.pixels[i+c]=gallery.pixels[i+c]*.82+slate.pixels[i+c]*.18;
+    materials.push(tile('pg-deep'),tile('pg-shallows',5),tile('pg-sand',2),gallery,tile('pg-shallows',5),wall);
 
   }
   function patch(bx,by) {
@@ -77,7 +87,7 @@ const Scene = (() => {
       const tx=Math.max(0,Math.min(1,(fx-ix-.08)/.84)),ty=Math.max(0,Math.min(1,(fy-iy-.08)/.84));
       const id=(iy+2)*stride+ix+2,code=grid[id];
       const idx=(py*SIDE+px)*4;
-      const u=gx*2,v=gy*2;
+      const u=Math.floor(gx*32/DENSITY),v=Math.floor(gy*32/DENSITY);
       function sample(t,weight){
         if(!weight)return;
         const m=materials[t], mx=((u%m.w)+m.w)%m.w,my=((v%m.h)+m.h)%m.h,at=(my*m.w+mx)*4;
@@ -105,7 +115,7 @@ const Scene = (() => {
     if(key==='player'||o.human){
       const kit=o.appearance==='cloak'?'shield':'unarmed';
       const motion=!o.moving?'idle':o.running&&kit==='unarmed'?'run':'walk';
-      key=Vault.pose(kit+'_'+motion,o.dir,o.human?phase:now/1000);flip=false;
+      key=Vault.pose(kit+'_'+motion,o.dir,o.human?(now+clockOffset)/1000+o.phase:now/1000);flip=false;
     }
     const [, ,w,h]=Vault.record(key);
     let height,width;
@@ -164,7 +174,7 @@ const Scene = (() => {
       const a=stops[i],b=stops[i+1],dx=b[0]-a[0],dy=b[1]-a[1];
       if(t<=walk[i]+pause||i===walk.length-1){
         const u=Math.min(1,t/walk[i]);
-        return {...o,x:a[0]+dx*u,y:a[1]+dy*u,dir:Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'),moving:t<walk[i]};
+        return {...o,phase:offset,x:a[0]+dx*u,y:a[1]+dy*u,dir:Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'),moving:t<walk[i]};
       }
       t-=walk[i]+pause;
     }
@@ -181,6 +191,9 @@ const Scene = (() => {
       o.bounds=[o.x-w/2-pad,o.y-h-pad,o.x+w/2+(o.travel||0)+pad,o.y+pad];
     }
     const [l,t,r,b]=o.bounds;return l<x1&&r>x0&&t<y1&&b>y0;
+  }
+  function interior(x,y){
+    return (world.galleries||[]).find(q=>x>q.bounds[0]&&x<q.bounds[2]&&y>q.bounds[1]&&y<q.bounds[3]);
   }
   let lastLoad='', lastRetry=0;
   function render(now) {
@@ -200,10 +213,10 @@ const Scene = (() => {
       g.drawImage(tile,i*PATCH*TILE-left,j*PATCH*TILE-top,PATCH*TILE,PATCH*TILE);
     }
     $('streamStatus').hidden=!missing;
-    const objects=[];
+    const objects=[],room=interior(camera.x,camera.y);
     for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){
       const c=cell(x,y);
-      if(c?.[0]===4&&num(x,y)<.045){
+      if([4,22,23].includes(c?.[0])&&num(x,y)<.045){
         const phase=(((now+clockOffset)/1000+num(y,x)*8)%4.8);
         if(phase<1.6){
           const key=Vault.frame('ripple',Math.min(6,Math.floor(phase/.23)));
@@ -215,6 +228,7 @@ const Scene = (() => {
     for(let j=loY;j<=hiY;j++)for(let i=loX;i<=hiX;i++){
       const chunk=chunks.get(i+','+j); if(!chunk)continue;
       for(const obj of chunk.objects){
+        if(room&&!interior(obj.x,obj.y))continue;
         if(inView(obj,x0,y0,x1,y1))objects.push(obj.human?patrol(obj,now):obj);
       }
     }
@@ -240,7 +254,7 @@ const Scene = (() => {
       const [, ,w,h]=Vault.record(frame),scale=TILE*.30/22;
       Vault.draw(g,frame,(obj.x+phase*.4)*TILE-left,(obj.y-1.9+phase*.85)*TILE-top,w*scale,h*scale);
     }
-    if(wet){
+    if(wet&&!room){
       for(let y=Math.floor((y0-1)/2)*2;y<y1+2;y+=2)for(let x=Math.floor((x0-2)/2)*2;x<x1+2;x+=2){
         const phase=(clock*4+num(x,y)*13)%1;
         const frame=Vault.frame('rain',Math.floor(phase*8)),[, ,w,h]=Vault.record(frame);
@@ -249,5 +263,5 @@ const Scene = (() => {
     }
     metrics.drawMs=performance.now()-began;
   }
-  return {prepare,render,stats:()=>metrics,cacheSize:()=>groundCache.size};
+  return {prepare,render,interior,stats:()=>metrics,cacheSize:()=>groundCache.size};
 })();

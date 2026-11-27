@@ -1,9 +1,8 @@
-# Limits of this build
+# Review limits
 
-- The HUMAN sheet supplies side-facing walk strips. North and south movement use those strips. The two outfits are complete citizens. The armor and face recovery sheets do not provide a verified pose-matched eight-direction wardrobe. Attachment sockets are established. Individual wearable layers remain unverified.
-- The nine central precincts are hand-authored. Secondary districts reuse regional frontage patterns. Large wilderness areas and tree stands are deterministically composed. Familiar building silhouettes recur across the continent.
-- The atlas marks real terrain, permanent roads and stop positions. Its optional passage layer shows links between departure and arrival points. Scheduled journeys use server deadlines. Coaches and ferries do not physically carry the character along an animated route.
-- Timber clearance and outfit choice persist. Ownership, house interiors, gathering inventories, mining, farming, fisheries and player-founded settlements remain future systems. A geographical reservation can contain vegetation.
-- Water uses actual expanding ripple frames. The water surface remains a sampled source texture. Some wildlife uses static, complete animal poses.
-- Non-benchmark bridge fronts use source-pixel clipping and a shared depth profile. The crossings receive bank and traversal checks. Exact hand-segmented front rails exist at Candle Beck only.
-- Local real-browser tests cover two accounts, Chromium under software rendering and an emulated touch viewport. Physical Windows, mobile devices, Internet multiplayer hosting, high concurrency and disk fault recovery remain untested. Owner visual sign-off is outstanding.
+- The launcher runs a loopback Python server with SQLite. Public deployment, dedicated client hardware, wide-area latency and concurrent population targets have no measured result in this release.
+- Clothing is baked into each full-body pose. The wayfarer and shield bearer support directional movement. Sprint uses genuine run frames for the wayfarer. The shield bearer uses its approved walk cycle. Other actions are available as registered source assets. Left-facing pickaxe work and cross-family pose consistency still need an art review.
+- Sheep, poultry, dogs, water and ambient effects use available source frames. Several wilderness animals have a single approved pose. Human residents reuse the two-footed wayfarer cycle and follow prevalidated local patrols. They do not plan around other moving characters.
+- Click-to-move searches within 85 tiles. Atlas waypoints show compass bearing and direct distance. Long trips use roads or booked passage. Ferries and coaches run on server deadlines. Art for riding aboard an animated vehicle has not been integrated.
+- The nine royal seats and central streets are composed individually by regional plan. Surrounding wards, woodland and farm clusters reuse approved buildings and environment pieces. Full building interiors, player construction and occupations remain future work. March Deep is one enterable gallery.
+- Tests exercised a desktop software-rendered Chromium engine and a mobile-sized touch viewport. Native mobile browsers, assistive technology sessions and real-device GPU performance remain untested. The final aesthetic decision belongs to the owner.

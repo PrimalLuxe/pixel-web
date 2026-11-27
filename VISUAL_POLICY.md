@@ -19,3 +19,7 @@ Ten original source sheets preserved. No individual crops, approved sprite anima
 ## Continental overhaul authorization
 
 The owner explicitly designated the project-supplied Bridge Designs and Static Asset Recovery archives alongside the Visual Vault. The source copy inside Nine_Realms_Visual_Vault remains immutable. The six selected supplemental assets are recorded in assets/supplemental/selected.json. Each was individually inspected, checked against its original source pixels and registered with both its source and recovery hashes. Other recovery exports retain their source review status. The owner directed an internal visual gate followed by continental deployment. No personal owner sign-off on the delivered scenes has been recorded.
+
+## Greyhaven Proving Ground authorization
+
+The owner approved the complete offline playground as the benchmark and named seven allowed archives in WORLD_REBUILD_PLAYGROUND_STANDARD.md. records/approved_archives.json identifies the archives by digest. The existing ten-sheet Vault registry and review exclusions continue to apply. assets/proving/registry.json adds source-linked animation and scenery pages. Body poses retain the original fixed outfit, frame timing, alignment and proportions. Inactive action sequences retain their candidate status. The coastal illustration appears on the loading screen. The world uses individual scenery and terrain crops.

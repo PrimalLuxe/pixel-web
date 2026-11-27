@@ -1,0 +1,44 @@
+[
+  {
+    "archive": "Nine_Realms_Visual_Vault.zip",
+    "sha256": "b6f2ea67847090113ae268c0da3216a18623673789702a1e48dfa7c456e335bd",
+    "entries": 17,
+    "size": 33508244
+  },
+  {
+    "archive": "Nine_Realms_Bridge_Designs.zip",
+    "sha256": "c5b858ebc180d8a8a440aa1968bc9dfe7708422f380e55b87a59270b102bf9e1",
+    "entries": 2,
+    "size": 6036344
+  },
+  {
+    "archive": "Nine_Realms_Static_Asset_Recovery.zip",
+    "sha256": "f9557a78b3cf4b362454cf9d1162d8f2eac573f1d6cc94bdd6e95382f8e0336b",
+    "entries": 3487,
+    "size": 41182755
+  },
+  {
+    "archive": "Nine_Realms_Equipment_Artwork.zip",
+    "sha256": "f7f24d090ceab579cc2ead335838cd884484cec397278b88503843a868117397",
+    "entries": 12,
+    "size": 30577891
+  },
+  {
+    "archive": "Nine_Realms_Coastal_Artwork.zip",
+    "sha256": "f23893648d9cebbeb81e09f5e33fd361d6053869328ad688bf811d73e2c1a784",
+    "entries": 14,
+    "size": 27767583
+  },
+  {
+    "archive": "Nine_Realms_Mining_Artwork.zip",
+    "sha256": "372b4e5ffcc569ccf95e5772e1604a60ff3ba712ea642af28ded6aa05d48d982",
+    "entries": 11,
+    "size": 21686077
+  },
+  {
+    "archive": "Nine_Realms_Custom_Animations.zip",
+    "sha256": "fc7306aeae120cffcc48ede455d65d92cdf62b64b63cab09cdee9485c16f813f",
+    "entries": 580,
+    "size": 49106723
+  }
+]
