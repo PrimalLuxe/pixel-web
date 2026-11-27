@@ -15,9 +15,11 @@ def finish(t,w,house,put,actor,street):
     for key,dx,dy,size in [('pg-pit-boards',-3.4,2.8,2.45),('pg-pit-boards',-3.6,3.65,2.22),('pg-beam',-1.1,-1.2,2.85),('pg-rope',2.9,2.1,1.35),('pg-fishcrate',-4.4,-.4,1.2),('pg-anchor',1.4,2.3,1.1),('pg-cavebench',-5,4,2.6),('pg-windtree',-12,1,5.4),('pg-seagrass',1.3,4.5,.85)]:
         put(cap,key,x+dx,y+dy,size)
     actor(cap,x-2.5,y+.5)
-    a,b=nearest(x+5,y+2,(23,));put(cap,'pg-pier',a+.5,b+1.5,4.4)
-    a,b=nearest(x+8,y-1,(22,));put(cap,'pg-trader',a+.5,b+.5,5.4)
-    a,b=nearest(x+4,y+5,(23,24));put(cap,'pg-skiff',a+.5,b+.5,3.1)
+    a,b=nearest(x+5,y+2,(23,));pier=(a+.5,b+1.5);put(cap,'pg-pier',*pier,4.4)
+    a,b=nearest(x+8,y-1,(22,));trader=(a+.5,b+.5);put(cap,'pg-trader',*trader,5.4)
+    berths=[(i+.5,j+.5) for i in range(x-9,x+15) for j in range(y-9,y+15)
+            if t[j,i] in (22,23) and math.dist((i+.5,j+.5),pier)>4.3 and math.dist((i+.5,j+.5),trader)>4.5]
+    berth=min(berths,key=lambda pt:math.dist(pt,(pier[0]+3,pier[1]+3)));put(cap,'pg-skiff',*berth,3.1)
     for n,site in enumerate(islands):
         x,y=site['x'],site['y']
         if n==1:

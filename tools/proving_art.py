@@ -39,12 +39,12 @@ def build(sources,benchmark):
         p=lookup[Path(a['source']).name];ident=source(p,a['archive'],a['source'])
         scene('pg-'+key,Image.open(f).convert('RGBA'),{**a,'source':ident})
     crops=[
-      ('windtree','coastal_vegetation_pixel_art_sheet.png',(4,0,422,385)),
-      ('seagrass','coastal_vegetation_pixel_art_sheet.png',(0,559,251,747)),
-      ('net','coastal_dockside_pixel_art_asset_sheet.png',(0,491,213,656)),
-      ('rope','coastal_dockside_pixel_art_asset_sheet.png',(1070,343,1226,500)),
-      ('fishcrate','coastal_dockside_pixel_art_asset_sheet.png',(4,211,160,350)),
-      ('anchor','coastal_dockside_pixel_art_asset_sheet.png',(3,654,145,794)),
+      ('windtree','coastal_vegetation_pixel_art_sheet.png',(9,19,419,379)),
+      ('seagrass','coastal_vegetation_pixel_art_sheet.png',(15,553,261,746)),
+      ('net','coastal_dockside_pixel_art_asset_sheet.png',(6,494,215,652)),
+      ('rope','coastal_dockside_pixel_art_asset_sheet.png',(1109,377,1224,474)),
+      ('fishcrate','coastal_dockside_pixel_art_asset_sheet.png',(13,215,171,338)),
+      ('anchor','coastal_dockside_pixel_art_asset_sheet.png',(6,642,131,793)),
       ('beam','detailed_cave_mining_props_sprite_sheet.png',(8,407,310,624)),
       ('caverock','detailed_cave_mining_props_sprite_sheet.png',(785,853,982,1042)),
       ('stalagmites','detailed_cave_mining_props_sprite_sheet.png',(949,628,1170,829)),
@@ -64,10 +64,10 @@ def build(sources,benchmark):
         b=img.getbbox()
         if key in ('windtree','seagrass','net','rope','fishcrate','anchor'):
             import numpy as np
-            from scipy.ndimage import label,find_objects
-            labels,n=label(np.asarray(img.getchannel('A'))>0)
+            from scipy.ndimage import label,find_objects,binary_dilation
+            original=np.asarray(img.getchannel('A'));labels,n=label(original>40)
             group=int(np.argmax(np.bincount(labels.ravel())[1:]))+1
-            ys,xs=find_objects(labels)[group-1];b=(xs.start,ys.start,xs.stop,ys.stop)
+            keep=binary_dilation(labels==group,iterations=3);img.putalpha(Image.fromarray(np.where(keep,original,0).astype('uint8')));b=img.getbbox()
         crop=[box[0]+b[0],box[1]+b[1],box[0]+b[2],box[1]+b[3]]
         scene('pg-'+key,img.crop(b),dict(source=ident,crop=crop,file=fn))
     sheet=Image.new('RGBA',(2048,4096));x=y=h=0

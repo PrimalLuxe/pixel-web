@@ -3,12 +3,12 @@
   "art_source": "asset_registry.json",
   "renderer": "tools/cartography.py",
   "inputs": {
-    "world.json": "56358f0898673984e57626560cc6533b648d9c2362aea45d8b1562a1a76db24d",
+    "world.json": "7b301a0c4955ef6c5584c46827a217189b85d9f522fc3b20dd1c2e776d47948d",
     "terrain.bin": "1534e6c1c597fc87ffbdabc3e87adfa6a2e9e0c7f87134055b7d2c0e9fb60449",
     "provinces.bin": "8b80e1aaae8b02e74bc7b894a840cbfb2354debead99c675e410f2b550582d0c",
     "asset_registry.json": "5231b7f8b68724f557d109f7f985089b375d9e4f17bf082da9811e38be6308b3",
     "patrols.json": "c1f48814a0d30693866623c106291ee6824cb89a8912edecada55dda60cb853a",
-    "assets/proving/registry.json": "f14ea1ede51f3a5bae73c6e83f554a21d106ed5bc3990c12806c045228cf6bb5"
+    "assets/proving/registry.json": "44cc420e615b00322ee06f07965b00d79bdec66f7ce1611558ffe8188fa254cf"
   },
   "outputs": {
     "atlas.png": "493a743b8e6ad9253503dd2e77d2fbccd7206ecbc7ea54e07dede57602847658",
