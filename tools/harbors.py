@@ -13,7 +13,10 @@ def finish(t,w,house,put,actor,street):
         a,b=nearest(x+dx,y+dy,land);house(cap,key,a+.3,b+.7,sz)
     street([(x-11,y+2),(x-6,y),(x-2,y+1),(x,y)],17,2)
     for key,dx,dy,size in [('pg-pit-boards',-3.4,2.8,2.45),('pg-pit-boards',-3.6,3.65,2.22),('pg-beam',-1.1,-1.2,2.85),('pg-rope',2.9,2.1,1.35),('pg-fishcrate',-4.4,-.4,1.2),('pg-anchor',1.4,2.3,1.1),('pg-cavebench',-5,4,2.6),('pg-windtree',-12,1,5.4),('pg-seagrass',1.3,4.5,.85)]:
-        put(cap,key,x+dx,y+dy,size)
+        a,b=x+dx,y+dy
+        if key in ('pg-anchor','pg-rope','pg-seagrass'):
+            a,b=nearest(a-2,b,(24,0,17));a+=.32 if key=='pg-rope' else -.24;b+=.35
+        put(cap,key,a,b,size)
     actor(cap,x-2.5,y+.5)
     a,b=nearest(x+5,y+2,(23,));pier=(a+.5,b+1.5);put(cap,'pg-pier',*pier,4.4)
     a,b=nearest(x+8,y-1,(22,));trader=(a+.5,b+.5);put(cap,'pg-trader',*trader,5.4)

@@ -1,0 +1,4328 @@
+[
+  {
+    "file": "01-alderreach.jpg",
+    "name": "Alderreach",
+    "x": 470.5,
+    "y": 430.5,
+    "kind": "capital",
+    "drawnObjects": 67,
+    "characters": [
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 486.25,
+        "y": 425.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 485.25,
+        "y": 426.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 474.3,
+        "y": 428.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 470.5,
+        "y": 430.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-E-1",
+        "x": 462.57802959987447,
+        "y": 431.425,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-0",
+        "x": 468.91898894991266,
+        "y": 431.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 464.7,
+        "y": 433.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "02-golden-downs.jpg",
+    "name": "Golden Downs",
+    "x": 650.5,
+    "y": 600.5,
+    "kind": "town",
+    "drawnObjects": 47,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 634,
+        "y": 589.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-0",
+        "x": 634.5596257168227,
+        "y": 590.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 669,
+        "y": 596,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 669.25,
+        "y": 596.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 650.5,
+        "y": 600.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 645.8,
+        "y": 600.575,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 652.7,
+        "y": 600.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 658.25,
+        "y": 603.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "03-alder-vale.jpg",
+    "name": "Alder Vale",
+    "x": 290.5,
+    "y": 270.5,
+    "kind": "village",
+    "drawnObjects": 114,
+    "characters": [
+      {
+        "key": "unarmed_walk-N-3",
+        "x": 289.35,
+        "y": 259.239113496996,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 295.4,
+        "y": 264.1,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-6",
+        "x": 282.6,
+        "y": 269.33158872636227,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 290.5,
+        "y": 270.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-E-1",
+        "x": 306.555810950716,
+        "y": 271.5,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-2",
+        "x": 286.6734299253686,
+        "y": 272.15,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 271.5,
+        "y": 273.1,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 288.55,
+        "y": 276.65,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "04-west-barrows.jpg",
+    "name": "West Barrows",
+    "x": 660.5,
+    "y": 280.5,
+    "kind": "city",
+    "drawnObjects": 37,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 676.25,
+        "y": 273.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 675.25,
+        "y": 274.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 660.5,
+        "y": 280.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 657.06,
+        "y": 280.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 653.46,
+        "y": 283.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 662.955,
+        "y": 283.825,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "05-vellmere.jpg",
+    "name": "Vellmere",
+    "x": 1510.5,
+    "y": 340.5,
+    "kind": "capital",
+    "drawnObjects": 60,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 1514.3,
+        "y": 338.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 1501.3,
+        "y": 339.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1510.5,
+        "y": 340.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 1504.7,
+        "y": 340.725,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 1507.7,
+        "y": 341.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-3",
+        "x": 1491.0912980709054,
+        "y": 345,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "06-silverfen.jpg",
+    "name": "Silverfen",
+    "x": 1690.5,
+    "y": 510.5,
+    "kind": "town",
+    "drawnObjects": 34,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 1690.825,
+        "y": 509.025,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 1690.5,
+        "y": 510.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-E-0",
+        "x": 1687.425,
+        "y": 512.2,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 1693.75,
+        "y": 513.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "07-glasswater.jpg",
+    "name": "Glasswater",
+    "x": 1330.5,
+    "y": 180.5,
+    "kind": "village",
+    "drawnObjects": 35,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1330.5,
+        "y": 180.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 1334.575,
+        "y": 180.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-0",
+        "x": 1324.175,
+        "y": 181.96921620098976,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-0",
+        "x": 1336,
+        "y": 182.4528024839686,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 1310,
+        "y": 183.3,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "08-northmere.jpg",
+    "name": "Northmere",
+    "x": 1700.5,
+    "y": 190.5,
+    "kind": "city",
+    "drawnObjects": 39,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1700.5,
+        "y": 190.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 1695.185,
+        "y": 190.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-0",
+        "x": 1691.21,
+        "y": 193.03059579827408,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 1704.58,
+        "y": 193.825,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 1680.25,
+        "y": 195,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "09-greyhaven.jpg",
+    "name": "Greyhaven",
+    "x": 2560.5,
+    "y": 485.5,
+    "kind": "capital",
+    "drawnObjects": 45,
+    "characters": [
+      {
+        "key": "unarmed_walk-W-2",
+        "x": 2555.2393017013555,
+        "y": 484.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2560.5,
+        "y": 485.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 2554.7,
+        "y": 485.725,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2560.075,
+        "y": 488.925,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 2543,
+        "y": 494,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-0",
+        "x": 2573,
+        "y": 501.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-0",
+        "x": 2570.25,
+        "y": 502.24290809680895,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "10-eastfold.jpg",
+    "name": "Eastfold",
+    "x": 2740.5,
+    "y": 655.5,
+    "kind": "town",
+    "drawnObjects": 32,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2740.5,
+        "y": 655.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-E-2",
+        "x": 2736.974160515074,
+        "y": 655.575,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 2740.825,
+        "y": 657.775,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2748.25,
+        "y": 659.725,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "11-grey-coast.jpg",
+    "name": "Grey Coast",
+    "x": 2380.5,
+    "y": 325.5,
+    "kind": "village",
+    "drawnObjects": 60,
+    "characters": [
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 2384.575,
+        "y": 324.025,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2380.5,
+        "y": 325.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 2383.75,
+        "y": 326.35,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-1",
+        "x": 2375.8,
+        "y": 327.40811303120756,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "12-highwatch.jpg",
+    "name": "Highwatch",
+    "x": 2750.5,
+    "y": 335.5,
+    "kind": "city",
+    "drawnObjects": 31,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2750.5,
+        "y": 335.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 2747.06,
+        "y": 335.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 2756.205,
+        "y": 337.2,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-6",
+        "x": 2745.71,
+        "y": 338.7941856752388,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "13-westridge.jpg",
+    "name": "Westridge",
+    "x": 385.5,
+    "y": 1150.5,
+    "kind": "capital",
+    "drawnObjects": 82,
+    "characters": [
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 405,
+        "y": 1140.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 402.25,
+        "y": 1141.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 367.75,
+        "y": 1145,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 386.8,
+        "y": 1146.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 369.75,
+        "y": 1147,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 376.3,
+        "y": 1149.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 385.5,
+        "y": 1150.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 382.7,
+        "y": 1151.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 381.45,
+        "y": 1153.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 404.25,
+        "y": 1161.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 368.25,
+        "y": 1166.75,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "14-briarwood.jpg",
+    "name": "Briarwood",
+    "x": 565.5,
+    "y": 1320.5,
+    "kind": "town",
+    "drawnObjects": 31,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 565.5,
+        "y": 1320.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 560.8,
+        "y": 1320.575,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-3",
+        "x": 566.9067175250157,
+        "y": 1320.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 573.25,
+        "y": 1325.85,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "15-oak-march.jpg",
+    "name": "Oak March",
+    "x": 205.5,
+    "y": 990.5,
+    "kind": "village",
+    "drawnObjects": 35,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 205.5,
+        "y": 990.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-W-3",
+        "x": 212.7337480632087,
+        "y": 991.35,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-2",
+        "x": 199.175,
+        "y": 991.8842072899704,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 207.7,
+        "y": 992.775,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "16-wildbank.jpg",
+    "name": "Wildbank",
+    "x": 575.5,
+    "y": 1000.5,
+    "kind": "city",
+    "drawnObjects": 49,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 558,
+        "y": 997,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 575.5,
+        "y": 1000.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 573.935,
+        "y": 1000.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 577.955,
+        "y": 1003.825,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-4",
+        "x": 566.5092081462609,
+        "y": 1005.85,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 561.75,
+        "y": 1015,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "17-hearthwick.jpg",
+    "name": "Hearthwick",
+    "x": 1500.5,
+    "y": 1170.5,
+    "kind": "capital",
+    "drawnObjects": 70,
+    "characters": [
+      {
+        "key": "unarmed_walk-S-0",
+        "x": 1493.8,
+        "y": 1168.7840723711254,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 1501.8,
+        "y": 1168.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1500.5,
+        "y": 1170.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-W-0",
+        "x": 1496.761893370236,
+        "y": 1171.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 1490.45,
+        "y": 1173.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-7",
+        "x": 1490.4288248486341,
+        "y": 1183.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 1492,
+        "y": 1185.25,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "18-amber-fields.jpg",
+    "name": "Amber Fields",
+    "x": 1680.5,
+    "y": 1340.5,
+    "kind": "town",
+    "drawnObjects": 34,
+    "characters": [
+      {
+        "key": "unarmed_walk-W-7",
+        "x": 1683.7587063592116,
+        "y": 1339.025,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 1680.5,
+        "y": 1340.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-N-7",
+        "x": 1695,
+        "y": 1341.7859877472395,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1683.75,
+        "y": 1343.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 1675.8,
+        "y": 1343.825,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "19-hearth-plain.jpg",
+    "name": "Hearth Plain",
+    "x": 1320.5,
+    "y": 1010.5,
+    "kind": "village",
+    "drawnObjects": 31,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1320.5,
+        "y": 1010.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 1324.575,
+        "y": 1010.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 1335,
+        "y": 1011.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 1326,
+        "y": 1011.35,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1341,
+        "y": 1011.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 1315.8,
+        "y": 1012.2,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "20-millhaven.jpg",
+    "name": "Millhaven",
+    "x": 1690.5,
+    "y": 1020.5,
+    "kind": "city",
+    "drawnObjects": 57,
+    "characters": [
+      {
+        "key": "unarmed_walk-N-1",
+        "x": 1685.185,
+        "y": 1019.4406447017767,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1690.5,
+        "y": 1020.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-E-3",
+        "x": 1693.978603294601,
+        "y": 1022.2,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-0",
+        "x": 1709.25,
+        "y": 1022.2436089495546,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 1708.25,
+        "y": 1023.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-1",
+        "x": 1682.3113055516576,
+        "y": 1023.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "21-stoneward.jpg",
+    "name": "Stoneward",
+    "x": 2600.5,
+    "y": 1160.5,
+    "kind": "capital",
+    "drawnObjects": 54,
+    "characters": [
+      {
+        "key": "unarmed_walk-W-1",
+        "x": 2594.388972686744,
+        "y": 1159.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2600.5,
+        "y": 1160.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 2602.175,
+        "y": 1160.925,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2597.7,
+        "y": 1161.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-6",
+        "x": 2594.6539448302733,
+        "y": 1163.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-0",
+        "x": 2619.284366661677,
+        "y": 1164.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 2618.25,
+        "y": 1165.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-5",
+        "x": 2581.4941277122894,
+        "y": 1172.05,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "22-cedar-gate.jpg",
+    "name": "Cedar Gate",
+    "x": 2780.5,
+    "y": 1330.5,
+    "kind": "town",
+    "drawnObjects": 39,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2780.5,
+        "y": 1330.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 2774.175,
+        "y": 1330.575,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2784.575,
+        "y": 1332.775,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2786,
+        "y": 1333.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2763.25,
+        "y": 1338.3,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "23-stone-basin.jpg",
+    "name": "Stone Basin",
+    "x": 2420.5,
+    "y": 1000.5,
+    "kind": "village",
+    "drawnObjects": 33,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2420.5,
+        "y": 1000.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-S-0",
+        "x": 2422.7,
+        "y": 1002.1099283072366,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2415.8,
+        "y": 1002.2,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-4",
+        "x": 2428.25,
+        "y": 1003.9664165403341,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-6",
+        "x": 2405,
+        "y": 1007.7743801488916,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "24-eastwall.jpg",
+    "name": "Eastwall",
+    "x": 2790.5,
+    "y": 1010.5,
+    "kind": "city",
+    "drawnObjects": 37,
+    "characters": [
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 2788.935,
+        "y": 1009.025,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2790.5,
+        "y": 1010.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 2783.46,
+        "y": 1011.35,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2794.58,
+        "y": 1012.2,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-4",
+        "x": 2772.140544707925,
+        "y": 1020.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-2",
+        "x": 2772.75,
+        "y": 1022.7580667399868,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "25-ironmarch.jpg",
+    "name": "Ironmarch",
+    "x": 560.5,
+    "y": 1870.5,
+    "kind": "capital",
+    "drawnObjects": 65,
+    "characters": [
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 543,
+        "y": 1860.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 551.3,
+        "y": 1867.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-0",
+        "x": 565.955763854123,
+        "y": 1868.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 560.5,
+        "y": 1870.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-S-2",
+        "x": 557.7,
+        "y": 1872.824262917188,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 556.45,
+        "y": 1875.35,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 572,
+        "y": 1875.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-5",
+        "x": 549,
+        "y": 1884.8176011708858,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 543,
+        "y": 1885.55,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "26-hammer-hills.jpg",
+    "name": "Hammer Hills",
+    "x": 740.5,
+    "y": 2040.5,
+    "kind": "town",
+    "drawnObjects": 52,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 756,
+        "y": 2030.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 755,
+        "y": 2039.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 740.5,
+        "y": 2040.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 737.425,
+        "y": 2040.575,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-0",
+        "x": 742.7,
+        "y": 2042.775,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "27-iron-vale.jpg",
+    "name": "Iron Vale",
+    "x": 380.5,
+    "y": 1710.5,
+    "kind": "village",
+    "drawnObjects": 56,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 396,
+        "y": 1699,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-4",
+        "x": 393.0251782456093,
+        "y": 1709.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 380.5,
+        "y": 1710.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-W-4",
+        "x": 383.8742580487207,
+        "y": 1710.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 375.8,
+        "y": 1712.2,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "28-redmoor.jpg",
+    "name": "Redmoor",
+    "x": 750.5,
+    "y": 1720.5,
+    "kind": "city",
+    "drawnObjects": 44,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 750.5,
+        "y": 1720.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 747.06,
+        "y": 1722.775,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 763,
+        "y": 1723.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-0",
+        "x": 743.46,
+        "y": 1725.725,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "29-crownwell.jpg",
+    "name": "Crownwell",
+    "x": 1520.5,
+    "y": 1910.5,
+    "kind": "capital",
+    "drawnObjects": 81,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 1536.25,
+        "y": 1898.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-1",
+        "x": 1539.4456081223623,
+        "y": 1899.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 1521.8,
+        "y": 1908.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-0",
+        "x": 1513.8,
+        "y": 1909.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1520.5,
+        "y": 1910.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-W-0",
+        "x": 1516.3587183924228,
+        "y": 1913.925,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1516.45,
+        "y": 1914.35,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 1506,
+        "y": 1923.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 1508,
+        "y": 1925.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-7",
+        "x": 1500,
+        "y": 1925.8788233404182,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "30-southmere.jpg",
+    "name": "Southmere",
+    "x": 1700.5,
+    "y": 2080.5,
+    "kind": "town",
+    "drawnObjects": 25,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1700.5,
+        "y": 2080.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 1700.825,
+        "y": 2080.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 1695.8,
+        "y": 2082.2,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-6",
+        "x": 1704.8517913501755,
+        "y": 2085.85,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "31-crown-fields.jpg",
+    "name": "Crown Fields",
+    "x": 1351.5,
+    "y": 1761.5,
+    "kind": "village",
+    "drawnObjects": 32,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1351.5,
+        "y": 1761.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 1346.8,
+        "y": 1761.575,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 1351.825,
+        "y": 1763.775,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 1359.25,
+        "y": 1764.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "32-linden-hollow.jpg",
+    "name": "Linden Hollow",
+    "x": 1710.5,
+    "y": 1760.5,
+    "kind": "city",
+    "drawnObjects": 39,
+    "characters": [
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 1730.75,
+        "y": 1747.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-4",
+        "x": 1726.452737324623,
+        "y": 1750.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1710.5,
+        "y": 1760.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1705.185,
+        "y": 1760.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-3",
+        "x": 1713.5844429037343,
+        "y": 1762.2,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 1701.21,
+        "y": 1763.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "33-farbrook.jpg",
+    "name": "Farbrook",
+    "x": 2472.5,
+    "y": 1850.5,
+    "kind": "capital",
+    "drawnObjects": 60,
+    "characters": [
+      {
+        "key": "unarmed_walk-S-4",
+        "x": 2469.7,
+        "y": 1850.3204317225702,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2472.5,
+        "y": 1850.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 2476.3,
+        "y": 1850.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-1",
+        "x": 2467.55,
+        "y": 1850.7163321288976,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2487.5,
+        "y": 1852.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-5",
+        "x": 2465.7947595406795,
+        "y": 1853.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-1",
+        "x": 2455,
+        "y": 1856.6447547178475,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "34-outer-march.jpg",
+    "name": "Outer March",
+    "x": 2700.5,
+    "y": 2020.5,
+    "kind": "town",
+    "drawnObjects": 32,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2700.5,
+        "y": 2020.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 2702.7,
+        "y": 2020.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-7",
+        "x": 2697.425,
+        "y": 2023.343371359567,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2708.25,
+        "y": 2025.725,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 2684.75,
+        "y": 2026.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 2683.75,
+        "y": 2027.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 2681.75,
+        "y": 2035,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "35-far-vale.jpg",
+    "name": "Far Vale",
+    "x": 2340.5,
+    "y": 1690.5,
+    "kind": "village",
+    "drawnObjects": 32,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2340.5,
+        "y": 1690.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 2337.425,
+        "y": 1690.575,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-2",
+        "x": 2342.7,
+        "y": 1692.081460286233,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 2348.25,
+        "y": 1693.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 2323,
+        "y": 1694.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-0",
+        "x": 2322,
+        "y": 1696.1415385649693,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "36-mistwood.jpg",
+    "name": "Mistwood",
+    "x": 2710.5,
+    "y": 1700.5,
+    "kind": "city",
+    "drawnObjects": 39,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2710.5,
+        "y": 1700.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 2707.06,
+        "y": 1702.775,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 2703.46,
+        "y": 1703.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-4",
+        "x": 2713.334984394098,
+        "y": 1703.825,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-6",
+        "x": 2691.6858002034073,
+        "y": 1708.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2695,
+        "y": 1710.75,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "37-the-cider-court.jpg",
+    "name": "The Cider Court",
+    "x": 469.5,
+    "y": 425.5,
+    "kind": "royal seat",
+    "drawnObjects": 60,
+    "characters": [
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 455,
+        "y": 414.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 457,
+        "y": 416.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-3",
+        "x": 449.79462494223816,
+        "y": 417.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-4",
+        "x": 486.25,
+        "y": 424.48128483490257,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 469.5,
+        "y": 425.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 485.25,
+        "y": 426.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 474.3,
+        "y": 430.925,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-0",
+        "x": 463.8,
+        "y": 431.425,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 464.7,
+        "y": 433.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 470.075,
+        "y": 433.925,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "38-reed-crown-hall.jpg",
+    "name": "Reed Crown Hall",
+    "x": 1514.5,
+    "y": 337.5,
+    "kind": "royal seat",
+    "drawnObjects": 69,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1529,
+        "y": 326.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 1526.25,
+        "y": 327.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 1514.5,
+        "y": 337.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 1514.3,
+        "y": 338.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-6",
+        "x": 1502.0829534247382,
+        "y": 339.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 1510.075,
+        "y": 341.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-6",
+        "x": 1504.7,
+        "y": 342.94787993385034,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1530,
+        "y": 349,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-2",
+        "x": 1530.957228886091,
+        "y": 351,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "39-admiralty-castle.jpg",
+    "name": "Admiralty Castle",
+    "x": 2553.5,
+    "y": 481.5,
+    "kind": "royal seat",
+    "drawnObjects": 52,
+    "characters": [
+      {
+        "key": "unarmed_walk-W-6",
+        "x": 2547.388054571206,
+        "y": 469.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2549.75,
+        "y": 470.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2553.5,
+        "y": 481.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-E-1",
+        "x": 2553.82806459053,
+        "y": 484.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-4",
+        "x": 2555.2544985047994,
+        "y": 485.725,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 2557.7,
+        "y": 486.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-3",
+        "x": 2533.25,
+        "y": 493.05628138952335,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 2541,
+        "y": 493.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2543,
+        "y": 495.75,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "40-the-foresters--moot.jpg",
+    "name": "The Foresters\u2019 Moot",
+    "x": 383.5,
+    "y": 1146.5,
+    "kind": "royal seat",
+    "drawnObjects": 59,
+    "characters": [
+      {
+        "key": "unarmed_idle-E-0",
+        "x": 404,
+        "y": 1141.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-2",
+        "x": 366.4594101469811,
+        "y": 1145,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 386.8,
+        "y": 1146.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 383.5,
+        "y": 1146.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-S-3",
+        "x": 369.75,
+        "y": 1148.3677857342798,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 376.3,
+        "y": 1149.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-0",
+        "x": 382.758495229301,
+        "y": 1151.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 381.45,
+        "y": 1153.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "41-granary-hall.jpg",
+    "name": "Granary Hall",
+    "x": 1499.5,
+    "y": 1167.5,
+    "kind": "royal seat",
+    "drawnObjects": 65,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1499.5,
+        "y": 1167.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 1493.8,
+        "y": 1168.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 1501.8,
+        "y": 1168.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-5",
+        "x": 1496.755803678864,
+        "y": 1171.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 1490.45,
+        "y": 1173.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "42-the-basalt-keep.jpg",
+    "name": "The Basalt Keep",
+    "x": 2602.5,
+    "y": 1156.5,
+    "kind": "royal seat",
+    "drawnObjects": 47,
+    "characters": [
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 2582.25,
+        "y": 1147,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2602.5,
+        "y": 1156.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-W-7",
+        "x": 2599.7025715648897,
+        "y": 1159.175,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-7",
+        "x": 2594.6372274934474,
+        "y": 1159.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 2602.175,
+        "y": 1160.925,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-4",
+        "x": 2593.6926331840586,
+        "y": 1163.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 2620.75,
+        "y": 1164.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 2620,
+        "y": 1165.3,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "43-march-citadel.jpg",
+    "name": "March Citadel",
+    "x": 560.5,
+    "y": 1866.5,
+    "kind": "royal seat",
+    "drawnObjects": 68,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 580,
+        "y": 1855.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-1",
+        "x": 544.279297079901,
+        "y": 1860.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 560.5,
+        "y": 1866.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 566.05,
+        "y": 1868.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 551.3,
+        "y": 1869.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 554.7,
+        "y": 1873.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 557.7,
+        "y": 1873.925,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 572,
+        "y": 1875.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "44-linden-palace.jpg",
+    "name": "Linden Palace",
+    "x": 1518.5,
+    "y": 1905.5,
+    "kind": "royal seat",
+    "drawnObjects": 67,
+    "characters": [
+      {
+        "key": "unarmed_walk-W-5",
+        "x": 1503.8839639749378,
+        "y": 1893.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-2",
+        "x": 1502.9896480874468,
+        "y": 1894.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 1536.25,
+        "y": 1900.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1518.5,
+        "y": 1905.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 1511.3,
+        "y": 1906.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 1524.3,
+        "y": 1908.8,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-4",
+        "x": 1517.7,
+        "y": 1911.8968070577573,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 1514.7,
+        "y": 1913.6,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "45-the-river-council.jpg",
+    "name": "The River Council",
+    "x": 2468.5,
+    "y": 1845.5,
+    "kind": "royal seat",
+    "drawnObjects": 65,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2468.5,
+        "y": 1845.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 2469.7,
+        "y": 1849.175,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 2467.55,
+        "y": 1849.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 2487.5,
+        "y": 1852.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2476.3,
+        "y": 1852.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 2464.2,
+        "y": 1853.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 2456.75,
+        "y": 1855.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2450.75,
+        "y": 1860.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-2",
+        "x": 2449.75,
+        "y": 1860.430451844564,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "46-bramble-watch.jpg",
+    "name": "Bramble Watch",
+    "x": 612.5,
+    "y": 818.5,
+    "kind": "border fort",
+    "drawnObjects": 96,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 600.25,
+        "y": 808,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-1",
+        "x": 595,
+        "y": 809.1320668525801,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 597.75,
+        "y": 809.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 604,
+        "y": 811.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 617.75,
+        "y": 815.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 610,
+        "y": 816.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 618,
+        "y": 817.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 612.5,
+        "y": 818.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-E-3",
+        "x": 609.6856272962928,
+        "y": 819.3,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "47-the-reed-gate.jpg",
+    "name": "The Reed Gate",
+    "x": 1326.5,
+    "y": 709.5,
+    "kind": "border fort",
+    "drawnObjects": 53,
+    "characters": [
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 1332,
+        "y": 708.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 1310.25,
+        "y": 709.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1326.5,
+        "y": 709.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1331.75,
+        "y": 709.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 1324.75,
+        "y": 710.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-3",
+        "x": 1306.645889851121,
+        "y": 710.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 1322.25,
+        "y": 711.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-6",
+        "x": 1313.8857572425834,
+        "y": 713,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "48-greybar-hold.jpg",
+    "name": "Greybar Hold",
+    "x": 2608.5,
+    "y": 742.5,
+    "kind": "border fort",
+    "drawnObjects": 79,
+    "characters": [
+      {
+        "key": "unarmed_walk-S-5",
+        "x": 2596.25,
+        "y": 730.1044624676276,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-2",
+        "x": 2608.046987501429,
+        "y": 731,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-4",
+        "x": 2604.9255590428866,
+        "y": 742.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2608.5,
+        "y": 742.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2612,
+        "y": 742.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 2605,
+        "y": 743.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-7",
+        "x": 2614,
+        "y": 743.5108832913892,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "49-westfold-post.jpg",
+    "name": "Westfold Post",
+    "x": 413.5,
+    "y": 1552.5,
+    "kind": "border fort",
+    "drawnObjects": 89,
+    "characters": [
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 400,
+        "y": 1548,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 402,
+        "y": 1548.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-5",
+        "x": 416.5523102068785,
+        "y": 1551,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 409.25,
+        "y": 1552.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 413.5,
+        "y": 1552.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 417.25,
+        "y": 1553,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-0",
+        "x": 408.63992978408356,
+        "y": 1553.3,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "50-grist-gate.jpg",
+    "name": "Grist Gate",
+    "x": 1574.5,
+    "y": 1544.5,
+    "kind": "border fort",
+    "drawnObjects": 62,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 1579.75,
+        "y": 1543,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 1580,
+        "y": 1543.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1574.5,
+        "y": 1544.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-S-5",
+        "x": 1573.75,
+        "y": 1544.5289742195755,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-3",
+        "x": 1572.75,
+        "y": 1545.3805782238,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 1587.25,
+        "y": 1547.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-4",
+        "x": 1588,
+        "y": 1547.1423246246904,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "51-cairnwatch.jpg",
+    "name": "Cairnwatch",
+    "x": 2494.5,
+    "y": 1540.5,
+    "kind": "border fort",
+    "drawnObjects": 52,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 2498,
+        "y": 1537.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-7",
+        "x": 2490.25,
+        "y": 1538.7402026420627,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-1",
+        "x": 2489.25,
+        "y": 1539.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2494.5,
+        "y": 1540.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 2501.75,
+        "y": 1541,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-0",
+        "x": 2484.9732643647226,
+        "y": 1546,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 2479,
+        "y": 1546.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-0",
+        "x": 2478.285932909104,
+        "y": 1547.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 2486.25,
+        "y": 1548,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "52-redthorn-watch.jpg",
+    "name": "Redthorn Watch",
+    "x": 1201.5,
+    "y": 1764.5,
+    "kind": "border fort",
+    "drawnObjects": 64,
+    "characters": [
+      {
+        "key": "unarmed_walk-S-6",
+        "x": 1206.25,
+        "y": 1752.5374318095867,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 1215.25,
+        "y": 1754.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 1205,
+        "y": 1761.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1201.5,
+        "y": 1764.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1207,
+        "y": 1765,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 1197.25,
+        "y": 1766.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-0",
+        "x": 1198,
+        "y": 1767.05,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "53-linden-gate.jpg",
+    "name": "Linden Gate",
+    "x": 2035.5,
+    "y": 1763.5,
+    "kind": "border fort",
+    "drawnObjects": 70,
+    "characters": [
+      {
+        "key": "unarmed_walk-E-2",
+        "x": 2029.6441195905793,
+        "y": 1751,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-0",
+        "x": 2031.75,
+        "y": 1751.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 2022,
+        "y": 1752.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-4",
+        "x": 2022.1035926193892,
+        "y": 1753.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-E-3",
+        "x": 2042.5047003873572,
+        "y": 1762.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2035.5,
+        "y": 1763.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2040.75,
+        "y": 1763.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 2032,
+        "y": 1764.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2034.75,
+        "y": 1765.05,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "54-the-marsh-watch.jpg",
+    "name": "The Marsh Watch",
+    "x": 2314.5,
+    "y": 1672.5,
+    "kind": "border fort",
+    "drawnObjects": 45,
+    "characters": [
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 2319.75,
+        "y": 1669.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 2312,
+        "y": 1670.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 2311,
+        "y": 1671.55,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2314.5,
+        "y": 1672.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-W-6",
+        "x": 2318.5851711814657,
+        "y": 1673,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 2304.75,
+        "y": 1675.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2305,
+        "y": 1679,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-7",
+        "x": 2297,
+        "y": 1680.038143836785,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-6",
+        "x": 2296,
+        "y": 1680.511971178148,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "55-reedwater-west-landing.jpg",
+    "name": "Reedwater West Landing",
+    "x": 1540.5,
+    "y": 660.5,
+    "kind": "ferry landing",
+    "drawnObjects": 31,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1540.5,
+        "y": 660.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-2",
+        "x": 1538.75,
+        "y": 661.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-6",
+        "x": 1539.75,
+        "y": 661.3759471848015,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "56-reedwater-east-landing.jpg",
+    "name": "Reedwater East Landing",
+    "x": 1810.5,
+    "y": 660.5,
+    "kind": "ferry landing",
+    "drawnObjects": 24,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 1816,
+        "y": 659.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-7",
+        "x": 1815.75,
+        "y": 659.9243995224618,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1808.5,
+        "y": 660.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1810.5,
+        "y": 660.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "57-linden-west-landing.jpg",
+    "name": "Linden West Landing",
+    "x": 1222.5,
+    "y": 1660.5,
+    "kind": "ferry landing",
+    "drawnObjects": 50,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 1222.5,
+        "y": 1660.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 1217.25,
+        "y": 1661.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 1220,
+        "y": 1662.05,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "58-linden-east-landing.jpg",
+    "name": "Linden East Landing",
+    "x": 1404.5,
+    "y": 1660.5,
+    "kind": "ferry landing",
+    "drawnObjects": 50,
+    "characters": [
+      {
+        "key": "unarmed_walk-N-2",
+        "x": 1409.75,
+        "y": 1659.3246589790165,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1402.5,
+        "y": 1660.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1404.5,
+        "y": 1660.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-E-0",
+        "x": 1408.6378622417037,
+        "y": 1661,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 1403.25,
+        "y": 1661.3,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "59-lantern-isle.jpg",
+    "name": "Lantern Isle",
+    "x": 2645.5,
+    "y": 430.5,
+    "kind": "ferry landing",
+    "drawnObjects": 13,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2645.5,
+        "y": 430.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 2645.5,
+        "y": 431.5,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "60-north-needle.jpg",
+    "name": "North Needle",
+    "x": 2680.5,
+    "y": 390.5,
+    "kind": "ferry landing",
+    "drawnObjects": 12,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2680.5,
+        "y": 390.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 2680.5,
+        "y": 391.5,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "61-saltmarsh-cove.jpg",
+    "name": "Saltmarsh Cove",
+    "x": 2575.5,
+    "y": 352.5,
+    "kind": "ferry landing",
+    "drawnObjects": 22,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2575.5,
+        "y": 352.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-E-5",
+        "x": 2573.6272050348252,
+        "y": 353.5,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "62-the-slipways.jpg",
+    "name": "The Slipways",
+    "x": 2598.5,
+    "y": 441.5,
+    "kind": "working district",
+    "drawnObjects": 32,
+    "characters": [
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 2593.5,
+        "y": 441.5,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2598.5,
+        "y": 441.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "63-kittiwake-strand.jpg",
+    "name": "Kittiwake Strand",
+    "x": 2702.5,
+    "y": 451.5,
+    "kind": "working district",
+    "drawnObjects": 24,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2702.5,
+        "y": 451.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "64-march-deep.jpg",
+    "name": "March Deep",
+    "x": 566.5,
+    "y": 1876.5,
+    "kind": "working district",
+    "drawnObjects": 62,
+    "characters": [
+      {
+        "key": "unarmed_walk-W-3",
+        "x": 553.3852719758992,
+        "y": 1869.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-5",
+        "x": 566.05,
+        "y": 1870.2235484914404,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 583,
+        "y": 1873.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 555.325,
+        "y": 1873.925,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 580.25,
+        "y": 1874.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 556.45,
+        "y": 1875.35,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 566.5,
+        "y": 1876.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-S-0",
+        "x": 572,
+        "y": 1876.7658405070467,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 550.75,
+        "y": 1884.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-7",
+        "x": 549.25,
+        "y": 1886.351979071643,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-3",
+        "x": 577,
+        "y": 1889.7347524348156,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 580.75,
+        "y": 1890.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-1",
+        "x": 571,
+        "y": 1890.7644066920595,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-7",
+        "x": 570,
+        "y": 1891.07974859297,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "65-copper-adit.jpg",
+    "name": "Copper Adit",
+    "x": 387.5,
+    "y": 1710.5,
+    "kind": "working district",
+    "drawnObjects": 68,
+    "characters": [
+      {
+        "key": "unarmed_idle-N-0",
+        "x": 396,
+        "y": 1699,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 387.5,
+        "y": 1710.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-E-1",
+        "x": 384.575,
+        "y": 1710.9,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-2",
+        "x": 393,
+        "y": 1711.0094002272333,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-0",
+        "x": 374.175,
+        "y": 1712.2,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "66-redmoor-smelting-yard.jpg",
+    "name": "Redmoor Smelting Yard",
+    "x": 757.5,
+    "y": 1720.5,
+    "kind": "working district",
+    "drawnObjects": 45,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 757.5,
+        "y": 1720.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-W-1",
+        "x": 745.185,
+        "y": 1722.775,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-7",
+        "x": 762.5029050917386,
+        "y": 1723.6,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-0",
+        "x": 773,
+        "y": 1724.193964443119,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-3",
+        "x": 743.46,
+        "y": 1725.725,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 772,
+        "y": 1726.05,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "67-hammer-quarry.jpg",
+    "name": "Hammer Quarry",
+    "x": 747.5,
+    "y": 2040.5,
+    "kind": "working district",
+    "drawnObjects": 77,
+    "characters": [
+      {
+        "key": "unarmed_walk-N-3",
+        "x": 756,
+        "y": 2029.3397405859564,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 747.5,
+        "y": 2040.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-W-1",
+        "x": 736.7498245602033,
+        "y": 2040.575,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-N-5",
+        "x": 755,
+        "y": 2040.5904130520848,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-6",
+        "x": 742.7,
+        "y": 2041.5758979956925,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "68-march-deep---lower-gallery.jpg",
+    "name": "March Deep \u00b7 lower gallery",
+    "x": 312.5,
+    "y": 2109.5,
+    "kind": "underground",
+    "drawnObjects": 50,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 312.5,
+        "y": 2109.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "69-crossing-01-log-span.jpg",
+    "name": "Crossing 01 log-span",
+    "x": 319.5,
+    "y": 310.5,
+    "kind": "bridge",
+    "drawnObjects": 68,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 319.5,
+        "y": 310.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "70-crossing-02-timber-span.jpg",
+    "name": "Crossing 02 timber-span",
+    "x": 349.5,
+    "y": 550.5,
+    "kind": "bridge",
+    "drawnObjects": 51,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 349.5,
+        "y": 550.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "71-crossing-03-timber-span.jpg",
+    "name": "Crossing 03 timber-span",
+    "x": 380.5,
+    "y": 590.5,
+    "kind": "bridge",
+    "drawnObjects": 85,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 380.5,
+        "y": 590.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "72-crossing-04-mason-span.jpg",
+    "name": "Crossing 04 mason-span",
+    "x": 444.5,
+    "y": 870.5,
+    "kind": "bridge",
+    "drawnObjects": 83,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 444.5,
+        "y": 870.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "73-crossing-05-mason-span.jpg",
+    "name": "Crossing 05 mason-span",
+    "x": 552.5,
+    "y": 1010.5,
+    "kind": "bridge",
+    "drawnObjects": 55,
+    "characters": [
+      {
+        "key": "unarmed_walk-N-0",
+        "x": 568.46,
+        "y": 1005.1193557534654,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 552.5,
+        "y": 1010.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 561.75,
+        "y": 1016.75,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-2",
+        "x": 562,
+        "y": 1017,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "74-crossing-06-mason-span.jpg",
+    "name": "Crossing 06 mason-span",
+    "x": 647.5,
+    "y": 790.5,
+    "kind": "bridge",
+    "drawnObjects": 56,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 647.5,
+        "y": 790.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "75-crossing-07-mason-span.jpg",
+    "name": "Crossing 07 mason-span",
+    "x": 728.5,
+    "y": 690.5,
+    "kind": "bridge",
+    "drawnObjects": 20,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 728.5,
+        "y": 690.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "76-crossing-08-mason-span.jpg",
+    "name": "Crossing 08 mason-span",
+    "x": 863.5,
+    "y": 250.5,
+    "kind": "bridge",
+    "drawnObjects": 54,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 863.5,
+        "y": 250.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "77-crossing-09-garden-span.jpg",
+    "name": "Crossing 09 garden-span",
+    "x": 1178.5,
+    "y": 1770.5,
+    "kind": "bridge",
+    "drawnObjects": 71,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1199,
+        "y": 1766.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 1198,
+        "y": 1767.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1178.5,
+        "y": 1770.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "78-crossing-10-mason-span.jpg",
+    "name": "Crossing 10 mason-span",
+    "x": 1221.5,
+    "y": 210.5,
+    "kind": "bridge",
+    "drawnObjects": 30,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1221.5,
+        "y": 210.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "79-crossing-11-mason-span.jpg",
+    "name": "Crossing 11 mason-span",
+    "x": 1416.5,
+    "y": 490.5,
+    "kind": "bridge",
+    "drawnObjects": 88,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1416.5,
+        "y": 490.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "80-crossing-12-mason-span.jpg",
+    "name": "Crossing 12 mason-span",
+    "x": 1435.5,
+    "y": 530.5,
+    "kind": "bridge",
+    "drawnObjects": 65,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1435.5,
+        "y": 530.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "81-crossing-13-shield-span.jpg",
+    "name": "Crossing 13 shield-span",
+    "x": 1458.5,
+    "y": 570.5,
+    "kind": "bridge",
+    "drawnObjects": 41,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1458.5,
+        "y": 570.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "82-crossing-14-garden-span.jpg",
+    "name": "Crossing 14 garden-span",
+    "x": 1572.5,
+    "y": 1530.5,
+    "kind": "bridge",
+    "drawnObjects": 60,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 1572.5,
+        "y": 1530.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_walk-N-3",
+        "x": 1579.75,
+        "y": 1543.7880561849558,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 1580,
+        "y": 1545,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-0",
+        "x": 1573.75,
+        "y": 1545.320778449444,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1572.75,
+        "y": 1547.05,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-W-6",
+        "x": 1587.7170809489005,
+        "y": 1547.05,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "83-crossing-15-mason-span.jpg",
+    "name": "Crossing 15 mason-span",
+    "x": 2060.5,
+    "y": 250.5,
+    "kind": "bridge",
+    "drawnObjects": 110,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 2060.5,
+        "y": 250.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "84-crossing-16-mason-span.jpg",
+    "name": "Crossing 16 mason-span",
+    "x": 2198.5,
+    "y": 350.5,
+    "kind": "bridge",
+    "drawnObjects": 48,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2198.5,
+        "y": 350.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "85-crossing-17-mason-span.jpg",
+    "name": "Crossing 17 mason-span",
+    "x": 2471.5,
+    "y": 1350.5,
+    "kind": "bridge",
+    "drawnObjects": 47,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2471.5,
+        "y": 1350.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "86-crossing-18-mason-span.jpg",
+    "name": "Crossing 18 mason-span",
+    "x": 2479.5,
+    "y": 670.5,
+    "kind": "bridge",
+    "drawnObjects": 30,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2479.5,
+        "y": 670.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "87-crossing-19-mason-span.jpg",
+    "name": "Crossing 19 mason-span",
+    "x": 2496.5,
+    "y": 1670.5,
+    "kind": "bridge",
+    "drawnObjects": 44,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2496.5,
+        "y": 1670.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "88-crossing-20-mason-span.jpg",
+    "name": "Crossing 20 mason-span",
+    "x": 2508.5,
+    "y": 1530.5,
+    "kind": "bridge",
+    "drawnObjects": 60,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2508.5,
+        "y": 1530.5,
+        "local": true,
+        "human": false
+      },
+      {
+        "key": "unarmed_idle-N-3",
+        "x": 2498,
+        "y": 1537.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 2490.25,
+        "y": 1540.3,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-2",
+        "x": 2489.25,
+        "y": 1540.6052356382309,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-E-2",
+        "x": 2501.75,
+        "y": 1541,
+        "local": false,
+        "human": true
+      }
+    ]
+  },
+  {
+    "file": "89-crossing-21-timber-span.jpg",
+    "name": "Crossing 21 timber-span",
+    "x": 2592.5,
+    "y": 590.5,
+    "kind": "bridge",
+    "drawnObjects": 43,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2592.5,
+        "y": 590.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "90-whitehart-pines.jpg",
+    "name": "Whitehart pines",
+    "x": 2360.5,
+    "y": 400.5,
+    "kind": "landscape",
+    "drawnObjects": 175,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2360.5,
+        "y": 400.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "91-the-west-coppice.jpg",
+    "name": "The west coppice",
+    "x": 508.5,
+    "y": 1168.5,
+    "kind": "landscape",
+    "drawnObjects": 137,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 508.5,
+        "y": 1168.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "92-aster-floodplain.jpg",
+    "name": "Aster floodplain",
+    "x": 648.5,
+    "y": 773.5,
+    "kind": "landscape",
+    "drawnObjects": 91,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 648.5,
+        "y": 773.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "93-greyback-pass.jpg",
+    "name": "Greyback pass",
+    "x": 2244.5,
+    "y": 316.5,
+    "kind": "landscape",
+    "drawnObjects": 51,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2244.5,
+        "y": 316.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "94-heron-mere.jpg",
+    "name": "Heron Mere",
+    "x": 2600.5,
+    "y": 1800.5,
+    "kind": "landscape",
+    "drawnObjects": 16,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2600.5,
+        "y": 1800.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "95-chalk-valley.jpg",
+    "name": "Chalk valley",
+    "x": 2750.5,
+    "y": 1238.5,
+    "kind": "landscape",
+    "drawnObjects": 31,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2750.5,
+        "y": 1238.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "96-royal-road.jpg",
+    "name": "Royal road",
+    "x": 658.5,
+    "y": 788.5,
+    "kind": "landscape",
+    "drawnObjects": 67,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 658.5,
+        "y": 788.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "97-orchard-farmland.jpg",
+    "name": "Orchard farmland",
+    "x": 336.5,
+    "y": 282.5,
+    "kind": "landscape",
+    "drawnObjects": 41,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 336.5,
+        "y": 282.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "98-hearthwick-grain-yards.jpg",
+    "name": "Hearthwick grain yards",
+    "x": 1545.5,
+    "y": 1181.5,
+    "kind": "landscape",
+    "drawnObjects": 74,
+    "characters": [
+      {
+        "key": "unarmed_idle-W-3",
+        "x": 1527,
+        "y": 1169.25,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_walk-S-4",
+        "x": 1529,
+        "y": 1172.0230431084117,
+        "local": false,
+        "human": true
+      },
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 1545.5,
+        "y": 1181.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "99-westmere-shore.jpg",
+    "name": "Westmere shore",
+    "x": 706.5,
+    "y": 1444.5,
+    "kind": "landscape",
+    "drawnObjects": 21,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 706.5,
+        "y": 1444.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "100-rowan-fold.jpg",
+    "name": "Rowan Fold",
+    "x": 423.5,
+    "y": 1270.5,
+    "kind": "wilderness site",
+    "drawnObjects": 56,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-3",
+        "x": 423.5,
+        "y": 1270.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "101-whitehart-saddle.jpg",
+    "name": "Whitehart Saddle",
+    "x": 2509.5,
+    "y": 403.5,
+    "kind": "wilderness site",
+    "drawnObjects": 42,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-1",
+        "x": 2509.5,
+        "y": 403.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "102-the-shepherds--rest.jpg",
+    "name": "The Shepherds\u2019 Rest",
+    "x": 740.5,
+    "y": 1803.5,
+    "kind": "wilderness site",
+    "drawnObjects": 78,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 740.5,
+        "y": 1803.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "103-the-seven-lindens.jpg",
+    "name": "The Seven Lindens",
+    "x": 1550.5,
+    "y": 1828.5,
+    "kind": "wilderness site",
+    "drawnObjects": 33,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 1550.5,
+        "y": 1828.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "104-the-stonecutters--turn.jpg",
+    "name": "The Stonecutters\u2019 Turn",
+    "x": 2438.5,
+    "y": 1280.5,
+    "kind": "wilderness site",
+    "drawnObjects": 52,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-2",
+        "x": 2438.5,
+        "y": 1280.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  },
+  {
+    "file": "105-open-frontier.jpg",
+    "name": "Open frontier",
+    "x": 2475.5,
+    "y": 1175.5,
+    "kind": "reserve",
+    "drawnObjects": 107,
+    "characters": [
+      {
+        "key": "unarmed_idle-S-0",
+        "x": 2475.5,
+        "y": 1175.5,
+        "local": true,
+        "human": false
+      }
+    ]
+  }
+]

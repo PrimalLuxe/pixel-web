@@ -1,0 +1,68 @@
+[
+  {
+    "scene": "Alderreach",
+    "frames": 45,
+    "frameMedianMs": 16.666000000000167,
+    "frameP95Ms": 33.33199999999988,
+    "drawMedianMs": 16.129999999975553,
+    "drawP95Ms": 23.194999999986976,
+    "chunks": 18,
+    "patches": 40,
+    "objects": 67
+  },
+  {
+    "scene": "Hearthwick",
+    "frames": 45,
+    "frameMedianMs": 16.666000000001077,
+    "frameP95Ms": 33.332000000000335,
+    "drawMedianMs": 20.24000000005799,
+    "drawP95Ms": 26.8149999999423,
+    "chunks": 128,
+    "patches": 190,
+    "objects": 70
+  },
+  {
+    "scene": "Whitehart pines",
+    "frames": 45,
+    "frameMedianMs": 16.66599999999744,
+    "frameP95Ms": 16.666000000004715,
+    "drawMedianMs": 10.904999999867869,
+    "drawP95Ms": 13.134999999922002,
+    "chunks": 128,
+    "patches": 190,
+    "objects": 175
+  },
+  {
+    "scene": "Greyback pass",
+    "frames": 45,
+    "frameMedianMs": 16.66599999999744,
+    "frameP95Ms": 33.33199999999488,
+    "drawMedianMs": 3.4900000000561704,
+    "drawP95Ms": 7.669999999961874,
+    "chunks": 128,
+    "patches": 190,
+    "objects": 51
+  },
+  {
+    "scene": "Hearthwick grain yards",
+    "frames": 45,
+    "frameMedianMs": 16.66599999999744,
+    "frameP95Ms": 16.666000000004715,
+    "drawMedianMs": 5.989999999888823,
+    "drawP95Ms": 8.500000000138243,
+    "chunks": 128,
+    "patches": 190,
+    "objects": 74
+  },
+  {
+    "scene": "Open frontier",
+    "frames": 45,
+    "frameMedianMs": 16.66599999999744,
+    "frameP95Ms": 16.666000000004715,
+    "drawMedianMs": 7.8599999999350985,
+    "drawP95Ms": 16.42500000002474,
+    "chunks": 128,
+    "patches": 190,
+    "objects": 107
+  }
+]

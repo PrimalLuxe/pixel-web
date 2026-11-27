@@ -3,7 +3,7 @@
   "art_source": "asset_registry.json",
   "renderer": "tools/cartography.py",
   "inputs": {
-    "world.json": "7b301a0c4955ef6c5584c46827a217189b85d9f522fc3b20dd1c2e776d47948d",
+    "world.json": "93a950b667b993ad29e86b4a8c75bd73e99599f880e04df5ee32abff82baed7c",
     "terrain.bin": "1534e6c1c597fc87ffbdabc3e87adfa6a2e9e0c7f87134055b7d2c0e9fb60449",
     "provinces.bin": "8b80e1aaae8b02e74bc7b894a840cbfb2354debead99c675e410f2b550582d0c",
     "asset_registry.json": "5231b7f8b68724f557d109f7f985089b375d9e4f17bf082da9811e38be6308b3",

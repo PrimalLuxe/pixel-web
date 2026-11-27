@@ -1,12 +1,12 @@
-# Continental build status
+# World foundation status
 
-The scenic renderer runs throughout the continent. The atlas and minimap have separate map rendering paths. This is a playable local review release. The previous benchmark-only build is preserved in git.
+The playable local game spans 3,072 × 2,304 tiles in 1,728 streamed chunks, with 9 kingdoms, 36 provinces, 61 transport destinations and 66 scheduled links. All nine royal seats have physical buildings. 594 human patrols use validated full-body movement. The geography includes 1,052 reserved 50 × 50 parcels. Runtime, reproducibility and reviewed scene evidence are in TEST_LOG.md. Multiplayer verification covered two local accounts.
 
-| Role | Result |
+| Role | Finding |
 |---|---|
-| Manager | Recovered the canonical source, enumerated the requested archives and set the completion gates to playable coverage, asset provenance, continuity of saved accounts, geographical connectivity and actual visual evidence. |
-| Architect | Kept the original coordinate system, place identities and loopback server. A terrain-cost road graph owns its water crossings. Chunk-local objects supply the simulation, renderer and audit. |
-| UX/UI | Tested login, loading, ordinary and privileged atlas states, travel, error recovery and touch movement. Kept the ivory interface over the world. The location label now names the settlement at its stop. |
-| Engineer | Replaced the survey fallback, compiled twelve watercourses, furnished 58 stops and five wilderness sites, built two usable character outfits, and added durable shared timber clearance. |
-| QA | Scanned every chunk and checked every bridge. Captured the capitals, market towns, regional cities, villages, forts, landings, both avatars and the interactive atlas. Current logs are under evidence/runs. |
-| Reviewer | Corrected oversized grass detail, repetitive capital squares, visible mountain sheet joins, disconnected arrival paths and collision across the open Ironmarch arch. Visual authorship and concurrency limitations are in KNOWN_ISSUES.md. |
+| Project manager | Recovered the Continental Overhaul and preserved its stable stop identifiers. The first playable animation checkpoint preceded the coastal rebuild. |
+| Architect | A deterministic overlay extends the saved territory field. Boat-only islands, mine thresholds, collision and local walking routes use authoritative world positions. |
+| UX director | The loading illustration, actual completion meter, public waypoints and distinct inspection control were checked in the running client. |
+| Engineer | Fixed-outfit player and resident locomotion, bridge walking, shore facilities, royal seats, regional streets and subterranean travel are implemented. |
+| QA | Regressions cover two sessions, permissions, persistent changes, motion, six timed environments and the exact compiled rebuild. |
+| Reviewer | Landmark approaches, the mine, coastal staging and settlement composition were revised from live screenshots. Familiar regional silhouettes remain visible in several towns. |

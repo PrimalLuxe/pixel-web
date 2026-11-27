@@ -1,0 +1,4 @@
+PASS two real sessions, user-selected garment, genuine movement frames, persistence after reload
+PASS player draws on both sides of the inn and stops against its painted footprint
+PASS central opening in the Ironmarch barbican admits a walking character and rejects its stone pier
+PASS remote clearing rejected; local clearing removed the rendered object, synchronized both users, rejected repeat and survived reopening SQLite

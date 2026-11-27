@@ -1,4 +1,9 @@
 # Changes from recovered Atlas
+
+## Greyhaven standard
+
+Integrated four-direction full-body animation and resident patrols, local pathfinding with deck traversal, wading, public waypoints, the maritime kingdom, Ironmarch gallery and regional market streets. Added the complete offline reference, a real loading illustration and progress meter, source-linked evidence, and reproducible world statistics.
+
 - Replaced the live primitive artwork renderer with registered Vault crops, source texture overlap sampling, real inspected animation frames and geographic survey navigation.
 - Added the Alder Vale district with a market, inn, pasture, hearths, gardens, farm buildings, riverside trail, walkable bridge, inhabitants and animated livestock.
 - Extended the continent with district ecology, explicit impassable interior scarps, village watercourse, named landmarks, city and village designations, nine border forts, four ferry terminals and scheduled coach/ferry service.

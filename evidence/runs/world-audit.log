@@ -1,0 +1,59 @@
+{
+  "chunks": 1728,
+  "placedWorldObjects": 494239,
+  "solidFootprints": 291776,
+  "persistentWorldObjectIds": 371332,
+  "clear4x4Conservative": 210186,
+  "mostPopulatedChunk": {
+    "instances": 744,
+    "chunkX": 24,
+    "chunkY": 31
+  },
+  "settlements": {
+    "capital": 9,
+    "village": 18,
+    "city": 9,
+    "town": 9,
+    "border fort": 9,
+    "ferry landing": 7
+  },
+  "allMainlandStopsInSameRoadAndFootComponent": true,
+  "islandFerryStops": 2,
+  "humanPatrols": 594,
+  "royalSeats": 9,
+  "deepOceanTiles": 19066,
+  "shallowsTiles": 1738,
+  "connectedConservativeLandTiles": 5355815,
+  "traversableTerrain": 5606718,
+  "crossingsWithTwoDryBanksAndWalkableDeck": 22,
+  "reservePlots50x50": 1052,
+  "clear8x8Conservative": 35806,
+  "reservePlotsPerKingdom": {
+    "1": 98,
+    "0": 138,
+    "2": 113,
+    "4": 162,
+    "3": 93,
+    "5": 99,
+    "7": 132,
+    "6": 109,
+    "8": 108
+  },
+  "walkableAmbientRoutesOrRestPositions": 863,
+  "serviceLinks": 66,
+  "roadRoutes": 57,
+  "accessTieIns": [
+    {
+      "stop": 0,
+      "tiles": 2
+    },
+    {
+      "stop": 1,
+      "tiles": 40
+    },
+    {
+      "stop": 40,
+      "tiles": 2
+    }
+  ]
+}

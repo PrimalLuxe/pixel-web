@@ -1,0 +1,32 @@
+ENGINE Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) QtWebEngine/5.15.2 Chrome/83.0.4103.122 Safari/537.36
+PASS ordinary account registers from the actual start screen and arrives without inspector controls
+PASS keyboard movement changes the authoritative server coordinate
+PASS camera zoom changes the active game viewport
+PASS atlas zoom changes live map scale
+PASS physical atlas view hides political borders
+PASS keyboard-accessible place selector resolves map coordinates and kingdom context
+PASS atlas rejects the mountain perimeter before dispatch
+PASS real player on bridge renders against the source-pixel foreground rail
+PASS all eight real rain frames draw during an explicit wet-weather clock sample
+PASS renderer rejects an unknown sprite key
+PASS renderer rejects reference-only art with baked control text
+PLAYBACK walker ['walker0', 'walker1', 'walker2', 'walker3', 'walker4']
+PASS walker advances through multiple actual atlas frames while displayed
+PLAYBACK peck ['peck0', 'peck1', 'peck2', 'peck3']
+PASS peck advances through multiple actual atlas frames while displayed
+PLAYBACK sheep ['sheep0', 'sheep1', 'sheep2', 'sheep3']
+PASS sheep advances through multiple actual atlas frames while displayed
+PLAYBACK dog ['dog0', 'dog1', 'dog2', 'dog3']
+PASS dog advances through multiple actual atlas frames while displayed
+PLAYBACK ripple ['ripple0', 'ripple1', 'ripple2', 'ripple3', 'ripple4', 'ripple5', 'ripple6']
+PASS ripple advances through multiple actual atlas frames while displayed
+PLAYBACK leafdrift ['leafdrift0', 'leafdrift1', 'leafdrift2', 'leafdrift3', 'leafdrift4', 'leafdrift5']
+FRAME SAMPLE {"count": 90, "p50": 33.331999999998516, "p95": 33.332000000002154, "max": 49.99800000000323, "terrainPatches": 28, "streamedChunks": 10}
+PASS 390 × 844 village viewport has no horizontal overflow
+PASS emulated touch presses the right control and moves the server-side character
+PASS mobile atlas map and close control are reachable
+PASS live passage control completes a timed coach journey to Alderreach
+PASS session cookie and saved position restore after a true page reload
+PASS failed sign-in leaves a usable form with a visible error
+PASS a deliberately damaged artwork response blocks rendering and Retry restores a valid load
+PASS browser reports no uncaught runtime errors: []

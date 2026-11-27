@@ -1,16 +1,15 @@
 # Development checkpoint
 
-| Task | State | Evidence |
+The owner-approved playground, the tagged source archives and the existing continental codebase were recovered. The first downloadable checkpoint added the full-body framework to the running game. Later revisions added the regional street designs, royal seats, charter ferries and islands, industrial mountain districts, and usable mine gallery. The standing art policy and original source sheets are preserved.
+
+| Work | Status | Record |
 |---|---|---|
-| Recover canonical project and validate supplied artwork | Complete | records/intake.csv and assets/supplemental/selected.json |
-| Benchmark and expand scenic rendering through all kingdoms | Complete | evidence/runs/benchmark-gate.log and evidence/continent |
-| Correct viewport culling and perform visual regression pass | Complete | render.js, performance.json in evidence/continent, interface-browser.log |
-| Check world connectivity, persistence, local multiplayer and art integration | Complete | evidence/world-audit.json and evidence/runs |
-| Reproduce compiled data from scratch in an isolated check | Complete | evidence/runs/rebuild.log |
-| Package playable source, history, manifest and screenshots | Distribution | The ZIP contains RELEASE.txt with the exact commit and source-history.bundle |
+| Source identity, approved crops and frame matching | Passed | records/approved_archives.json, both inventory files, assets/proving/registry.json |
+| Geography, shipping and settlement streets | Implemented and audited | world.json, terrain.bin, records/world_statistics.json |
+| Movement, collision, atmosphere, NPCs, atlas and persistence | Runtime checks passed | evidence/runs and evidence/proving |
+| Visual review at gameplay scale | Captured and reviewed | evidence/continent/captures.json and REVIEW.md |
+| Compiled world reproduction | Passed | evidence/runs/rebuild.log |
 
 ## Resume
 
-Extract the distribution, run the launcher documented in README.md and use the supplied compiled files. For a mutable checkout, clone the included bundle with the branch phase-1/continental-overhaul. Keep the locked sheets, current saved data and place IDs. Read KNOWN_ISSUES.md and the test logs before choosing further work. Rebuild the continent only when changing a generation input or diagnosing a reproducibility issue.
-
-The remaining decisions are visual review of secondary districts and acquisition of approved front and rear walk cycles for the two outfits. Hardware, multiplayer load and hosting tests require a target environment.
+Start from the release ZIP or branch world/greyhaven-playground-standard. Run python3 launch.py and choose Greyhaven or Ironmarch. Check TEST_LOG.md and KNOWN_ISSUES.md before changing a subsystem. Rebuild with python3 generate_world.py only after a geographical source edit. Run tools/verify_proving.py for frame or scenery changes. For the next visual pass, compare the actual gameplay against playground/index.html and the corresponding release captures. Native mobile, hardware GPU and population testing remain open.
