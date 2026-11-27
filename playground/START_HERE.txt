@@ -1,0 +1,1 @@
+Extract the entire ZIP using Extract All. Open index.html in Chrome or Edge. Keep frames, scenery and JS files beside index.html. Do not open index.html from inside the ZIP. This is the same fixed-outfit playground, without original sheets and QA files.
