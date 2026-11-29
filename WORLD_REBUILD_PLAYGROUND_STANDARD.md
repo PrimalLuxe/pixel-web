@@ -1,3 +1,5 @@
+> Historical directive. The independent quality audit supersedes all statements approving character motion below.
+
 # Nine Realms — owner-approved playground world rebuild
 
 Continue the existing Continental Overhaul game. The owner has personally approved the Greyhaven Proving Ground in Nine_Realms_Playground_Offline.zip. Its actual gameplay artwork, scale, movement, and animation are the visual benchmark. Run that playground first. Preserve it unchanged as a reference. Do not substitute a mockup or the rejected cropped-arm rig.

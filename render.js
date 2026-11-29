@@ -57,7 +57,17 @@ const Scene = (() => {
     const slate=seamless('pg-slate'),gallery=seamless('gravel'),wall=seamless('loam');
     for(let i=0;i<gallery.pixels.length;i+=4)for(let c=0;c<3;c++)
       gallery.pixels[i+c]=gallery.pixels[i+c]*.82+slate.pixels[i+c]*.18;
-    materials.push(tile('pg-deep'),tile('pg-shallows',5),tile('pg-sand',2),gallery,tile('pg-shallows',5),wall);
+    const tidalWater=seamless('pg-deep'),tidalShelf=seamless('stream');
+    // The swatch contains strong crossing highlights. Filter most of their contrast
+    // across neighboring source pixels so a wide channel does not read as a grid.
+    const original=tidalWater.pixels.slice();
+    for(let y=0;y<256;y++)for(let x=0;x<256;x++)for(let c=0;c<3;c++){
+      const at=(y*256+x)*4+c;
+      let sum=0;
+      for(const [dx,dy] of [[-6,-4],[4,-6],[6,4],[-4,6]])sum+=original[(((y+dy)&255)*256+((x+dx)&255))*4+c];
+      tidalWater.pixels[at]=original[at]*.32+sum*.17;
+    }
+    materials.push(tidalWater,tidalShelf,seamless('pg-sand'),gallery,tidalShelf,wall);
 
   }
   function patch(bx,by) {
@@ -101,8 +111,22 @@ const Scene = (() => {
     if(groundCache.size>190)groundCache.delete(groundCache.keys().next().value);
     return canvas;
   }
+  const actorClocks=new Map();
+  function poseTime(o,motion,now){
+    const id=o.human?o.patrol:o.label;
+    let clock=actorClocks.get(id);
+    if(!clock||now-clock.last>500||clock.motion!==motion){
+      clock={phase:0,last:now,x:o.x,y:o.y,motion};
+      actorClocks.set(id,clock);
+    }
+    const distance=Math.hypot(o.x-clock.x,o.y-clock.y);
+    if(motion==='idle')clock.phase+=Math.max(0,Math.min(100,now-clock.last))/1000;
+    else if(distance<3)clock.phase+=distance/(motion==='run'?4.875:3.25);
+    clock.x=o.x;clock.y=o.y;clock.last=now;
+    return clock.phase;
+  }
   function drawObj(o, left, top, now) {
-    let key=o.asset,x=o.x,y=o.y,flip=false,phase=((now+clockOffset)/1000)+num(Math.floor(x*10),Math.floor(y*10))*15;
+    let key=o.asset,x=o.x,y=o.y,flip=!!o.mirror,phase=((now+clockOffset)/1000)+num(Math.floor(x*10),Math.floor(y*10))*15;
     if(o.action==='walk'&&!o.human){
       const t=phase%(o.travel*2+2),span=o.travel;
       const moving=t<span||(t>=span+1&&t<2*span+1);
@@ -115,11 +139,11 @@ const Scene = (() => {
     if(key==='player'||o.human){
       const kit=o.appearance==='cloak'?'shield':'unarmed';
       const motion=!o.moving?'idle':o.running&&kit==='unarmed'?'run':'walk';
-      key=Vault.pose(kit+'_'+motion,o.dir,o.human?(now+clockOffset)/1000+o.phase:now/1000);flip=false;
+      key=Vault.pose(kit+'_'+motion,o.dir,poseTime(o,motion,now));flip=false;
     }
     const [, ,w,h]=Vault.record(key);
     let height,width;
-    if(o.height){height=TILE*(o.human||o.asset==='player'?4.65:o.height);width=height*w/h;
+    if(o.height){height=TILE*(o.human||o.asset==='player'?2.75:o.height);width=height*w/h;
       if(o.asset==='peck'||o.asset==='sheep'||o.asset==='dog'){
         const [, ,rw,rh]=Vault.record(o.asset+'0');width=o.height*TILE*rw/rh;height=width*h/w;
       }
@@ -195,6 +219,24 @@ const Scene = (() => {
   function interior(x,y){
     return (world.galleries||[]).find(q=>x>q.bounds[0]&&x<q.bounds[2]&&y>q.bounds[1]&&y<q.bounds[3]);
   }
+  const shade=document.createElement('canvas');
+  function lightGallery(room,objects,left,top){
+    if(shade.width!==cv.width||shade.height!==cv.height){shade.width=cv.width;shade.height=cv.height}
+    const c=shade.getContext('2d');
+    c.clearRect(0,0,shade.width,shade.height);
+    c.fillStyle='rgba(14,18,25,.78)';c.fillRect(0,0,shade.width,shade.height);
+    c.globalCompositeOperation='destination-out';
+    function pool(x,y,r,strength){
+      const px=x*TILE-left,py=y*TILE-top,rad=r*TILE;
+      const light=c.createRadialGradient(px,py,0,px,py,rad);
+      light.addColorStop(0,'rgba(0,0,0,'+strength+')');light.addColorStop(1,'transparent');
+      c.fillStyle=light;c.fillRect(px-rad,py-rad,2*rad,2*rad);
+    }
+    pool(room.exit[0],room.exit[1],7,.87);
+    for(const obj of objects)if(['pg-lamp','pg-torch'].includes(obj.asset))pool(obj.x,obj.y-1,5,.94);
+    c.globalCompositeOperation='source-over';
+    g.drawImage(shade,0,0);
+  }
   let lastLoad='', lastRetry=0;
   function render(now) {
     const began=performance.now();metrics={objects:0,characters:[]};
@@ -233,9 +275,15 @@ const Scene = (() => {
       }
     }
     if(joined&&state&&visual){
-      for(const p of [...state.players,{...state.me,...visual}])objects.push({asset:'player',x:p.x,y:p.y,height:1.28,dir:p.dir,appearance:p.appearance,moving:p.moving,running:p.running,label:p.name,local:p.name===state.me.name});
+      for(const p of [...state.players.map(p=>displayedPeer(p,now)),{...state.me,...visual}]){
+        if(p.aboard){
+          objects.push({asset:'pg-skiff',x:p.x,y:p.y+.9,width:3.8,vessel:true,mirror:p.heading<0});
+        }
+        objects.push({asset:'player',x:p.x,y:p.y-(p.aboard ? .46 : 0),height:1.28,dir:p.dir,appearance:p.appearance,moving:p.moving,running:p.running,label:p.name,local:p.name===state.me.name});
+      }
     }
-    objects.sort((a,b)=>((a.asset==='footbridge'||a.deck)?-1e5:a.y)-((b.asset==='footbridge'||b.deck)?-1e5:b.y));
+    for(const [id,clock] of actorClocks)if(now-clock.last>2000)actorClocks.delete(id);
+    objects.sort((a,b)=>((a.asset==='footbridge'||a.deck||a.vessel)?-1e5:a.y)-((b.asset==='footbridge'||b.deck||b.vessel)?-1e5:b.y));
     metrics.objects=objects.length;
     for(const obj of objects){
       const canopy=['oak','linden','birch','pine','fir','willow','blossom','orchard','maple','copper','copse'].includes(obj.asset);
@@ -261,6 +309,7 @@ const Scene = (() => {
         Vault.draw(g,frame,(x+num(y,x)-phase*.24)*TILE-left,(y+phase)*TILE-top,w*.65,h*.65);
       }
     }
+    if(room)lightGallery(room,objects,left,top);
     metrics.drawMs=performance.now()-began;
   }
   return {prepare,render,interior,stats:()=>metrics,cacheSize:()=>groundCache.size};

@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 186, in <module>
+    if __name__=='__main__':asyncio.run(main())
+                            ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 182, in main
+    await run(target,base)
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 59, in run
+    await b.until("document.getElementById('login')&&!document.getElementById('login').hidden")
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 33, in until
+    raise AssertionError(expression+' | '+str(await self.js('document.body.innerText')))
+AssertionError: document.getElementById('login')&&!document.getElementById('login').hidden | Nine Realms
+
+Unable to load the world: select.replaceChildren is not a function
+
+Retry

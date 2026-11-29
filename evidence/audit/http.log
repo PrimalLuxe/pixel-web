@@ -1,0 +1,1 @@
+PASS HTTP: registration, minimum password, case-insensitive uniqueness, wrong password, two players visible, session replacement, all nine capital teleports, all place centers, border and bounds, chunks, movement, logout, saved position

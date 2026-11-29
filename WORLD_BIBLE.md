@@ -22,6 +22,6 @@ Long roads follow terrain costs and use designated river portals. A bridge spans
 
 ## Settlement and frontier
 
-There are nine capitals, nine cities, nine market towns, eighteen villages, nine border forts and four ferry landings. The compiled data stores each structure's position and footprint. Local actors, cultivated parcels and hedges are authored beside the corresponding working yards. Each capital has a unique central precinct and six outlying district centers.
+There are nine capitals, nine cities, nine market towns, eighteen villages, nine border forts and seven ferry landings. The compiled data stores each structure's position and footprint. Local actors, cultivated parcels and hedges are authored beside the corresponding working yards. Each capital has a unique central precinct and six outlying district centers.
 
-Five smaller destinations have dedicated dry approach trails, including Rowan Fold, Whitehart Saddle, The Shepherds’ Rest, The Seven Lindens and The Stonecutters’ Turn. The reservePlots array identifies 1,061 nonoverlapping 50 × 50 plots wholly inside one kingdom. These avoid existing roads, water, settlement extents, planted fields and hard terrain. Trees and stones can remain. This records geographical room for later player construction.
+Five smaller destinations have dedicated dry approach trails, including Rowan Fold, Whitehart Saddle, The Shepherds’ Rest, The Seven Lindens and The Stonecutters’ Turn. The reservePlots array identifies 1,052 nonoverlapping 50 × 50 plots wholly inside one kingdom. These avoid existing roads, water, settlement extents, planted fields and hard terrain. Trees and stones can remain. This records geographical room for later player construction.

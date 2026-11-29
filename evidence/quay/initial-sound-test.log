@@ -1,0 +1,16 @@
+test_legacy_save (__main__.Coast.test_legacy_save) ... ok
+test_pier_stop (__main__.Coast.test_pier_stop) ... ok
+test_sound (__main__.Coast.test_sound) ... FAIL
+
+======================================================================
+FAIL: test_sound (__main__.Coast.test_sound)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/test_quay.py", line 12, in test_sound
+    self.assertEqual(basin[483,2580],basin[420,2803])
+AssertionError: np.int32(1) != np.int32(0)
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.164s
+
+FAILED (failures=1)

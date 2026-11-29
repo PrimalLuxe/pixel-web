@@ -1,0 +1,10 @@
+test_charted_trips (__main__.Coast.test_charted_trips) ... ok
+test_dock_services (__main__.Coast.test_dock_services) ... ok
+test_legacy_save (__main__.Coast.test_legacy_save) ... ok
+test_pier_stop (__main__.Coast.test_pier_stop) ... ok
+test_sound (__main__.Coast.test_sound) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.159s
+
+OK

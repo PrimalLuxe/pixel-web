@@ -62,5 +62,5 @@ const Vault = (() => {
     return textures.get(key);
   }
   function frame(name,index){const seq=sequences[name];if(!seq)throw Error('Unknown animation '+name);const length=seq.frames.length;return seq.frames[((index%length)+length)%length];}
-  return {load,record,draw,texture,frame,anchor,pose};
+  return {reviewClips:()=>Object.fromEntries(Object.entries(proving.actions).filter(([id])=>pages.has(id))),load,record,draw,texture,frame,anchor,pose};
 })();

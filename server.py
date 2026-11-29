@@ -57,7 +57,12 @@ def player(token):
  if not row:raise APIError('Session expired or replaced by another login.',401)
  uid,name,realm,x,y=row;p=ACTIVE.get(uid)
  if p is None:
-  x,y=landing(x,y)
+  try:x,y=landing(x,y)
+  except APIError:
+   # A previous save can be in the new sound, beyond the ordinary landing search.
+   if not (2702<=x<2850 and 365<=y<547 and T[int(y)*W+int(x)]==22):raise
+   quay=WORLD['places'][10];x,y=landing(quay['x']+.5,quay['y']+.5)
+   with DB:DB.execute('UPDATE accounts SET x=?,y=? WHERE id=?',(x,y,uid))
   p=dict(id=uid,name=name,realm=realm,x=x,y=y,appearance=landscape_state.appearance(DB,uid),dir='down',moving=False,running=False,last=time.monotonic(),saved=0);ACTIVE[uid]=p
  return p
 def walkable(x,y):
@@ -99,7 +104,7 @@ def move(p,dx,dy,run=False,paused=False):
  if not all(type(v) in (int,float) and math.isfinite(v) for v in (dx,dy)):raise APIError('Invalid movement.')
  now=time.monotonic();dt=min(.25,max(0,now-p['last']));p['last']=now
  if dx or dy or paused:p.pop('path',None)
- old=p['x'],p['y'];manual=math.hypot(dx,dy);p['running']=run is True
+ old=p['x'],p['y'];manual=math.hypot(dx,dy);p['running']=run is True and p.get('appearance')!='cloak'
  speed=navigation.RUN_SPEED if p['running'] else navigation.WALK_SPEED
  while dt>1e-6:
   path=p.get('path');step=min(dt,.035)
@@ -134,7 +139,15 @@ def gallery(p):
  return None
 def snapshot(p):
  trip=transit.arrive(DB,p,WORLD,landing);transit.visit(DB,p,WORLD)
- now=time.monotonic();pub=lambda q:{k:q[k] for k in ('name','realm','x','y','dir','moving','running','appearance')};i=int(p['y'])*W+int(p['x']); peers=[pub(q) for q in ACTIVE.values() if q is not p and now-q['last']<15 and abs(q['x']-p['x'])<85 and abs(q['y']-p['y'])<85];portal=gallery(p);return dict(gallery=portal[1] if portal else None,revision=len(CATALOG.removed),timber=landscape_state.nearby(CATALOG,p) if not trip else None,serverTime=time.time(),inspector=p['name'].casefold() in INSPECTORS,stop=p.get('at_stop'),routes=transit.choices(DB,p,WORLD),journey=trip,me=pub(p),players=peers,online=sum(now-q['last']<15 for q in ACTIVE.values()),province=P[i],terrain=T[i])
+ now=time.monotonic();wall=time.time()
+ p['sailing']=transit.sailing(trip,WORLD,wall)
+ def public(q):
+  body={k:q[k] for k in ('name','realm','x','y','dir','moving','running','appearance')}
+  if q.get('sailing'):body.update(**q['sailing'],aboard=True,moving=False,running=False)
+  return body
+ me=public(p);i=int(me['y'])*W+int(me['x'])
+ peers=[public(q) for q in ACTIVE.values() if q is not p and now-q['last']<15]
+ peers=[q for q in peers if abs(q['x']-me['x'])<85 and abs(q['y']-me['y'])<85];portal=gallery(p);return dict(gallery=portal[1] if portal else None,revision=len(CATALOG.removed),timber=landscape_state.nearby(CATALOG,p) if not trip else None,serverTime=time.time(),inspector=p['name'].casefold() in INSPECTORS,stop=None if trip else p.get('at_stop'),routes=[] if trip else transit.choices(DB,p,WORLD),journey=trip,me=me,players=peers,online=sum(now-q['last']<15 for q in ACTIVE.values()),province=P[i],terrain=T[i])
 @lru_cache(maxsize=128)
 def chunk(cx,cy):
  if not (0<=cx<W//CH and 0<=cy<H//CH):raise APIError('Chunk outside world.',404)
@@ -144,7 +157,7 @@ STATIC={'/':'index.html','/index.html':'index.html','/style.css':'style.css','/g
 STATIC.update({'/asset_registry.json':'asset_registry.json','/assets/vault.png':'assets/vault.png','/borders.png':'borders.png','/render.js':'render.js','/interface.css':'interface.css'})
 STATIC.update({'/assets/sprites/'+k+'.png':'assets/sprites/'+k+'.png' for k,e in REG['assets'].items() if e['renderer_use']!='review only'})
 PROVING=json.loads((ROOT/'assets/proving/registry.json').read_text())
-for resource in ['assets/proving/registry.json',*(p['path'] for p in PROVING['pages'].values())]:STATIC['/'+resource]=resource
+for resource in ['assets/arrival/admiralty.png','assets/proving/registry.json',*(p['path'] for p in PROVING['pages'].values())]:STATIC['/'+resource]=resource
 class Handler(BaseHTTPRequestHandler):
  def log_message(self,*args):pass
  def reply(self,data,status=200,cookie=None):
@@ -188,7 +201,8 @@ class Handler(BaseHTTPRequestHandler):
     p=player(self.session())
     if self.path=='/api/logout':save(p);DB.execute('UPDATE accounts SET session_hash=NULL,expires=0 WHERE id=?',(p['id'],));DB.commit();ACTIVE.pop(p['id'],None);return self.reply({'ok':True},cookie='')
     if self.path=='/api/tick':
-     if not transit.arrive(DB,p,WORLD,landing):move(p,d.get('dx',0),d.get('dy',0),d.get('run',False),d.get('paused',False))
+     if transit.arrive(DB,p,WORLD,landing):p['last']=time.monotonic()
+     else:move(p,d.get('dx',0),d.get('dy',0),d.get('run',False),d.get('paused',False))
     elif self.path=='/api/gallery':
      portal=gallery(p)
      if not portal or transit.journey(DB,p):raise APIError('Stand at the mine threshold.',403)

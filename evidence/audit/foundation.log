@@ -1,0 +1,38 @@
+PASS 171 immutable-source crops match their packed RGBA bytes
+PASS seven ambient, actor and water sequences contain distinct actual frames
+PASS all mainland terminals share a foot component and island terminals have traversable land
+PASS all nine territories are contiguous and contain their canonical capitals
+PASS all perimeter tiles are impassable mountains
+PASS 85,016 eight-tile squares pass the historical static-plus-benchmark footprint check; full continental result is in world-audit.json
+PASS 9 capitals, 9 regional cities, 9 towns, 18 villages, 9 border forts, 7 ferry landings
+PASS every border fort has at least one structure
+PASS all service stops connected, including two lake and three maritime ferries
+PASS the village bridge spans a simulated river crossing
+PASS both banks and the full bridge deck can be crossed on foot
+PASS interior cliff faces have server collision
+PASS four landing access roads meet their ferry terminals
+PASS bridge deck accepts its center and rejects departure through either rail
+PASS foreground rail retains exact painted RGBA pixels and shares its underlay anchor
+PASS inn footprint blocks movement and the open channel allows wading
+PASS an original-schema account signs in and resolves a newly obstructed saved location
+PASS migration retains the original account ID and password hash
+PASS ordinary registration arrives at the village without inspection permission
+PASS client-supplied privilege field cannot grant inspection
+PASS signed-out boarding rejected
+PASS unlisted distant route rejected
+PASS invalid destination type rejected
+PASS real timed HTTP movement crosses the entire footbridge eastbound and westbound
+PASS repeat boarding leaves a single pending journey
+PASS inspection cannot interrupt a pending passage
+PASS a pending coach ticket and session survive database reopening
+PASS the coach arrives at the correct capital on its actual deadline
+PASS actual timed ferry arrives at the opposite lake shore
+PASS a visited village unlocks return passage from another terminal
+PASS unvisited stops remain unavailable for return passage
+PASS boarding outside a station catchment is rejected
+PASS nonnumeric movement rejected
+PASS negative chunk request rejected
+PASS streamed benchmark chunk includes two 4096-byte layers and a spatial object list
+PASS 12 requested chunk reads return identical terrain bytes
+PASS terrain reply cache stays bounded after 155 distinct chunk reads
+METRICS {"geographicTiles": 7077888, "traversableTerrain": 5606718, "connectedAfterStaticAndBenchmarkFootprints": 5595712, "legacyPartialEightByEightPlots": 85016, "bridgeTiles": 483, "transportLinks": 66}

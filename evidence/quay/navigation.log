@@ -1,0 +1,11 @@
+test_crossings (__main__.Proving.test_crossings) ... ok
+test_gallery (__main__.Proving.test_gallery) ... ok
+test_piers (__main__.Proving.test_piers) ... ok
+test_royal_seats (__main__.Proving.test_royal_seats) ... ok
+test_speed (__main__.Proving.test_speed) ... ok
+test_wayfinding (__main__.Proving.test_wayfinding) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.491s
+
+OK

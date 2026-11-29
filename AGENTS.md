@@ -6,4 +6,4 @@ Read PROJECT_STATE.md, WORLD_BIBLE.md, DESIGN_DECISIONS.md and KNOWN_ISSUES.md b
 
 Validate changed crops before integration. Inspect real game captures at normal zoom before extending new composition rules. Use integrity.py, the HTTP and geography checks, isolated rebuild and real-browser suites for releases. Maintain records/intake.csv, records/asset_usage.json, asset_registry.json and evidence. Never infer concurrent capacity from geographic area.
 
-Use the approved offline playground for movement and scale. Follow the seven-source authorization in WORLD_REBUILD_PLAYGROUND_STANDARD.md and VISUAL_POLICY.md. The proving registry supplements the original Vault registry. Check TEST_LOG.md and DEVELOPMENT_LOG.md for the latest runtime evidence before editing.
+Use the offline playground only as a scenery reference. Character motion was rejected. Follow the seven-source authorization in WORLD_REBUILD_PLAYGROUND_STANDARD.md and VISUAL_POLICY.md. The proving registry supplements the original Vault registry. Check TEST_LOG.md and DEVELOPMENT_LOG.md for the latest runtime evidence before editing.

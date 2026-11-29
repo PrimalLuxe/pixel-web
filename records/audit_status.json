@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "NR-001",
+    "priority": "P0/C",
+    "requirement": "Retire the claim that the old proving ground is owner-approved for character motion. Preserve it as a scenery reference only; owner subsequently rejected its character animations.",
+    "status": "verified",
+    "evidence": "AGENTS.md, VISUAL_POLICY.md and supersession notice in WORLD_REBUILD_PLAYGROUND_STANDARD.md"
+  },
+  {
+    "id": "NR-002",
+    "priority": "P0/C",
+    "requirement": "Remove the rejected 512-frame library from production approval. Hash preservation is not artistic approval; mark individual clips rejected or unreviewed until playback passes.",
+    "status": "verified",
+    "evidence": "records/animation_disposition.json lists disposition and exact frames for every clip and facing"
+  },
+  {
+    "id": "NR-003",
+    "priority": "P0/C",
+    "requirement": "Keep a clean source checkout and immutable backup of the uploaded world before editing. Do not overwrite accounts or the original art archives.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-004",
+    "priority": "P0/G",
+    "requirement": "Make a small representative playable district the quality gate before replicating improvements continent-wide. Require actual gameplay and motion review, not a new concept image.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-005",
+    "priority": "P0/C",
+    "requirement": "Reconcile release revision 52cb08962df043304a66e4c6d2dc275bcc94f1a2 with the tested revision 476fe4f8f999a55423da6eed48f1936526f0f7e9. The two are different; prove the exact release revision passes, even if intervening changes are documentation-only.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-006",
+    "priority": "P1/C",
+    "requirement": "Correct stale WORLD_BIBLE.md counts: it says four ferry landings and 1,061 reserved plots; current audit reports seven landings and 1,052 plots.",
+    "status": "verified",
+    "evidence": "WORLD_BIBLE.md and records/world_statistics.json"
+  },
+  {
+    "id": "NR-007",
+    "priority": "P1/G",
+    "requirement": "Keep only the actual playable entry point prominent. Distinguish historical prototypes, QA evidence and the current game in README and menu.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-008",
+    "priority": "P1/G",
+    "requirement": "Keep all seven original source archives, provenance and rejection records recoverable. Never label an entire archive visually approved just because its SHA matches.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-009",
+    "priority": "P1/G",
+    "requirement": "Use free tools only. Preserve the original artistic identity; external models, textures and artwork need specific approval. Free motion or rig technology is not authorization to replace our hero.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-010",
+    "priority": "P1/G",
+    "requirement": "Make small, tested Git commits on a development branch; record commit IDs, exact test commands and reproducible checkpoints. Do not claim remote synchronization without verifying it.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-011",
+    "priority": "P1/G",
+    "requirement": "Stop counting new ZIPs or image files as progress. Each completed task must have a tangible user-visible improvement or measured engineering result.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-012",
+    "priority": "P1/G",
+    "requirement": "Separate current world-foundation work from full economy, warfare and politics. Do not inflate scope to avoid fixing movement and world design.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-013",
+    "priority": "P0/C",
+    "requirement": "Replace the inherited fixed full-body art with a genuinely coherent reusable character pipeline. Current world calls Vault.pose on the rejected library; no new rig is integrated.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-014",
+    "priority": "P0/G",
+    "requirement": "Preserve the established brown-haired hero's face, haircut, armor silhouette, scarf, complexion and style; no unrelated stock hero or low-poly replacement.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-015",
+    "priority": "P0/G",
+    "requirement": "Establish a canonical anatomical model with consistent head, torso, arms, legs and boots. Verify measurements between idle, walk, run and directional poses.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-016",
+    "priority": "P0/G",
+    "requirement": "Fix the head-width and face changes between animation states; use a single underlying model or consistently authored construction, not independently normalized images.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-017",
+    "priority": "P0/G",
+    "requirement": "Lock a world-scale character height and ground root. Weapons, cape, hair and extended limbs must never determine body scaling or shift the feet.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-018",
+    "priority": "P0/G",
+    "requirement": "Match the original environment's viewing angle and pixel density in all eight directions. Reject doubled faces, distorted front/back projections and inconsistent side silhouettes.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-019",
+    "priority": "P0/G",
+    "requirement": "Use stable hair geometry, texture, color and eye placement; do not redraw identity independently every frame.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-020",
+    "priority": "P1/V",
+    "requirement": "Reduce visually dominant oversized chibi NPC heads relative to nearby doors, towers and buildings; choose a consistent player-to-architecture scale from the approved art and prove it in screenshots.",
+    "status": "partial",
+    "evidence": "Scale reduced to 2.75 from 4.65. See after.jpg. Character anatomy remains under review."
+  },
+  {
+    "id": "NR-021",
+    "priority": "P1/G",
+    "requirement": "Ensure ground-contact shadows and occlusion follow the actual feet without baked rectangular backgrounds, halos or changing shadow size.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-022",
+    "priority": "P1/G",
+    "requirement": "Define consistent outline weight, palette, shading and silhouette quality at actual gameplay resolution and supported zooms.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-023",
+    "priority": "P1/G",
+    "requirement": "Support compatible body variants and male/female appearances without independently recreating every equipment combination; prove with at least two appearances before claiming scalability.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-024",
+    "priority": "P1/G",
+    "requirement": "Do not approve diagonal views based on direction names alone; inspect face visibility, shoulder order, silhouette, cape depth and foot contact.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-025",
+    "priority": "P0/C",
+    "requirement": "Implement eight genuine facing directions. Server movement currently resolves only right/left/up/down and Vault.pose maps only four directions, although movement vectors are diagonal.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-026",
+    "priority": "P0/C",
+    "requirement": "Eliminate the old 8-frame 10 FPS walk and 8-frame 12 FPS run as quality defaults. Use smooth, deliberately authored or sampled motion; target 24\u201330 distinct samples/sec where useful and 60 FPS rendering, verified visually.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-027",
+    "priority": "P0/C",
+    "requirement": "Fix shield sprint: server can sprint in either outfit, renderer selects run only for unarmed, leaving the shield bearer walking at running speed.",
+    "status": "verified",
+    "evidence": "server.move and evidence/audit/preview-test.log: shield run request stays at walk pace"
+  },
+  {
+    "id": "NR-028",
+    "priority": "P0/C",
+    "requirement": "Do not derive animation phase from absolute wall time alone. Current pose uses floor(time*fps) modulo length; add actor-local clip state, gait phase and deterministic transition policy.",
+    "status": "verified",
+    "evidence": "render.js poseTime, evidence/audit/movement-test.log and evidence/proving/four-facing-walk.webp"
+  },
+  {
+    "id": "NR-029",
+    "priority": "P0/G",
+    "requirement": "Make actual contact, down, passing and up phases of both feet visible and anatomically coherent; never repeat a single leading foot for an entire walk cycle.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-030",
+    "priority": "P0/G",
+    "requirement": "Synchronize animation stride with world velocity; measure planted-foot drift during normal walk, sprint and slow wading.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-031",
+    "priority": "P0/G",
+    "requirement": "Create natural front/back walk and run, not merely sliding upper-body variants; inspect cape, feet and arm counter-swing.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-032",
+    "priority": "P0/G",
+    "requirement": "Create smooth directional changes while moving, including diagonals and immediate reverse input. No popping between idle and unrelated contact poses.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-033",
+    "priority": "P0/G",
+    "requirement": "Separate start/stop transitions, walking, running and idle rather than looping start/stop as part of sustained travel.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-034",
+    "priority": "P1/G",
+    "requirement": "Use delta-time motion sampling and interpolation appropriate for the model; do not duplicate image frames to claim smoother animation.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-035",
+    "priority": "P1/G",
+    "requirement": "Handle direction changes during actions and interruptions explicitly; lock direction during committed attacks when appropriate.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-036",
+    "priority": "P1/G",
+    "requirement": "Provide an internal frame-step, playback-rate, loop, side-by-side direction and source comparison inspector (not a permanent cluttered gameplay panel).",
+    "status": "partial",
+    "evidence": "Inspector provides four simultaneous facings, clip selection, stepping and three rates. Independent original sheet comparison is pending."
+  },
+  {
+    "id": "NR-037",
+    "priority": "P1/R",
+    "requirement": "Test frame pacing at 30/60/120 Hz, under dropped frames, and after tab suspension. Verify neither time jumps nor sudden action completion.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-038",
+    "priority": "P1/G",
+    "requirement": "Keep animation state when sprites are temporarily culled or chunks unload; no visible reset on reappearance.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-039",
+    "priority": "P0/C",
+    "requirement": "The current Attire toggle is only linen/cloak. Do not market it as real modular equipment or armor customization.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-040",
+    "priority": "P0/G",
+    "requirement": "Develop one deterministic, editable character source with compatible shared skeleton and modular armor geometry or equivalent genuinely authored layered animation data. The final visual must match our art; do not use a cropped-arm rig as substitute.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-041",
+    "priority": "P0/G",
+    "requirement": "Prove changing helmet, torso armor and weapon independently preserves the same character identity, animation, scale and ground root.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-042",
+    "priority": "P0/G",
+    "requirement": "Define grip sockets, hand dominance, sheathed positions, two-handed constraints, shield layering and equipment collision/occlusion for every supported family.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-043",
+    "priority": "P0/G",
+    "requirement": "Create proper one-handed sword, two-handed sword, axe, hammer, spear/polearm, shield, bow and crossbow motion families when these are implemented. Reuse family motion for compatible designs; do not generate full sheets for every variant.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-044",
+    "priority": "P0/G",
+    "requirement": "Replace incorrect east-pointing north/south bow shots and inconsistent west-facing mining poses. Inspect arrows, grip and intended target across all directions.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-045",
+    "priority": "P0/G",
+    "requirement": "Keep both hands attached to mining pickaxe and heavy hammer; ensure the strike meets an actual surface with weight transfer and recovery.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-046",
+    "priority": "P0/G",
+    "requirement": "Separate draw, release and reload for bows/crossbows; projectiles must originate at a correct socket and point along aim, not a baked sideways arc.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-047",
+    "priority": "P0/G",
+    "requirement": "Correct sword slash placement, arc, direction and timing independently of character body; shield must not duplicate, disappear or intersect the arm.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-048",
+    "priority": "P0/G",
+    "requirement": "Give each active loadout appropriate idle, walk and run or visibly designed stow/unstow transitions; no silent standing-pose cycling during motion.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-049",
+    "priority": "P1/G",
+    "requirement": "Provide separate tool actions for mining, hammering, chopping, digging, gathering, crafting and fishing as systems become available; implement representative motion tests without building the entire economy now.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-050",
+    "priority": "P1/G",
+    "requirement": "Define wading, swimming where permitted, climbing where permitted, sitting, carrying, boarding and riding animation interfaces for future expansion.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-051",
+    "priority": "P1/G",
+    "requirement": "Keep armor, materials, hairstyle, skin and weapon assets independent where possible. Reuse existing 125 weapon-family and 20 armor-set designs as references; verify completeness before claiming all are usable.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-052",
+    "priority": "P1/G",
+    "requirement": "Reject an action family unless all claimed supported directions and movement states are present and visually tested. Missing clips should be unavailable, not mislabeled or mirrored silently.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-053",
+    "priority": "P1/G",
+    "requirement": "Benchmark any live 3D or cached-sprite hybrid with representative simultaneous players/NPCs; do not choose an expensive runtime architecture solely because it is mathematically correct.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-054",
+    "priority": "P1/G",
+    "requirement": "Package editable model/rig/texture/clip sources, reproducible export scripts and a compatibility matrix. A rendered atlas alone is insufficient.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-055",
+    "priority": "P0/V",
+    "requirement": "Greyhaven is effectively an inland basin. The atlas shows mountains enclosing all nine kingdoms; redesign a meaningful coastline connected to actual sea while preserving intended impassable world boundaries by an appropriate revised geography.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-056",
+    "priority": "P0/C",
+    "requirement": "Deep ocean is only 19,066 tiles (0.27% of 7,077,888); shallows are 1,738 tiles. Set and justify a new maritime area target with an actual scale map; do not arbitrarily label a lake as an ocean.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-057",
+    "priority": "P0/V",
+    "requirement": "Break the near three-by-three kingdom arrangement and polygonal patchwork appearance. Preserve kingdom identities and migrate coordinates responsibly; aim for geography-led boundaries rather than nine colored blocks.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-058",
+    "priority": "P1/V",
+    "requirement": "Replace the repetitive continuous gray mountain border appearance with believable ridges, foothills, high passes and varied silhouettes. Preserve required impassability at world edges.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-059",
+    "priority": "P1/V",
+    "requirement": "Create stronger regional landforms, elevation cues, basins, ridgelines, valleys, marshes and agricultural plains. A different tree color is insufficient.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-060",
+    "priority": "P1/G",
+    "requirement": "Establish coherent hydrology: rivers originate, join and drain naturally; lakes and estuaries connect appropriately. Validate from the macro map and actual terrain.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-061",
+    "priority": "P1/G",
+    "requirement": "Design watershed-to-road-to-settlement relationships and credible reasons for each destination's placement.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-062",
+    "priority": "P1/G",
+    "requirement": "Provide scenic travel sequences with deliberate transitions, nearby discoveries, sightlines and recognizable landmarks rather than unending repeated forest/grass patches.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-063",
+    "priority": "P1/G",
+    "requirement": "Define geographical distance, logical tile scale, walking speed, building size and player parcel area consistently. Report real walking travel times between several stops.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-064",
+    "priority": "P1/C",
+    "requirement": "Differentiate clear small plots from reserved 50\u00d750 parcels: 35,806 conservative 8\u00d78 squares, 210,186 4\u00d74 squares, and 1,052 reserved town plots are not one interchangeable capacity number.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-065",
+    "priority": "P1/G",
+    "requirement": "Demonstrate how over 50,000 geographical player slots could be accommodated with an explicit household/plot/road/resource model; do not infer it from total tile count or claim tested concurrency.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-066",
+    "priority": "P1/G",
+    "requirement": "Preserve stable place IDs, old accounts and world discoveries where practical. Supply a migration map for displaced coordinates and a rollback route.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-067",
+    "priority": "P0/V",
+    "requirement": "Alderreach: replace generic crossroads and scattered cottages with distinctive woodland communities, orchard lanes, logging clearings and cohesive timber architecture. The cider market should have a recognizable identity.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-068",
+    "priority": "P0/V",
+    "requirement": "Vellmere: build connected wetlands, raised boardwalks, reed-lined channels, lakeside homes, working docks and distinctive waterside streets; willow trees around a generic crossroad are insufficient.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-069",
+    "priority": "P0/V",
+    "requirement": "Greyhaven: redesign the coast, harbor and navy/trade architecture around meaningful maritime geography, connected docks and actual urban waterfront. Blue roofs alone are not a kingdom.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-070",
+    "priority": "P0/V",
+    "requirement": "Westridge: restore the owner's agricultural identity with broad productive fields, hedgerows, irrigation, mills, barns and farm villages. Current Bible emphasizes coppice/timber; reconcile that drift explicitly.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-071",
+    "priority": "P0/V",
+    "requirement": "Hearthwick: make the commercial hub visibly denser, with a central exchange, market streets, warehouses, inns, plazas and transport yards. Do not make it another village with three stalls.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-072",
+    "priority": "P0/V",
+    "requirement": "Stoneward: create true mountainous settlements on terraces, cliff roads, stone buildings, quarries and defensive passes. The current flat grass/gravel streets do not sell a mountain capital.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-073",
+    "priority": "P0/V",
+    "requirement": "Ironmarch: define industrial districts, mining infrastructure, workers, forge lanes, quarries and large ore-processing compounds; integrate a convincing mine interior instead of scattered entrances.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-074",
+    "priority": "P0/V",
+    "requirement": "Crownwell: communicate political and administrative importance through a substantial palace/citadel, formal plazas, civic buildings, boulevards and gardens. Blossom trees and cottage clusters do not convey political power.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-075",
+    "priority": "P0/V",
+    "requirement": "Farbrook: make a sparsely settled frontier with coherent outposts, homesteads, remote resource routes, marshland and expedition infrastructure; avoid recycling the same central square.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-076",
+    "priority": "P1/G",
+    "requirement": "Author a reference board for each kingdom using only approved artwork; include distinct dominant materials, roof palette, vegetation, street plan, skyline, economic land use and landmarks.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-077",
+    "priority": "P1/G",
+    "requirement": "Test a blind identification exercise: show gameplay screenshots without HUD realm names. Distinctive capital and countryside identity should be recognizable from composition alone.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-078",
+    "priority": "P1/G",
+    "requirement": "Keep cultural descriptions and world geometry aligned with intended kingdom specialization. Update descriptions only after the environment actually demonstrates them.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-079",
+    "priority": "P0/V",
+    "requirement": "Replace the current royal-seat compositions with convincing architectural ensembles. Several royal seats are hall/house sprites plus towers, not a substantial political center.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-080",
+    "priority": "P0/V",
+    "requirement": "Give castle complexes continuous visually connected walls, gate approaches, courtyards, towers, corner transitions and clearly believable footprint boundaries. Do not scatter wall fragments or isolated towers.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-081",
+    "priority": "P0/V",
+    "requirement": "Make the main castle visually dominant from approaches and at normal camera zoom; stop relying on a single front facade, clipped by the viewport, to convey capital scale.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-082",
+    "priority": "P0/G",
+    "requirement": "Provide physically navigable castle approaches and accessible exterior courtyards, with actual authoritative collision and entry states. Full interiors beyond scope unless deliberately approved.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-083",
+    "priority": "P1/C",
+    "requirement": "Capital buildings currently range from 43 to 57 per capital in world.json, with several outlying district centers. Improve urban continuity, density and district connections rather than just inflating that number.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-084",
+    "priority": "P1/V",
+    "requirement": "Eliminate repeated generic plaza/crossroad composition. Distinct streets should turn, widen, narrow and terminate around actual landmarks and frontages.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-085",
+    "priority": "P1/V",
+    "requirement": "Place houses in credible streets, groups, lanes, fenced yards and neighborhoods. Avoid isolated houses facing empty grass and buildings with no walkable front approach.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-086",
+    "priority": "P1/V",
+    "requirement": "Make markets visually and spatially coherent: stalls facing customers, shared circulation, storage, arrival paths and appropriate goods.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-087",
+    "priority": "P1/V",
+    "requirement": "Remove unused or incongruous architecture from the main districts; e.g. identical towers in places without a convincing defensive wall system.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-088",
+    "priority": "P1/G",
+    "requirement": "Distinguish size and function: hamlets, villages, market towns, regional cities and capitals should have materially different footprints, street density, services and visual hierarchy.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-089",
+    "priority": "P1/G",
+    "requirement": "Design recognizable entrances, signs, wells, gardens, alleys, plazas, gates and working yards, with approved art and clear interactions where implemented.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-090",
+    "priority": "P1/V",
+    "requirement": "Reduce cloned facades. world.json has 137 store, 130 gable, 114 shed and 100 thatch building records; use variants, orientation where artistically valid and coherent grouping, not uniform repetition.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-091",
+    "priority": "P1/G",
+    "requirement": "Use deliberate parcel spacing, fences and attached infrastructure to prevent buildings/trees obscuring entrances or blocking intended streets.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-092",
+    "priority": "P1/G",
+    "requirement": "Audit every district of each capital, not just the central arrival camera; screenshot approach, outer ward, main plaza, royal compound and departure.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-093",
+    "priority": "P1/G",
+    "requirement": "Make each border fort control an actual pass, road or crossing with defensive context; a reused gatehouse sprite and three bystanders is insufficient.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-094",
+    "priority": "P2/G",
+    "requirement": "Provide a documented future-interior interface and credible door placement now; do not advertise every door as enterable before corresponding interiors exist.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-095",
+    "priority": "P0/V",
+    "requirement": "Reduce the grainy and repetitive grass/cobblestone/soil appearance; retain source pixels and intentional tile variation rather than smearing them into homogeneous noise.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-096",
+    "priority": "P0/V",
+    "requirement": "Fix the visual mismatch between richly detailed individual sprites and flat repetitive ground. Every scene needs coherent composition and depth, not an asset gallery pasted on a texture.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-097",
+    "priority": "P1/C",
+    "requirement": "Current renderer resamples and blends terrain materials with a 256-pixel repeating pattern; inspect periodicity, soft edges and loss of pixel contrast at actual zoom. Replace with appropriate source-derived transition tiles or controlled variations where necessary.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-098",
+    "priority": "P1/V",
+    "requirement": "Improve paths: transitions into grass, shoulders, verges, crossroads, gates, ramps and surface wear. Avoid broad mud ribbons cutting aimlessly through open ground.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-099",
+    "priority": "P1/V",
+    "requirement": "Reduce dense forest carpet repetition; use varied canopy groups, understory, gaps, tree sizes, deadfall and paths with environmental logic.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-100",
+    "priority": "P1/V",
+    "requirement": "Avoid huge identical open grass/gravel scenes. Retain intentional construction land and spacious landscapes but add natural perimeter detail and focal features.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-101",
+    "priority": "P1/V",
+    "requirement": "Improve mountain scenes: visible slopes, cliff edges, shadowing, outcrops, talus and foot-of-mountain transitions. Repeated isolated peak sprites on a flat gravel field are insufficient.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-102",
+    "priority": "P1/G",
+    "requirement": "Use consistent approved asset scale across buildings, props, trees, characters, ships, mine equipment and wildlife. Set actual scale reference images with ratios.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-103",
+    "priority": "P1/G",
+    "requirement": "Inspect every placed asset for halo, clipped edge, baked background, source labels and incompatible perspective at 1x and supported zooms.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-104",
+    "priority": "P1/G",
+    "requirement": "Ground buildings and props with proper contact, terrain edges and source-derived shadows; do not make them float above flat surfaces.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-105",
+    "priority": "P1/G",
+    "requirement": "Make tree trunks and footprints align visually, preserve canopy occlusion and allow clear paths through planned groves.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-106",
+    "priority": "P1/G",
+    "requirement": "Replace coarse uniform alpha fading of trees with well-tested occlusion treatment that retains depth and readability without hiding the player for long periods.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-107",
+    "priority": "P1/G",
+    "requirement": "Improve farmland from isolated repeated rectangles to continuous fields with connected paths, field boundaries, crop-stage variants and appropriate working props.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-108",
+    "priority": "P1/G",
+    "requirement": "Design shoreline vegetation, rocks, shrubs, reeds and other natural props by habitat. Avoid beach vegetation in deep ocean and tropical-looking species in inappropriate biomes.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-109",
+    "priority": "P1/R",
+    "requirement": "Test chunks at boundaries, rapid traversal and zoom changes; verify texture seams, missing terrain, object pop-in and stale overlays do not appear.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-110",
+    "priority": "P2/G",
+    "requirement": "Establish seasonal/weather material variations only where approved artwork supports them; never introduce off-style procedural replacement art.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-111",
+    "priority": "P0/V",
+    "requirement": "Design a substantial mainland coastline with open water beyond the harbor. Do not keep the current tiny enclosed waterbody and call it a sea.",
+    "status": "partial",
+    "evidence": "Connected eastern inlet and mountain coast. test_quay.py verifies a continuous channel. Ocean-scale acceptance remains open."
+  },
+  {
+    "id": "NR-112",
+    "priority": "P0/V",
+    "requirement": "Replace the disconnected T-shaped dock and nearby decorative boats with a coherent harbor: continuous waterfront, seawall/quay, boarding access, gangways and ship berths.",
+    "status": "partial",
+    "evidence": "Main quay, market, working packet berth and booking access. evidence/quay/berth.jpg. Full seawall and all harbor fronts still open."
+  },
+  {
+    "id": "NR-113",
+    "priority": "P0/V",
+    "requirement": "Give the capital meaningful harbor scale and urban relationship: warehouses, fish markets, yards and coastal streets connect to the port rather than sitting on scattered grass patches.",
+    "status": "partial",
+    "evidence": "tools/admiralty.py connects the warehouse, market and slipways. evidence/quay/chandlers-court.jpg and berth.jpg. Outer wards need further work."
+  },
+  {
+    "id": "NR-114",
+    "priority": "P1/V",
+    "requirement": "Improve beaches from thin diagonal sand strips into varied stretches, dunes, rocky headlands, cliffs, tide margins and protected coves.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-115",
+    "priority": "P1/V",
+    "requirement": "Lantern Isle and North Needle appear as small sand-ringed terrain islands with a few props. Design distinctive island silhouettes, vegetation, routes and lighthouse compounds.",
+    "status": "verified",
+    "evidence": "tools/admiralty.py sculpt_islands. Walked both distinct island routes in quay_browser.py. See evidence/quay/west-cove.jpg and needle-light.jpg."
+  },
+  {
+    "id": "NR-116",
+    "priority": "P1/G",
+    "requirement": "Use multiple approved coastal building families and variants in consistent visual language; preserve the approved blue-roof architecture but avoid repetition.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-117",
+    "priority": "P1/G",
+    "requirement": "Give coastal landmarks identifiable names and real physical destinations: lighthouse, shipyard, fishing quarter, harbor gate, market and warehouses.",
+    "status": "partial",
+    "evidence": "World landmarks and playable harbor sites. See tools/admiralty.py and evidence/quay. Full approach review pending."
+  },
+  {
+    "id": "NR-118",
+    "priority": "P1/G",
+    "requirement": "Create actual walkable docks at consistent deck height, with appropriate water/land collision and occlusion. Verify all boarding points and deck exits at gameplay scale.",
+    "status": "partial",
+    "evidence": "Tested dry access to packet berth in both directions and two island disembarkations. Remaining docks lack equivalent visual checks."
+  },
+  {
+    "id": "NR-119",
+    "priority": "P1/G",
+    "requirement": "Place boats with correct mooring, hull contact, scale, waterline and clearance. No overlap with docks or dry sand unless intentionally beached.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-120",
+    "priority": "P1/C",
+    "requirement": "Current ferries are timed server trips; no animated vehicle travel. Implement a convincing boarding/travel/arrival presentation before claiming animated maritime transport; keep transport mechanics working meanwhile.",
+    "status": "partial",
+    "evidence": "Three charted ferries, server journey, drawn skiff, boarding and disembarkation. evidence/quay/ferry.webp. Dedicated embarkation movement remains open."
+  },
+  {
+    "id": "NR-121",
+    "priority": "P1/G",
+    "requirement": "Animate sails, boats and water effects only from supported artwork or approved reconstruction, with stable hull geometry and no visual distortion.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-122",
+    "priority": "P1/G",
+    "requirement": "Define shallow, deep, beach, pier and open-sea boundaries and future sailing requirements. Prevent walking onto inaccessible ocean.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-123",
+    "priority": "P2/G",
+    "requirement": "Plan future fishing, ship ownership, shipbuilding and trade interfaces without faking interactive systems before they exist.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-124",
+    "priority": "P0/V",
+    "requirement": "March Deep lower gallery looks like a flat gravel rectangle enclosed by repeated rock piles, surrounded by visible brown exterior ground. Replace it with a believable underground scene.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-125",
+    "priority": "P0/V",
+    "requirement": "Make mine darkness, wall thickness, ceiling/void boundaries and local torch pools visually convincing using approved art and appropriate lighting effects.",
+    "status": "partial",
+    "evidence": "March Deep now has lamp and entrance light pools. Chamber composition is still repetitive."
+  },
+  {
+    "id": "NR-126",
+    "priority": "P0/C",
+    "requirement": "There is exactly one gallery, represented by a distant rectangle in the same world coordinate grid. Explicitly model interior level identity and transitions so the surface is not treated as the underground scene.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-127",
+    "priority": "P1/V",
+    "requirement": "Design connected mine passages, excavation chambers, shafts and haul routes instead of one open rectangular demonstration room.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-128",
+    "priority": "P1/V",
+    "requirement": "Rail tracks are largely straight decorative segments; connect them logically to mine entrances, ore carts, sorting/loading points and storage. Use validated turns and joins where available.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-129",
+    "priority": "P1/V",
+    "requirement": "Make the quarry read as an excavated landform with faces, rubble, ledges and work areas, rather than another patch of bare gravel.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-130",
+    "priority": "P1/V",
+    "requirement": "Make ore deposits sit in veins/rock faces or believable stockpiles. Avoid isolated identical resource icons scattered randomly over grass.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-131",
+    "priority": "P1/G",
+    "requirement": "Create a coherent processing chain at visible destinations: extraction, cart routes, sorting, storage, forge/smelter and dispatch.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-132",
+    "priority": "P1/G",
+    "requirement": "Integrate real animated forge flames, embers, smoke and torchlight. Static source flames alone are not an animated environment.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-133",
+    "priority": "P1/G",
+    "requirement": "Add appropriate miner and smith NPC activity with correct authored tool handling when available. Do not pretend ordinary walking NPCs are performing labor.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-134",
+    "priority": "P1/G",
+    "requirement": "Give mine entrances obvious accessible thresholds and consistent collision; demonstrate entry/exit, nearby markers and position persistence.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-135",
+    "priority": "P1/G",
+    "requirement": "Ensure interior minimap, local names and waypoint behavior use actual interior geography rather than misleading surface map positions.",
+    "status": "partial",
+    "evidence": "Local gallery minimap and exit guidance implemented. Further verification across migration and travel required."
+  },
+  {
+    "id": "NR-136",
+    "priority": "P2/G",
+    "requirement": "Retain resources as world objects with future interaction IDs; do not claim mining/crafting gameplay has been implemented until authoritative item and action systems exist.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-137",
+    "priority": "P0/V",
+    "requirement": "Some bridge scenes show short deck sprites on a broad river with awkward dirt approaches or decorative foliage near the crossing. Align bank-to-bank artwork with authoritative walkable deck and road geometry.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-138",
+    "priority": "P0/G",
+    "requirement": "Inspect every crossing from both directions, not only at midpoint. Player feet must follow deck height, rails must occlude appropriately, and the deck must visibly meet dry banks.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-139",
+    "priority": "P1/C",
+    "requirement": "Current bridge rendering uses special-case geometry and a sinusoidal lift for ordinary spans; replace/validate per-bridge profiles and rail masks against actual artwork, including orientation and different widths.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-140",
+    "priority": "P1/G",
+    "requirement": "Do not flatten all crossing types into similar east-west arch sprites; use appropriate approved designs for river width, traffic and terrain, and support other orientations only with suitable art.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-141",
+    "priority": "P1/G",
+    "requirement": "Check collision at both rail edges, under approaches, alongside banks and for other players/NPCs. Current elevation adjustment is player-specific, not a general bridge actor system.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-142",
+    "priority": "P1/C",
+    "requirement": "Water speed is 0.15 of land pace, which passed the server test. Make wading visually apparent through correct animation, foot submersion and water-contact effects, not a walking sprite sliding on top of water.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-143",
+    "priority": "P1/G",
+    "requirement": "Preserve slow shallow crossing and deep-ocean exclusion while resolving invalid shore/river edge traps. Test water entry/exit and all river crossings across the map.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-144",
+    "priority": "P1/V",
+    "requirement": "Replace uniform repeating water patterns and tiny isolated ripple effects with credible source-derived shore motion, variable current, lake/river distinctions and wave transitions.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-145",
+    "priority": "P1/G",
+    "requirement": "Avoid obvious rectangular water crops or tiled foam borders; validate natural shore blends and deck water edges.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-146",
+    "priority": "P1/G",
+    "requirement": "Separate political borders on atlas from physical terrain boundaries; use border signs, gates or jurisdiction cues on major routes without unnecessary invisible barriers.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-147",
+    "priority": "P1/G",
+    "requirement": "Keep all 22 verified crossings functional after migration and add only geography-justified new crossings; audit road network and dry bank connections again.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-148",
+    "priority": "P2/G",
+    "requirement": "Plan future boats and swimming as real movement modes with separate permissions, velocity and collision, not shortcuts to ordinary movement.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-149",
+    "priority": "P0/V",
+    "requirement": "Remove crowds of identical hero clones. Existing screenshots show nearly identical brown-haired scarf characters and occasional duplicate silhouettes; introduce approved appearance and role diversity.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-150",
+    "priority": "P0/C",
+    "requirement": "NPC patrols are deterministic back-and-forth routes with pauses, 1.55 tile/s speed and cardinal direction selection. Replace mechanical pacing with a believable bounded behavior system and varied route intent.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-151",
+    "priority": "P0/G",
+    "requirement": "Make NPC movement use the same verified animation controller as players, including correct gait speed and eight-direction facing. Do not propagate rejected locomotion to all residents.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-152",
+    "priority": "P1/C",
+    "requirement": "Nearby moving actors are not considered by current patrol planning (documented limitation). Prevent NPC stacking, body overlap, passing through each other or crowding the arrival spawn.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-153",
+    "priority": "P1/G",
+    "requirement": "Use distinct resident silhouettes appropriate for farmers, guards, miners, smiths, sailors, merchants and travelers, not armor-clad adventurer clones everywhere.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-154",
+    "priority": "P1/G",
+    "requirement": "Give NPCs credible work, rest and travel locations with appropriate schedules, idle variation and destinations. Avoid repetitive synchronous marching.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-155",
+    "priority": "P1/G",
+    "requirement": "Place guards at gates or posts, workers at actual work areas, merchants near stalls, sailors near docks and farmers around fields; random wandering should remain context-appropriate.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-156",
+    "priority": "P1/G",
+    "requirement": "Provide light NPC awareness and local avoidance around players and temporary obstacles without blocking narrow roads permanently.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-157",
+    "priority": "P1/C",
+    "requirement": "Several wildlife types are static poses, while other animals reuse short directional/mirrored patterns. Inventory true animation coverage, replace visibly static or wrong-facing movement where needed and mark gaps.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-158",
+    "priority": "P1/G",
+    "requirement": "Give livestock believable enclosures, pasture, grazing and species-specific locomotion; wildlife should appear in suitable habitat, not scatter arbitrarily through settlements.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-159",
+    "priority": "P1/G",
+    "requirement": "Implement natural wildlife idle/forage/walk/run where approved art supports it. Keep missing motions disabled instead of inventing transforms presented as animation.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-160",
+    "priority": "P1/G",
+    "requirement": "Use a bounded population budget per active area and deterministic seeds or authoritative state as appropriate; avoid simulating 594 detailed NPCs on every client.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-161",
+    "priority": "P1/G",
+    "requirement": "Separate decorative ambient agents from gameplay-important NPCs; define persistence, interaction and multiplayer consistency for the latter.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-162",
+    "priority": "P1/G",
+    "requirement": "Record continuous NPC footage in a populated capital, market, village, dock and mine, including collisions, idling and direction changes.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-163",
+    "priority": "P0/C",
+    "requirement": "Live render.js ambient pass implements water ripples, leaf drift and rain, not the independent chimney/forge cycles requested by owner. Add real approved-frame fire and smoke cycles.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-164",
+    "priority": "P1/G",
+    "requirement": "Anchor smoke to each actual chimney top, with appropriate depth and drift. Avoid detached, oversized, opaque or uniformly synchronized puffs.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-165",
+    "priority": "P1/G",
+    "requirement": "Animate flames with genuinely distinct phases rather than stretching a single image; light should flicker subtly around fire and nearby objects.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-166",
+    "priority": "P1/G",
+    "requirement": "Animate lanterns and torches where source art allows; underground lighting must be visually different from outdoor daytime lighting.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-167",
+    "priority": "P1/V",
+    "requirement": "Rain is a thin overlay on otherwise identical daytime scenes. Improve wet atmosphere, local contrast and context-specific effects without obscuring gameplay.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-168",
+    "priority": "P1/C",
+    "requirement": "Weather is currently global time-slot logic (every fourth 56-second block). Design coherent region/time state and transition policy appropriate to the scope.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-169",
+    "priority": "P1/G",
+    "requirement": "Create readable daylight, evening and night treatment when approved art permits. Do not promise a day/night system from one darkened overlay.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-170",
+    "priority": "P1/G",
+    "requirement": "Use consistent light direction and contact shadows on all scenery and characters; avoid mixing asset shading with contradictory directional lighting.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-171",
+    "priority": "P1/G",
+    "requirement": "Add source-derived leaf, dust, splash and ambient particles at meaningful places and times, with restrained density and gameplay visibility.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-172",
+    "priority": "P1/G",
+    "requirement": "Make motion subtle and continuous in towns/harbors; avoid every visible object moving or flashing in sync.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-173",
+    "priority": "P2/G",
+    "requirement": "Provide reduced-motion and effect-quality settings, plus a measured particle budget; keep essential interaction feedback visible.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-174",
+    "priority": "P2/G",
+    "requirement": "Add sound ambience and feedback only from original or specifically authorized free resources, with volume/mute controls; current game has no audio integration shown in the shipped client.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-175",
+    "priority": "P0/C",
+    "requirement": "Click-to-move is limited to 85 tiles and a bounded A* search; implement a clear local/long-distance navigation distinction, feedback and route hierarchy instead of treating distant clicks as failures.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-176",
+    "priority": "P0/C",
+    "requirement": "No active path line is drawn for click-to-move; atlas service lines are straight links between stops, not walking routes. Add a real route preview and route-progress display based on authoritative path geometry.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-177",
+    "priority": "P0/C",
+    "requirement": "Map selection enables Set waypoint before terrain validation and does not disable it for impassable terrain. Correct the pending/invalid destination state or explicitly distinguish non-walkable survey bookmarks from navigable waypoints.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-178",
+    "priority": "P1/C",
+    "requirement": "Waypoint distance is direct Euclidean distance with compass text; distinguish direct bearing from actual remaining route distance. Provide accurate offscreen direction, route length and reachable status.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-179",
+    "priority": "P1/G",
+    "requirement": "Add clear waypoint marker, optional path line, cancellation hotkey, arrival feedback and accessible destination selection.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-180",
+    "priority": "P1/G",
+    "requirement": "Smooth local routes through valid corridors instead of forcing every grid-center corner; retain swept collision and test fractional endpoints, corner cutting and moving obstacles.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-181",
+    "priority": "P1/G",
+    "requirement": "Add signposts and readable road hierarchy: local trails, settlement streets, royal roads, mountain passes and transport paths.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-182",
+    "priority": "P1/G",
+    "requirement": "Make major roads connect towns and physical entrances coherently, with scenery and points of interest along travel, not arbitrary line segments across terrain.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-183",
+    "priority": "P1/C",
+    "requirement": "Scheduled service durations are 3\u201325 seconds and discovery-based return is 12 seconds regardless of distance. Decide a coherent time model and distinguish intentionally abstract fast travel from ordinary transport; don't silently rebalance without recording the design decision.",
+    "status": "partial",
+    "evidence": "Three coastal routes timed from water-course length. Inland transport timing review open. See COASTAL_REVIEW.md."
+  },
+  {
+    "id": "NR-184",
+    "priority": "P1/G",
+    "requirement": "Show departure point, boarding eligibility, estimated duration, mode and arrival status; avoid relying on coordinate text to find a station.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-185",
+    "priority": "P1/G",
+    "requirement": "Make coaches/ferries visibly board and travel or use an explicit, polished travel transition if vehicle artwork is missing. No fake animation presented as a real trip.",
+    "status": "partial",
+    "evidence": "Sea passage shown in the actual world. Coaches retain timed service. See evidence/quay/ferry.webp."
+  },
+  {
+    "id": "NR-186",
+    "priority": "P1/G",
+    "requirement": "Persist pending trips and prevent movement/interaction abuse during transit; preserve existing tested behavior and verify reconnects, duplicate requests and delayed arrival.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-187",
+    "priority": "P1/G",
+    "requirement": "Test long journeys with ordinary accounts, not inspection teleport. Demonstrate a multi-leg travel route and recovery after reload.",
+    "status": "verified",
+    "evidence": "evidence/quay/final-walk.log, ferry.webp, west-cove.jpg and needle-light.jpg document two ordinary ferry legs with a page reload aboard and the original ticket deadline."
+  },
+  {
+    "id": "NR-188",
+    "priority": "P2/G",
+    "requirement": "Plan player ships, mounts and road logistics as later systems; preserve real world layout that can support them.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-189",
+    "priority": "P0/V",
+    "requirement": "Improve the atlas composition: repetitive mountain frame, muddy low-contrast kingdom fills and labels that obscure geography. Retain a real data-driven map, not a replacement static concept illustration.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-190",
+    "priority": "P0/C",
+    "requirement": "Capital indicators are generic colored circles, other settlements generic squares, and landmark labels have a separate scale threshold. Use approved distinct symbols for royal seats, capitals, towns, forts, mines, harbors and bridges.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-191",
+    "priority": "P1/G",
+    "requirement": "Ensure map markers match exact physical structures and accessible approaches, not just a name or district center. Clicking a castle should identify the actual castle position.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-192",
+    "priority": "P1/G",
+    "requirement": "Make kingdom/province borders independently togglable and visually distinct; communicate ownership, terrain and water without flattening everything into colored polygons.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-193",
+    "priority": "P1/C",
+    "requirement": "Passage overlays draw straight segments from stop to stop. Label them as schematic service links; add separate traced road/route lines that follow real geometry.",
+    "status": "partial",
+    "evidence": "Coastal passage lines follow the compiled sailing course on both charts. Inland service lines remain schematic."
+  },
+  {
+    "id": "NR-194",
+    "priority": "P1/G",
+    "requirement": "Add useful legend, selectable layer groups, readable labels and decluttering across zoom levels. Avoid all landmark labels appearing at once over one another.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-195",
+    "priority": "P1/G",
+    "requirement": "Replace long unsorted location dropdown with searchable/filterable destinations by kingdom and category, plus recent selections and clear empty states.",
+    "status": "partial",
+    "evidence": "Search and empty state tested. Recent history pending."
+  },
+  {
+    "id": "NR-196",
+    "priority": "P1/G",
+    "requirement": "Allow user to center on current location, jump to kingdom, inspect named landmarks, and distinguish discovered vs undiscovered locations if discovery remains a mechanic.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-197",
+    "priority": "P1/G",
+    "requirement": "Make minimap show nearby roads, waypoint direction, local landmark icons and meaningful scale; current display is a crop of static atlas plus player dot.",
+    "status": "partial",
+    "evidence": "Minimap can show a charted ferry course and bearing to the saved waypoint. All local landmark icons remain open."
+  },
+  {
+    "id": "NR-198",
+    "priority": "P1/G",
+    "requirement": "Allow minimap enlargement, zoom, and mobile-friendly interaction without blocking the play view.",
+    "status": "partial",
+    "evidence": "Three minimap scale settings. Physical mobile enlargement and interaction review remain open."
+  },
+  {
+    "id": "NR-199",
+    "priority": "P1/G",
+    "requirement": "Support pan constraints, zoom-to-cursor, touch pinch, keyboard navigation and stable map state across resize/reopen.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-200",
+    "priority": "P1/G",
+    "requirement": "Ensure map, region HUD and world coordinates remain accurate after chunk stream, travel, entering mine and migration; regenerate map from compiled data.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-201",
+    "priority": "P1/G",
+    "requirement": "Separate admin inspection tooling from ordinary-player map UX; preserve explicit authorization and server-side verification.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-202",
+    "priority": "P0/V",
+    "requirement": "The loading screen uses a detailed approved coastal illustration, but the large Georgia serif title, plain progress text and rectangular strip are still generic UI rather than a cohesive designed pixel-art game identity.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-203",
+    "priority": "P0/V",
+    "requirement": "The concept illustration depicts waterfalls, terraces and monumental harbor architecture far richer than playable Greyhaven. Bring the playable world closer to it or choose a loading image that does not misrepresent the experience.",
+    "status": "verified",
+    "evidence": "assets/arrival/admiralty.png, allowlisted by server.py, captured directly from game canvas by audit_browser.py"
+  },
+  {
+    "id": "NR-204",
+    "priority": "P0/C",
+    "requirement": "Startup has a six-phase counter and nine-chunk arrival counter; fetches lack explicit abort deadlines. Make real progress, phase-specific failure diagnostics, bounded retries, cancel/reconnect and a reliable recovery screen.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-205",
+    "priority": "P1/G",
+    "requirement": "Use an approved crisp pixel-style title/logo treatment, compatible typography and source-derived medieval frame assets. Keep text legible; do not use an unapproved font without authorization.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-206",
+    "priority": "P1/V",
+    "requirement": "HUD appears as detached pale rectangle panels with generic buttons and tiny keyboard labels. Create a unified visual system with spacing, scale, states and coherent medieval framing.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-207",
+    "priority": "P1/G",
+    "requirement": "Keep gameplay unobstructed while making core controls easy to find. Define default HUD, expanded map, menu, action prompt, travel, settings and error states.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-208",
+    "priority": "P1/G",
+    "requirement": "Provide a proper settings menu: key bindings, zoom, UI scale, audio when available, reduced motion, graphics/effects and fullscreen.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-209",
+    "priority": "P1/G",
+    "requirement": "Add clear player identity and appearance preview on creation when a validated character pipeline exists; no mandatory class selection or story assignment.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-210",
+    "priority": "P1/G",
+    "requirement": "Explain kingdom choice with concise real environmental distinctions, spawn location and a preview from actual gameplay, not only a text description.",
+    "status": "verified",
+    "evidence": "audit_browser.py, evidence/audit/realm-previews.json and before/after captures"
+  },
+  {
+    "id": "NR-211",
+    "priority": "P1/G",
+    "requirement": "Provide an optional short control guide for WASD, sprint, click, map, travel and interaction. No mandatory quest tutorial.",
+    "status": "verified",
+    "evidence": "index.html guide, evidence/audit/preview-test.log"
+  },
+  {
+    "id": "NR-212",
+    "priority": "P1/G",
+    "requirement": "Add hover/focus/pressed/disabled/pending states and informative tooltips for all interactive elements; avoid unexplained controls.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-213",
+    "priority": "P1/G",
+    "requirement": "Handle registration, wrong passwords, duplicate usernames, sign-out, session replacement, connection loss and failed terrain with specific recoverable states.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-214",
+    "priority": "P1/G",
+    "requirement": "Add accessible keyboard focus and screen-reader labels, predictable tab order, contrast and readable sizes. Verify actual behavior with assistive technology, not just ARIA attributes.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-215",
+    "priority": "P1/C",
+    "requirement": "Touch controls are directional buttons with small neighboring HUD elements; test mobile layout at actual phone dimensions, landscape and portrait, and ensure usable diagonal controls and tap targets.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-216",
+    "priority": "P1/G",
+    "requirement": "Make pointer interaction clear: walkable hover/target, invalid click feedback, object affordance, bridge target and highlighted selected destination.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-217",
+    "priority": "P1/G",
+    "requirement": "Avoid repeated toast spam on chunk failures, excessive coordinates, internal jargon and generic error messages in normal gameplay.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-218",
+    "priority": "P1/G",
+    "requirement": "Make launch reliable on Windows: validate Python version/dependencies, handle occupied port or provide safe alternate port, write diagnostics, preserve saves and give a clear exit/restart path.",
+    "status": "partial",
+    "evidence": "Two launcher lock and occupied port tests on Linux. Native Windows untested."
+  },
+  {
+    "id": "NR-219",
+    "priority": "P2/G",
+    "requirement": "Add a compact optional developer overlay (FPS, network, coordinates, chunk and animation diagnostics) hidden by default, not a permanent user-facing panel.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-220",
+    "priority": "P0/C",
+    "requirement": "Outside travel, appearance switching, the mine doorway and fallen-timber clearing, the current world has little actual interaction. Do not present decorative workyards or houses as functioning occupations.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-221",
+    "priority": "P1/G",
+    "requirement": "Make environmental objects discoverable and provide clear interaction affordances only for implemented actions. Avoid dead buttons or silent decorative clicks.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-222",
+    "priority": "P1/G",
+    "requirement": "Preserve shared timber clearing and add correct action feedback, tool/motion integration once approved, and clear persistence behavior. Do not claim full resource economy exists.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-223",
+    "priority": "P1/G",
+    "requirement": "Create a tiny real gather/inspect interaction vertical slice after the core world quality gate, if permitted by current scope; demonstrate server-authoritative state rather than fake counters.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-224",
+    "priority": "P1/G",
+    "requirement": "Make exploration rewarding through meaningful visible destinations and environmental discoveries, not forced quests or scripted story progression.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-225",
+    "priority": "P1/G",
+    "requirement": "Keep exploration freedom: no permanent classes, mandatory story, guns or magic in current grounded medieval release.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-226",
+    "priority": "P1/G",
+    "requirement": "Reserve useful player land adjacent to resources, roads and towns with plausible future access. Provide an internal plot overlay and verified footprints.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-227",
+    "priority": "P1/G",
+    "requirement": "Preserve town design: Level 0 hall costs 1,000 lumber + 1,000 gold for 50\u00d750 tiles; player construction and governance are later features, not reasons to delay visual fixes.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-228",
+    "priority": "P2/G",
+    "requirement": "Define future tool efficiency, resource ownership, economy, crafting and occupation interfaces without shipping fake placeholders. The owner can authorize implementation after world/animation acceptance.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-229",
+    "priority": "P2/G",
+    "requirement": "Keep player progression, economic balance, settlement politics, diplomacy and warfare in an explicit later milestone; no inflated claims or premature menus.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-230",
+    "priority": "P0/C",
+    "requirement": "Client sends movement at 100 ms intervals and interpolates only the local position/camera toward received coordinates. Implement or carefully evaluate responsive local prediction/reconciliation without compromising server authority.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-231",
+    "priority": "P0/C",
+    "requirement": "Remote players are drawn from the latest snapshots without a per-peer interpolation buffer. Add interpolation and test movement under realistic latency, jitter and packet loss.",
+    "status": "partial",
+    "evidence": "Per-peer interpolation and local two-player checks. Network impairment tests pending."
+  },
+  {
+    "id": "NR-232",
+    "priority": "P1/G",
+    "requirement": "Preserve normalized diagonal speed and collision sliding. Verify direction, camera and animation remain synchronized when touching walls or switching from route to manual movement.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-233",
+    "priority": "P1/G",
+    "requirement": "Stop movement immediately on blur, focus loss, modal open, disconnect and released keys; test backgrounding and multi-touch cancellation with in-flight requests.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-234",
+    "priority": "P1/G",
+    "requirement": "Handle timeouts, reconnects and stale snapshots with explicit UI and deterministic sequence/revision policy; no indefinite busy state.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-235",
+    "priority": "P1/G",
+    "requirement": "Improve click-to-move reliability on server/network interruptions, repeated pointer input and rapid manual overrides.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-236",
+    "priority": "P1/R",
+    "requirement": "Exercise pathfinding load from multiple players. Current A* is executed under a shared lock; measure how navigation requests affect other players' tick latency.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-237",
+    "priority": "P1/C",
+    "requirement": "snapshot scans ACTIVE players for nearby peers and online count. Replace with spatial interest management and expiry/cleanup before substantial concurrency claims.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-238",
+    "priority": "P1/C",
+    "requirement": "Position saves occur periodically and on graceful logout/shutdown; test abrupt process termination and define the maximum acceptable recovery loss.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-239",
+    "priority": "P1/G",
+    "requirement": "Preserve accounts, discoveries, attire, timber and journeys through upgrades; provide versioned schema migration, backups, rollback and corruption recovery.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-240",
+    "priority": "P1/G",
+    "requirement": "Test multiple simultaneous player actions against shared resource state and collision; prevent duplicate grants and stale state.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-241",
+    "priority": "P1/G",
+    "requirement": "Separate visual NPC simulation from server-authoritative gameplay-important actors. Test consistent positions/time across clients where behavior matters.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-242",
+    "priority": "P1/R",
+    "requirement": "Run real multi-account latency and sustained load tests at modest measured targets first. The existing two-account local test establishes functionality, not production multiplayer scale.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-243",
+    "priority": "P2/G",
+    "requirement": "Plan scalable server tick, networking protocol, region boundaries and data model before public launch, without unnecessarily rewriting the currently useful offline prototype.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-244",
+    "priority": "P0/C",
+    "requirement": "Existing packaged performance measurements show Alderreach p95 draw 23.19 ms and Hearthwick p95 draw 26.81 ms, above a 16.67 ms 60 FPS frame budget. Fix dense-scene render cost before increasing detail blindly.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-245",
+    "priority": "P0/R",
+    "requirement": "Profile actual player hardware at normal viewport and zoom; supplied data is software-rendered Chromium, not the user's PC. Do not claim a 60 FPS production result from these captures.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-246",
+    "priority": "P1/C",
+    "requirement": "Ground patches are constructed by CPU per-pixel blending and putImageData inside the render path on cache misses. Profile chunk entry hitches and move expensive composition off critical frames or precompute appropriate tiles.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-247",
+    "priority": "P1/C",
+    "requirement": "Ground cache eviction is insertion-order rather than refreshing usage; test visible-patch churn at low zoom and long travel; choose measured cache strategy.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-248",
+    "priority": "P1/C",
+    "requirement": "The initial page transfer reported 18,958,225 encoded bytes before sign-in. Improve staged loading and split active artwork pages by need, keeping source verification and actual loading status.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-249",
+    "priority": "P1/G",
+    "requirement": "Avoid eagerly loading rejected/inactive clips in the game. Keep source archives offline in the developer package and ship only necessary runtime derivatives.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-250",
+    "priority": "P1/G",
+    "requirement": "Optimize texture atlas dimensions, decoded memory, bitmap lifecycle, cache keys and dynamic texture uploads. Measure graphics memory as well as JS heap.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-251",
+    "priority": "P1/G",
+    "requirement": "Measure frame-time distribution, p50/p95/p99, stutter counts and cold/warm traversal, not just average FPS or 45 warm intervals.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-252",
+    "priority": "P1/G",
+    "requirement": "Test worst chunks (audit maximum 744 instances), dense settlements, NPC crowds, forest, weather, bridge and underground scenes at multiple zooms.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-253",
+    "priority": "P1/G",
+    "requirement": "Prioritize culling and chunk fetch scheduling around visible camera; bound request concurrency, avoid blank terrain and protect nearby movement from stream spikes.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-254",
+    "priority": "P1/C",
+    "requirement": "Static terrain/chunk JSON is fetched with no-store, base64 encodes two 4096-byte layers and includes object records. Measure bandwidth and use versioned caching/compression/binary data where warranted.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-255",
+    "priority": "P1/C",
+    "requirement": "A cleared timber change invalidates chunk caches broadly and client clears all cached chunks on a revision change. Replace with targeted change notifications and affected chunk invalidation.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-256",
+    "priority": "P1/G",
+    "requirement": "Avoid unnecessary DOM/HUD/map redraw on every tick; update changed fields and schedule expensive rendering separately.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-257",
+    "priority": "P1/G",
+    "requirement": "Ship clear minimal playable distribution and separate development/evidence/source bundles; the 208 MB ZIP includes 119 JPEGs and original/reference assets. Preserve recoverability without bloating ordinary startup.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-258",
+    "priority": "P1/G",
+    "requirement": "Make installation reproducible, no hidden paid dependencies or external runtime downloads; validate ZIP integrity, clean extraction and startup from paths with spaces.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-259",
+    "priority": "P1/R",
+    "requirement": "Test sustained 30-minute traversal, cache pressure, memory growth, rapid travel and device sleep/resume. The packaged short profiles do not establish long-run stability.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-260",
+    "priority": "P2/G",
+    "requirement": "Establish a performance budget for additional NPC animations, smoke/fire and larger cities; visually improve and profile incrementally rather than trading every improvement for latency.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-261",
+    "priority": "P1/C",
+    "requirement": "Current server intentionally binds only to loopback, uses Python ThreadingHTTPServer and SQLite. Do not expose this unchanged to the public internet; production hosting is a separate engineering milestone.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-262",
+    "priority": "P1/G",
+    "requirement": "Preserve existing password hashing (PBKDF2 600,000 iterations), credential validation, session replacement and authorization tests. Review parameters and storage again before deployment.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-263",
+    "priority": "P1/C",
+    "requirement": "Cookie is HttpOnly and SameSite=Strict but not Secure on loopback HTTP. For public HTTPS deployment set appropriate secure cookies, HTTPS, domain and session lifecycle policies.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-264",
+    "priority": "P1/C",
+    "requirement": "Authentication attempts are limited by IP, but a general rate limit for authenticated ticks/navigation and public data endpoints is not shown. Add bounded request sizes, rate controls and resource budgets before public access.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-265",
+    "priority": "P1/R",
+    "requirement": "Test concurrent auth load, invalid JSON, extreme input, session expiry, malformed cookies, stalled requests and repeated movement/travel/interaction requests.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-266",
+    "priority": "P1/C",
+    "requirement": "Inspection privilege is a runtime username allowlist. Keep it explicitly local/admin-only or implement a robust role-based production equivalent; do not expose casual client-side teleport access.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-267",
+    "priority": "P1/G",
+    "requirement": "Test permissions server-side, including hidden UI bypass, unauthorized inspection, cross-account state changes, duplicate resource interactions and stale sessions.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-268",
+    "priority": "P1/G",
+    "requirement": "Separate public world information from sensitive server state; avoid exposing future player-owned inventories, land rights or private data in chunk payloads.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-269",
+    "priority": "P1/G",
+    "requirement": "Add audit logs and diagnostics for important state changes without storing plaintext passwords, session tokens or sensitive user data.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-270",
+    "priority": "P1/G",
+    "requirement": "Use versioned database backups and restore tests; verify schema migration and transactional consistency under failures.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-271",
+    "priority": "P1/R",
+    "requirement": "Exercise production-relevant networking and security in an isolated authorized test environment before release. Local regression tests do not establish public deployment security.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-272",
+    "priority": "P2/G",
+    "requirement": "Add practical moderation/admin tooling and abuse handling only when multiplayer scope requires it; never add unprotected debug endpoints.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-273",
+    "priority": "P0/C",
+    "requirement": "Change the approval definition: test_proving and pose-pixels verify pixel provenance, clip metadata and selected navigation behavior, not aesthetic quality. Maintain both technical and visual acceptance gates.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-274",
+    "priority": "P0/G",
+    "requirement": "Require visual inspection of full animation loops, not contact sheets alone. Record at real playback speed and slow inspection speed, with actual player movement and equipment.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-275",
+    "priority": "P0/G",
+    "requirement": "Reject any wrong direction, resizing, face deformation, missing weapon, extra shield, clipping, foot sliding, visible idle-pose reuse or abrupt transition before approving a clip.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-276",
+    "priority": "P0/G",
+    "requirement": "Do not claim every direction is supported until each distinct directional clip is verified, including four diagonals; record exact motion, facing and equipment in the test log.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-277",
+    "priority": "P0/G",
+    "requirement": "Inspect representative scenery at normal gameplay zoom and multiple camera positions, not only centered hero screenshots. Require independent visual critique and fix defects discovered.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-278",
+    "priority": "P0/G",
+    "requirement": "Require owner acceptance of one polished benchmark district and original-character movement before mass production of new scenes. This is an aesthetic gate, not an excuse to stop independent work.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-279",
+    "priority": "P1/G",
+    "requirement": "For each kingdom, capture entry, main street, royal compound, economic district, outskirts, a village and wild landscape; compare for distinct identity and coherent scale.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-280",
+    "priority": "P1/G",
+    "requirement": "Capture coastal journeys, island landing, dock walk, mine entry/interior, forge smoke, dense forest, all bridge profiles and water traversal; show actual input and continuous motion.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-281",
+    "priority": "P1/G",
+    "requirement": "Test all visible UI flows: startup success, damaged asset, blocked network, sign-in/create, map, invalid waypoint, travel, interaction, logout, reconnect and mobile layout.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-282",
+    "priority": "P1/G",
+    "requirement": "Retain automated foundational regressions for asset hashes, chunk connectivity, collision, bridge navigation, sessions, migration and shared persistent state; do not weaken them to pass.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-283",
+    "priority": "P1/G",
+    "requirement": "Add screenshot/visual regression checks at fixed camera coordinates and manual visual review against the actual original source crops. Hash equality alone must not approve bad artwork.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-284",
+    "priority": "P1/G",
+    "requirement": "Report exact build commit, source archive SHA, test commands, test hardware, screen resolution, timestamps and raw logs. Distinguish current test evidence from historical bundled evidence.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-285",
+    "priority": "P1/G",
+    "requirement": "Recompute world statistics after every geography/layout change and test actual route graph, reserved parcels, map markers and collision. No stale counts or capacity claims.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-286",
+    "priority": "P1/G",
+    "requirement": "Report PASS, FAIL, NOT RUN or BLOCKED for each acceptance gate. A blocked test remains blocked; never treat generated labels or visual intentions as executed results.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-287",
+    "priority": "P1/G",
+    "requirement": "Deliver a complete tested runnable ZIP and reproducible code checkpoint only when the applicable gate is satisfied. If blocked, preserve useful work and describe the missing dependency or visual defect precisely.",
+    "status": "open",
+    "evidence": null
+  },
+  {
+    "id": "NR-288",
+    "priority": "P1/G",
+    "requirement": "Review the final user-facing experience without debug teleport: create a normal account, explore, travel, use an actual waypoint and interact with the available world. Test as a player, not just a developer.",
+    "status": "open",
+    "evidence": null
+  }
+]

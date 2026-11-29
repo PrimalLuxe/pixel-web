@@ -58,5 +58,12 @@ def compile_world():
                 plots.append([x,y,int(province[y,x]//4)])
     meta['reservePlots']=plots;meta['walkable']=int(np.sum(~np.isin(t,[4,8,9,16])))
     from tools.proving_world import extend,save
-    extend(t,province,meta);(ROOT/'provinces.bin').write_bytes(zlib.compress(province.tobytes(),9));save(ROOT,t,province,meta)
+    from tools.admiralty import compose as build_quay,sculpt_islands,open_eastern_sound,chart_passages,lay_shipwright_road
+    extend(t,province,meta)
+    build_quay(t,meta)
+    sculpt_islands(t,meta)
+    open_eastern_sound(t,meta)
+    chart_passages(t,meta)
+    lay_shipwright_road(t,meta)
+    (ROOT/'provinces.bin').write_bytes(zlib.compress(province.tobytes(),9));save(ROOT,t,province,meta)
 if __name__=='__main__':compile_world()

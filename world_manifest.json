@@ -3,16 +3,16 @@
   "art_source": "asset_registry.json",
   "renderer": "tools/cartography.py",
   "inputs": {
-    "world.json": "93a950b667b993ad29e86b4a8c75bd73e99599f880e04df5ee32abff82baed7c",
-    "terrain.bin": "1534e6c1c597fc87ffbdabc3e87adfa6a2e9e0c7f87134055b7d2c0e9fb60449",
+    "world.json": "61ac37ce790f616969a7938bcb69ab8d6e48c2f2de8680a2fc8984557762f013",
+    "terrain.bin": "5324b8759a73970d3c13e07ea29bd3d531e55f25e50652e5dc8d53737bf673c8",
     "provinces.bin": "8b80e1aaae8b02e74bc7b894a840cbfb2354debead99c675e410f2b550582d0c",
     "asset_registry.json": "5231b7f8b68724f557d109f7f985089b375d9e4f17bf082da9811e38be6308b3",
     "patrols.json": "c1f48814a0d30693866623c106291ee6824cb89a8912edecada55dda60cb853a",
     "assets/proving/registry.json": "44cc420e615b00322ee06f07965b00d79bdec66f7ce1611558ffe8188fa254cf"
   },
   "outputs": {
-    "atlas.png": "493a743b8e6ad9253503dd2e77d2fbccd7206ecbc7ea54e07dede57602847658",
-    "borders.png": "11f9521df53f65ca686eacddbbaea3b6f4f7efff76e23563891a2b12a606eb34"
+    "atlas.png": "0b83b51fcab43aa30d64b48a6cb651683bcede306a8bdc67de8b7a5da6f57a7b",
+    "borders.png": "c4a7d73e78628bf11d1a731c38b095c6695777deed4e808e57216b2b3e91b6ef"
   },
   "atlas_transform": "geographic masks filled with registered Vault textures; proportionate settlement, mountain and forest stamps; road and boundary navigation lines",
   "border_transform": "functional geographic ownership overlay from province grid; no illustration"

@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 186, in <module>
+    if __name__=='__main__':asyncio.run(main())
+                            ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 163, in main
+    OUT.mkdir(exist_ok=True);server.verify_installation()
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/server.py", line 27, in verify_installation
+    verify(ROOT)
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/integrity.py", line 23, in verify
+    for name,h in geom[group].items():check(root/name,h)
+                                      ^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/integrity.py", line 9, in check
+    if hashlib.sha256(p.read_bytes()).hexdigest()!=h:raise ValueError('Integrity check failed for '+p.name)
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Integrity check failed for registry.json

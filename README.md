@@ -59,3 +59,7 @@ Choose **Greyhaven** during registration for Admiralty Quay, its ferry service t
 ## History and artwork
 
 The development branch is world/greyhaven-playground-standard in PrimalLuxe/pixel-web. RELEASE.txt in the distribution records the local release revision. records/approved_archives.json, records/intake.csv, records/proving_intake.csv and records/asset_usage.json identify the source archives, registered graphics and runtime use. The full authored frames, original clip metadata, validated packed pages and reference scenery are included. The packaged build runs offline on loopback after extraction.
+
+## Greyhaven sea passage
+
+Choose Greyhaven at registration. Walk east across Fishmongers’ Steps to the timber packet berth and open Passage with T. Book Lantern Isle, walk to West Netmakers’ Cove, then return to the terminal for North Needle. The three coastal ferry routes show your skiff travelling through the actual sound. Reloading resumes your ticket. Follow Shipwright Road north from the market to walk to the mainland shipyard. See COASTAL_REVIEW.md in the source distribution for remaining audit gates.

@@ -10,3 +10,11 @@ The playable local game spans 3,072 × 2,304 tiles in 1,728 streamed chunks, wit
 | Engineer | Fixed-outfit player and resident locomotion, bridge walking, shore facilities, royal seats, regional streets and subterranean travel are implemented. |
 | QA | Regressions cover two sessions, permissions, persistent changes, motion, six timed environments and the exact compiled rebuild. |
 | Reviewer | Landmark approaches, the mine, coastal staging and settlement composition were revised from live screenshots. Familiar regional silhouettes remain visible in several towns. |
+
+## Independent audit checkpoint
+
+The previous release is rejected. The current checklist is records/audit_status.json. The character disposition file supersedes historical approval language. No inherited character loop is accepted for production. Continue from the arrival and motion development branch. Next priority is the original hero's repeatable anatomical model, consistent eight-way turning and a visually credible walk in the actual harbor scene. Maritime geography, major capital layouts and the final visual gate remain open.
+
+## Greyhaven sea passage
+
+Resume from COASTAL_REVIEW.md and records/audit_status.json. Chapter evidence is in evidence/quay. The original character animation remains under rejection. Coastal work and its acceptance status are independent of that decision.

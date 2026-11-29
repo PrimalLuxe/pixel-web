@@ -1,0 +1,38 @@
+PASS ordinary walking route landing 2569.5 485.5
+PASS ordinary walking route berth 2569.5 481.5
+PASS ordinary walking route warehouse 2561.5 491.5
+PASS ordinary walking route return 2560.5 485.5
+Traceback (most recent call last):
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/quay_browser.py", line 39, in <module>
+    if __name__=='__main__':h.run=run;asyncio.run(h.main())
+                                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 182, in main
+    await run(target,base)
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/quay_browser.py", line 30, in run
+    await b.until(f"state.stop==={stop}&&!state.journey",seconds=25)
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 31, in until
+    if await self.js(expression):return
+       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 25, in js
+    r=await self.call('Runtime.evaluate',dict(expression=script,awaitPromise=True,returnByValue=True))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8bdd785fa44b/Nine_Realms_Atlas/browser_test.py", line 16, in call
+    await self.ws.send(json.dumps(dict(id=self.seq,method=method,params=params or {})))
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/websockets/asyncio/connection.py", line 478, in send
+    async with self.send_context():
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/websockets/asyncio/connection.py", line 965, in send_context
+    raise self.protocol.close_exc from original_exc
+websockets.exceptions.ConnectionClosedError: no close frame received or sent

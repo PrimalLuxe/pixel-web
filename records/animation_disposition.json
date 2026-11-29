@@ -1,0 +1,932 @@
+{
+  "unarmed_idle": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_idle-S-0",
+        "unarmed_idle-S-1",
+        "unarmed_idle-S-2",
+        "unarmed_idle-S-3"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_idle-N-0",
+        "unarmed_idle-N-1",
+        "unarmed_idle-N-2",
+        "unarmed_idle-N-3"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_idle-W-0",
+        "unarmed_idle-W-1",
+        "unarmed_idle-W-2",
+        "unarmed_idle-W-3"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_idle-E-0",
+        "unarmed_idle-E-1",
+        "unarmed_idle-E-2",
+        "unarmed_idle-E-3"
+      ]
+    }
+  },
+  "unarmed_walk": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_walk-S-0",
+        "unarmed_walk-S-1",
+        "unarmed_walk-S-2",
+        "unarmed_walk-S-3",
+        "unarmed_walk-S-4",
+        "unarmed_walk-S-5",
+        "unarmed_walk-S-6",
+        "unarmed_walk-S-7"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_walk-N-0",
+        "unarmed_walk-N-1",
+        "unarmed_walk-N-2",
+        "unarmed_walk-N-3",
+        "unarmed_walk-N-4",
+        "unarmed_walk-N-5",
+        "unarmed_walk-N-6",
+        "unarmed_walk-N-7"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_walk-W-0",
+        "unarmed_walk-W-1",
+        "unarmed_walk-W-2",
+        "unarmed_walk-W-3",
+        "unarmed_walk-W-4",
+        "unarmed_walk-W-5",
+        "unarmed_walk-W-6",
+        "unarmed_walk-W-7"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_walk-E-0",
+        "unarmed_walk-E-1",
+        "unarmed_walk-E-2",
+        "unarmed_walk-E-3",
+        "unarmed_walk-E-4",
+        "unarmed_walk-E-5",
+        "unarmed_walk-E-6",
+        "unarmed_walk-E-7"
+      ]
+    }
+  },
+  "unarmed_run": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_run-S-0",
+        "unarmed_run-S-1",
+        "unarmed_run-S-2",
+        "unarmed_run-S-3",
+        "unarmed_run-S-4",
+        "unarmed_run-S-5",
+        "unarmed_run-S-6",
+        "unarmed_run-S-7"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_run-N-0",
+        "unarmed_run-N-1",
+        "unarmed_run-N-2",
+        "unarmed_run-N-3",
+        "unarmed_run-N-4",
+        "unarmed_run-N-5",
+        "unarmed_run-N-6",
+        "unarmed_run-N-7"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_run-W-0",
+        "unarmed_run-W-1",
+        "unarmed_run-W-2",
+        "unarmed_run-W-3",
+        "unarmed_run-W-4",
+        "unarmed_run-W-5",
+        "unarmed_run-W-6",
+        "unarmed_run-W-7"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "unarmed_run-E-0",
+        "unarmed_run-E-1",
+        "unarmed_run-E-2",
+        "unarmed_run-E-3",
+        "unarmed_run-E-4",
+        "unarmed_run-E-5",
+        "unarmed_run-E-6",
+        "unarmed_run-E-7"
+      ]
+    }
+  },
+  "shield_idle": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_idle-S-0",
+        "shield_idle-S-1",
+        "shield_idle-S-2",
+        "shield_idle-S-3",
+        "shield_idle-S-4"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_idle-N-0",
+        "shield_idle-N-1",
+        "shield_idle-N-2",
+        "shield_idle-N-3",
+        "shield_idle-N-4"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_idle-W-0",
+        "shield_idle-W-1",
+        "shield_idle-W-2",
+        "shield_idle-W-3",
+        "shield_idle-W-4"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_idle-E-0",
+        "shield_idle-E-1",
+        "shield_idle-E-2",
+        "shield_idle-E-3",
+        "shield_idle-E-4"
+      ]
+    }
+  },
+  "shield_walk": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_walk-S-0",
+        "shield_walk-S-1",
+        "shield_walk-S-2",
+        "shield_walk-S-3",
+        "shield_walk-S-4",
+        "shield_walk-S-5",
+        "shield_walk-S-6"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_walk-N-0",
+        "shield_walk-N-1",
+        "shield_walk-N-2",
+        "shield_walk-N-3",
+        "shield_walk-N-4",
+        "shield_walk-N-5",
+        "shield_walk-N-6"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_walk-W-0",
+        "shield_walk-W-1",
+        "shield_walk-W-2",
+        "shield_walk-W-3",
+        "shield_walk-W-4",
+        "shield_walk-W-5",
+        "shield_walk-W-6"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_walk-E-0",
+        "shield_walk-E-1",
+        "shield_walk-E-2",
+        "shield_walk-E-3",
+        "shield_walk-E-4",
+        "shield_walk-E-5",
+        "shield_walk-E-6"
+      ]
+    }
+  },
+  "shield_block": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_block-S-0",
+        "shield_block-S-1",
+        "shield_block-S-2",
+        "shield_block-S-3",
+        "shield_block-S-4"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_block-N-0",
+        "shield_block-N-1",
+        "shield_block-N-2",
+        "shield_block-N-3",
+        "shield_block-N-4"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_block-W-0",
+        "shield_block-W-1",
+        "shield_block-W-2",
+        "shield_block-W-3",
+        "shield_block-W-4"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_block-E-0",
+        "shield_block-E-1",
+        "shield_block-E-2",
+        "shield_block-E-3",
+        "shield_block-E-4"
+      ]
+    }
+  },
+  "shield_attack": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_attack-S-0",
+        "shield_attack-S-1",
+        "shield_attack-S-2",
+        "shield_attack-S-3",
+        "shield_attack-S-4",
+        "shield_attack-S-5"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_attack-N-0",
+        "shield_attack-N-1",
+        "shield_attack-N-2",
+        "shield_attack-N-3",
+        "shield_attack-N-4",
+        "shield_attack-N-5"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_attack-W-0",
+        "shield_attack-W-1",
+        "shield_attack-W-2",
+        "shield_attack-W-3",
+        "shield_attack-W-4",
+        "shield_attack-W-5"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "shield_attack-E-0",
+        "shield_attack-E-1",
+        "shield_attack-E-2",
+        "shield_attack-E-3",
+        "shield_attack-E-4",
+        "shield_attack-E-5"
+      ]
+    }
+  },
+  "pickaxe_idle": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_idle-S-0",
+        "pickaxe_idle-S-1",
+        "pickaxe_idle-S-2",
+        "pickaxe_idle-S-3",
+        "pickaxe_idle-S-4"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_idle-N-0",
+        "pickaxe_idle-N-1",
+        "pickaxe_idle-N-2",
+        "pickaxe_idle-N-3",
+        "pickaxe_idle-N-4"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_idle-W-0",
+        "pickaxe_idle-W-1",
+        "pickaxe_idle-W-2",
+        "pickaxe_idle-W-3",
+        "pickaxe_idle-W-4"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_idle-E-0",
+        "pickaxe_idle-E-1",
+        "pickaxe_idle-E-2",
+        "pickaxe_idle-E-3",
+        "pickaxe_idle-E-4"
+      ]
+    }
+  },
+  "pickaxe_walk": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_walk-S-0",
+        "pickaxe_walk-S-1",
+        "pickaxe_walk-S-2",
+        "pickaxe_walk-S-3",
+        "pickaxe_walk-S-4",
+        "pickaxe_walk-S-5",
+        "pickaxe_walk-S-6",
+        "pickaxe_walk-S-7"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_walk-N-0",
+        "pickaxe_walk-N-1",
+        "pickaxe_walk-N-2",
+        "pickaxe_walk-N-3",
+        "pickaxe_walk-N-4",
+        "pickaxe_walk-N-5",
+        "pickaxe_walk-N-6",
+        "pickaxe_walk-N-7"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_walk-W-0",
+        "pickaxe_walk-W-1",
+        "pickaxe_walk-W-2",
+        "pickaxe_walk-W-3",
+        "pickaxe_walk-W-4",
+        "pickaxe_walk-W-5",
+        "pickaxe_walk-W-6",
+        "pickaxe_walk-W-7"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_walk-E-0",
+        "pickaxe_walk-E-1",
+        "pickaxe_walk-E-2",
+        "pickaxe_walk-E-3",
+        "pickaxe_walk-E-4",
+        "pickaxe_walk-E-5",
+        "pickaxe_walk-E-6",
+        "pickaxe_walk-E-7"
+      ]
+    }
+  },
+  "pickaxe_mine": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_mine-S-0",
+        "pickaxe_mine-S-1",
+        "pickaxe_mine-S-2",
+        "pickaxe_mine-S-3",
+        "pickaxe_mine-S-4",
+        "pickaxe_mine-S-5",
+        "pickaxe_mine-S-6",
+        "pickaxe_mine-S-7"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_mine-N-0",
+        "pickaxe_mine-N-1",
+        "pickaxe_mine-N-2",
+        "pickaxe_mine-N-3",
+        "pickaxe_mine-N-4",
+        "pickaxe_mine-N-5",
+        "pickaxe_mine-N-6",
+        "pickaxe_mine-N-7"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_mine-W-0",
+        "pickaxe_mine-W-1",
+        "pickaxe_mine-W-2",
+        "pickaxe_mine-W-3",
+        "pickaxe_mine-W-4",
+        "pickaxe_mine-W-5",
+        "pickaxe_mine-W-6",
+        "pickaxe_mine-W-7"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "pickaxe_mine-E-0",
+        "pickaxe_mine-E-1",
+        "pickaxe_mine-E-2",
+        "pickaxe_mine-E-3",
+        "pickaxe_mine-E-4",
+        "pickaxe_mine-E-5",
+        "pickaxe_mine-E-6",
+        "pickaxe_mine-E-7"
+      ]
+    }
+  },
+  "hammer_idle": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_idle-S-0",
+        "hammer_idle-S-1",
+        "hammer_idle-S-2",
+        "hammer_idle-S-3",
+        "hammer_idle-S-4",
+        "hammer_idle-S-5"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_idle-N-0",
+        "hammer_idle-N-1",
+        "hammer_idle-N-2",
+        "hammer_idle-N-3",
+        "hammer_idle-N-4",
+        "hammer_idle-N-5"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_idle-W-0",
+        "hammer_idle-W-1",
+        "hammer_idle-W-2",
+        "hammer_idle-W-3",
+        "hammer_idle-W-4",
+        "hammer_idle-W-5"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_idle-E-0",
+        "hammer_idle-E-1",
+        "hammer_idle-E-2",
+        "hammer_idle-E-3",
+        "hammer_idle-E-4",
+        "hammer_idle-E-5"
+      ]
+    }
+  },
+  "hammer_walk": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_walk-S-0",
+        "hammer_walk-S-1",
+        "hammer_walk-S-2",
+        "hammer_walk-S-3",
+        "hammer_walk-S-4",
+        "hammer_walk-S-5",
+        "hammer_walk-S-6"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_walk-N-0",
+        "hammer_walk-N-1",
+        "hammer_walk-N-2",
+        "hammer_walk-N-3",
+        "hammer_walk-N-4",
+        "hammer_walk-N-5",
+        "hammer_walk-N-6"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_walk-W-0",
+        "hammer_walk-W-1",
+        "hammer_walk-W-2",
+        "hammer_walk-W-3",
+        "hammer_walk-W-4",
+        "hammer_walk-W-5",
+        "hammer_walk-W-6"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_walk-E-0",
+        "hammer_walk-E-1",
+        "hammer_walk-E-2",
+        "hammer_walk-E-3",
+        "hammer_walk-E-4",
+        "hammer_walk-E-5",
+        "hammer_walk-E-6"
+      ]
+    }
+  },
+  "hammer_swing": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_swing-S-0",
+        "hammer_swing-S-1",
+        "hammer_swing-S-2",
+        "hammer_swing-S-3",
+        "hammer_swing-S-4",
+        "hammer_swing-S-5",
+        "hammer_swing-S-6"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_swing-N-0",
+        "hammer_swing-N-1",
+        "hammer_swing-N-2",
+        "hammer_swing-N-3",
+        "hammer_swing-N-4",
+        "hammer_swing-N-5",
+        "hammer_swing-N-6"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_swing-W-0",
+        "hammer_swing-W-1",
+        "hammer_swing-W-2",
+        "hammer_swing-W-3",
+        "hammer_swing-W-4",
+        "hammer_swing-W-5",
+        "hammer_swing-W-6"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_swing-E-0",
+        "hammer_swing-E-1",
+        "hammer_swing-E-2",
+        "hammer_swing-E-3",
+        "hammer_swing-E-4",
+        "hammer_swing-E-5",
+        "hammer_swing-E-6"
+      ]
+    }
+  },
+  "hammer_build": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_build-S-0",
+        "hammer_build-S-1",
+        "hammer_build-S-2",
+        "hammer_build-S-3",
+        "hammer_build-S-4",
+        "hammer_build-S-5",
+        "hammer_build-S-6"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_build-N-0",
+        "hammer_build-N-1",
+        "hammer_build-N-2",
+        "hammer_build-N-3",
+        "hammer_build-N-4",
+        "hammer_build-N-5",
+        "hammer_build-N-6"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_build-W-0",
+        "hammer_build-W-1",
+        "hammer_build-W-2",
+        "hammer_build-W-3",
+        "hammer_build-W-4",
+        "hammer_build-W-5",
+        "hammer_build-W-6"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "hammer_build-E-0",
+        "hammer_build-E-1",
+        "hammer_build-E-2",
+        "hammer_build-E-3",
+        "hammer_build-E-4",
+        "hammer_build-E-5",
+        "hammer_build-E-6"
+      ]
+    }
+  },
+  "bow_idle": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "bow_idle-S-0",
+        "bow_idle-S-1",
+        "bow_idle-S-2",
+        "bow_idle-S-3",
+        "bow_idle-S-4",
+        "bow_idle-S-5"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "bow_idle-N-0",
+        "bow_idle-N-1",
+        "bow_idle-N-2",
+        "bow_idle-N-3",
+        "bow_idle-N-4",
+        "bow_idle-N-5"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "bow_idle-W-0",
+        "bow_idle-W-1",
+        "bow_idle-W-2",
+        "bow_idle-W-3",
+        "bow_idle-W-4",
+        "bow_idle-W-5"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "bow_idle-E-0",
+        "bow_idle-E-1",
+        "bow_idle-E-2",
+        "bow_idle-E-3",
+        "bow_idle-E-4",
+        "bow_idle-E-5"
+      ]
+    }
+  },
+  "bow_shoot": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "bow_shoot-S-0",
+        "bow_shoot-S-1",
+        "bow_shoot-S-2",
+        "bow_shoot-S-3",
+        "bow_shoot-S-4",
+        "bow_shoot-S-5",
+        "bow_shoot-S-6",
+        "bow_shoot-S-7"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "bow_shoot-N-0",
+        "bow_shoot-N-1",
+        "bow_shoot-N-2",
+        "bow_shoot-N-3",
+        "bow_shoot-N-4",
+        "bow_shoot-N-5",
+        "bow_shoot-N-6",
+        "bow_shoot-N-7"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "bow_shoot-W-0",
+        "bow_shoot-W-1",
+        "bow_shoot-W-2",
+        "bow_shoot-W-3",
+        "bow_shoot-W-4",
+        "bow_shoot-W-5",
+        "bow_shoot-W-6",
+        "bow_shoot-W-7"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "bow_shoot-E-0",
+        "bow_shoot-E-1",
+        "bow_shoot-E-2",
+        "bow_shoot-E-3",
+        "bow_shoot-E-4",
+        "bow_shoot-E-5",
+        "bow_shoot-E-6",
+        "bow_shoot-E-7"
+      ]
+    }
+  },
+  "crossbow_idle": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_idle-S-0",
+        "crossbow_idle-S-1",
+        "crossbow_idle-S-2",
+        "crossbow_idle-S-3",
+        "crossbow_idle-S-4",
+        "crossbow_idle-S-5"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_idle-N-0",
+        "crossbow_idle-N-1",
+        "crossbow_idle-N-2",
+        "crossbow_idle-N-3",
+        "crossbow_idle-N-4",
+        "crossbow_idle-N-5"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_idle-W-0",
+        "crossbow_idle-W-1",
+        "crossbow_idle-W-2",
+        "crossbow_idle-W-3",
+        "crossbow_idle-W-4",
+        "crossbow_idle-W-5"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_idle-E-0",
+        "crossbow_idle-E-1",
+        "crossbow_idle-E-2",
+        "crossbow_idle-E-3",
+        "crossbow_idle-E-4",
+        "crossbow_idle-E-5"
+      ]
+    }
+  },
+  "crossbow_shoot": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_shoot-S-0",
+        "crossbow_shoot-S-1",
+        "crossbow_shoot-S-2",
+        "crossbow_shoot-S-3",
+        "crossbow_shoot-S-4",
+        "crossbow_shoot-S-5",
+        "crossbow_shoot-S-6",
+        "crossbow_shoot-S-7"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_shoot-N-0",
+        "crossbow_shoot-N-1",
+        "crossbow_shoot-N-2",
+        "crossbow_shoot-N-3",
+        "crossbow_shoot-N-4",
+        "crossbow_shoot-N-5",
+        "crossbow_shoot-N-6",
+        "crossbow_shoot-N-7"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_shoot-W-0",
+        "crossbow_shoot-W-1",
+        "crossbow_shoot-W-2",
+        "crossbow_shoot-W-3",
+        "crossbow_shoot-W-4",
+        "crossbow_shoot-W-5",
+        "crossbow_shoot-W-6",
+        "crossbow_shoot-W-7"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_shoot-E-0",
+        "crossbow_shoot-E-1",
+        "crossbow_shoot-E-2",
+        "crossbow_shoot-E-3",
+        "crossbow_shoot-E-4",
+        "crossbow_shoot-E-5",
+        "crossbow_shoot-E-6",
+        "crossbow_shoot-E-7"
+      ]
+    }
+  },
+  "crossbow_reload": {
+    "S": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_reload-S-0",
+        "crossbow_reload-S-1",
+        "crossbow_reload-S-2",
+        "crossbow_reload-S-3",
+        "crossbow_reload-S-4",
+        "crossbow_reload-S-5",
+        "crossbow_reload-S-6",
+        "crossbow_reload-S-7",
+        "crossbow_reload-S-8"
+      ]
+    },
+    "N": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_reload-N-0",
+        "crossbow_reload-N-1",
+        "crossbow_reload-N-2",
+        "crossbow_reload-N-3",
+        "crossbow_reload-N-4",
+        "crossbow_reload-N-5",
+        "crossbow_reload-N-6",
+        "crossbow_reload-N-7",
+        "crossbow_reload-N-8"
+      ]
+    },
+    "W": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_reload-W-0",
+        "crossbow_reload-W-1",
+        "crossbow_reload-W-2",
+        "crossbow_reload-W-3",
+        "crossbow_reload-W-4",
+        "crossbow_reload-W-5",
+        "crossbow_reload-W-6",
+        "crossbow_reload-W-7",
+        "crossbow_reload-W-8"
+      ]
+    },
+    "E": {
+      "status": "rejected for production motion",
+      "reference_frames": [
+        "crossbow_reload-E-0",
+        "crossbow_reload-E-1",
+        "crossbow_reload-E-2",
+        "crossbow_reload-E-3",
+        "crossbow_reload-E-4",
+        "crossbow_reload-E-5",
+        "crossbow_reload-E-6",
+        "crossbow_reload-E-7",
+        "crossbow_reload-E-8"
+      ]
+    }
+  }
+}
